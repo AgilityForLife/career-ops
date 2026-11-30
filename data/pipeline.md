@@ -10,17 +10,17 @@ Format: one URL per line, optionally with a note after a space.
 ~~https://www.careers.jnj.com/en/jobs/r-072301/finance-release-train-engineer-rte-manager/~~  J&J — Finance RTE Manager — CLOSED (404)
 ~~https://careers.ey.com/ey/job/Hoboken-NextGen-AI-Manager-NJ-07030/1396995633/~~  EY — NextGen AI Manager Hoboken — CLOSED (no longer available)
 
-https://job-boards.greenhouse.io/anthropic/jobs/5398328008  Anthropic — Commercialization Program Manager — NYC/SF/Seattle
-https://job-boards.greenhouse.io/anthropic/jobs/5491573008  Anthropic — Program Manager, Cloud Partners — SF/NYC
-https://job-boards.greenhouse.io/anthropic/jobs/5460216008  Anthropic — TPM, Agent Safety & Security — SF/NYC
-https://job-boards.greenhouse.io/anthropic/jobs/5453548008  Anthropic — TPM, Corporate Engineering — SF/NYC
-https://job-boards.greenhouse.io/anthropic/jobs/5479122008  Anthropic — TPM, External Evaluators — SF/NYC
-https://job-boards.greenhouse.io/anthropic/jobs/5453262008  Anthropic — TPM, Inference — SF/NYC
-https://job-boards.greenhouse.io/anthropic/jobs/5439391008  Anthropic — TPM, Life Sciences — SF/NYC
-https://job-boards.greenhouse.io/anthropic/jobs/5481980008  Anthropic — TPM, Life Sciences Research (Genetic Medicine) — Boston/SF/NYC/Seattle
-https://job-boards.greenhouse.io/anthropic/jobs/5479135008  Anthropic — TPM, Pacing — SF/NYC
-https://job-boards.greenhouse.io/anthropic/jobs/5455454008  Anthropic — TPM, Science Strategy & Communications — SF/NYC
-https://job-boards.greenhouse.io/anthropic/jobs/5453550008  Anthropic — TPM, SOX Compliance — SF/NYC
+~~https://job-boards.greenhouse.io/anthropic/jobs/5398328008~~  Anthropic | Commercialization PM (2.3/5) [SKIP] — billing/commercial ops domain mismatch
+~~https://job-boards.greenhouse.io/anthropic/jobs/5491573008~~  Anthropic | PM Cloud Partners (1.5/5) [SKIP] — marketing role, not delivery
+~~https://job-boards.greenhouse.io/anthropic/jobs/5460216008~~  Anthropic | TPM Agent Safety & Security (2.8/5) [SKIP] — security/ML safety hard req
+~~https://job-boards.greenhouse.io/anthropic/jobs/5453548008~~  Anthropic | TPM Corporate Engineering (2.5/5) [SKIP] — IT infra/endpoint domain
+~~https://job-boards.greenhouse.io/anthropic/jobs/5479122008~~  Anthropic | TPM External Evaluators (2.6/5) [SKIP] — AI model expertise required
+~~https://job-boards.greenhouse.io/anthropic/jobs/5453262008~~  Anthropic | TPM Inference (2.5/5) [SKIP] — ML inference infra domain
+https://job-boards.greenhouse.io/anthropic/jobs/5439391008  Anthropic | TPM Life Sciences (3.0/5) [MONITOR] — CS-1/CS-5 fit; no domain blocker; $290-365K NYC
+~~https://job-boards.greenhouse.io/anthropic/jobs/5481980008~~  Anthropic | TPM Life Sciences Research (1.8/5) [SKIP] — drug dev/molecular bio hard req
+~~https://job-boards.greenhouse.io/anthropic/jobs/5479135008~~  Anthropic | TPM Pacing (2.6/5) [SKIP] — AI safety/governance domain
+~~https://job-boards.greenhouse.io/anthropic/jobs/5455454008~~  Anthropic | TPM Science Strategy (1.5/5) [SKIP] — PhD required
+https://job-boards.greenhouse.io/anthropic/jobs/5453550008  Anthropic | TPM SOX Compliance (3.0/5) [MONITOR] — CS-7/CS-5 fit; SOX domain gap; $290-365K NYC
 
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
 
