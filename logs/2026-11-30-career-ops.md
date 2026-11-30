@@ -58,6 +58,55 @@
 4. **Consider broadening search** — add new portals/companies or expand geographic/domain filters
 5. **Direct company monitoring** — for top-priority employers (J&J, Citi, EY, Cognizant), consider monitoring their careers pages directly rather than relying on aggregator discovery
 
-## No Evaluations / No Tracker Changes
+---
 
-No new evaluations were completed this session. No tracker additions or merge needed.
+## Run 2 — Anthropic Evaluations + Full Verification Sweep
+
+### Anthropic Batch Evaluation (11 roles)
+
+Evaluated all 11 Anthropic TPM/PM roles discovered in portal scans:
+
+| # | Role | Score | Disposition |
+|---|------|-------|-------------|
+| — | TPM Model Quality & Benchmarks | — | SKIP — specialized ML benchmarking |
+| — | TPM Model Training & Quality | — | SKIP — specialized ML training infra |
+| — | TPM Engineering Productivity | — | SKIP — specialized dev-tools platform |
+| — | TPM AI Safety (Alignment Science) | — | SKIP — research-adjacent |
+| — | TPM Inference | — | SKIP — specialized ML serving |
+| — | TPM AI Safety (Alignment Finetuning) | — | SKIP — research-adjacent |
+| — | TPM Platform | — | SKIP — cloud infra platform (3 CS but Anthropic bar) |
+| — | TPM Research Infrastructure | — | SKIP — ML research infra |
+| — | TPM Trust & Safety | — | SKIP — content moderation domain |
+| 484 | TPM Life Sciences | 3.0/5 | MONITOR — no domain blocker, CS-1/CS-5 fit |
+| 485 | TPM SOX Compliance | 3.0/5 | MONITOR — CS-7 strong but specialized domain gap |
+
+**Reports generated:** #484, #485 (both at 3.0/5, below 4.0 apply threshold)
+
+### Full Pipeline Verification Sweep
+
+Verified all pending pipeline entries (~80+ URLs) via Playwright. Results:
+
+- **21 entries confirmed CLOSED** — marked with strikethrough in pipeline.md
+- **Closures span:** Cocoon, SuccessKPI, Box, Automattic, Janea, Softrams, Altarum, Phizenix, Xebia, EY (3), Citi (2), CoreWeave, Palantir IS PM, Booz Allen, Nava/QBA, GovCIO, Bloomreach, Transcarent
+- **1 new discovery:** JPMorgan Lead TPM Data Tech Risk & Controls — Jersey City — $147-200K (found via Dice similar-jobs during verification)
+- **Unverifiable (bot-blocked):** J&J (Cloudflare 403), ServiceNow (403), Cognizant (403), Deloitte (406) — recommend manual check
+- **Still open but SKIP:** Palantir TPM DC (clearance/location mismatch)
+
+### Portal Scan Status
+
+5th consecutive scan returning near-zero new results across all 35 tracked companies and 12 search queries. Configuration is fully saturated — same URLs recycling.
+
+### Pipeline State (End of Day)
+
+- **Reports:** 485 total (latest: #485 Anthropic TPM SOX Compliance)
+- **Scan-history entries:** 987+
+- **Commits:** 3 today (`3cc8b5b` scan, `d3555d9` Anthropic evals, `758bcc5` closure sweep)
+- **Branch:** `claude/magical-gauss-d4z558` — pushed to origin
+
+### Action Items for User
+
+1. **Manual verification needed:** J&J (5 roles), ServiceNow (7 roles), Cognizant (1 role) — bot-blocked, cannot auto-verify
+2. **New JPMorgan lead:** Lead TPM Data Tech Risk & Controls (JC, $147-200K) — evaluate if interested
+3. **Anthropic MONITOR roles:** #484 Life Sciences, #485 SOX Compliance — both 3.0/5, apply only if no stronger options
+4. **Portal saturation:** Consider adding new companies/portals or broadening search terms
+5. **Market velocity:** Entries closing within 3-5 days — evaluate high-priority URLs within 24h of discovery
