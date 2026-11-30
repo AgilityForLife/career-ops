@@ -1,112 +1,151 @@
 # Career-Ops Daily Pipeline — 2026-11-30
 
-## Scan Summary
+---
 
-- **Scan type:** Targeted scan of 4 high-yield channels (Citi, ServiceNow, EY, J&J)
-- **Last full scan:** 2026-11-26 (4 days ago)
-- **Scan-history entries:** 987 (was 982)
-- **New URLs found:** 5 genuinely new (not in scan-history.tsv)
-- **New URLs added to pipeline:** 2 (J&J Finance RTE Manager, EY NextGen AI Manager)
-- **New URLs skipped:** 3 (domain mismatch: J&J Transcend POM/MAKE, EY Procurement Tech; duplicate role: EY FSO WAM Hoboken vs NY)
-- **New evaluations completed:** 0
+### Session: career-ops daily run
 
-## Key Finding: Massive Pipeline Attrition
+- Objective:
+  Execute job scan, evaluation, and application prep pipeline
 
-**Critical:** The entire pending pipeline (~40+ URLs from Nov 13-26 scans) has experienced near-total attrition. Of ~15 URLs spot-checked:
+- Execution Summary:
+  - Portals scanned: 35 tracked companies + 12 search queries (3 parallel agents)
+  - New jobs found: 17 genuinely new URLs (5 consulting/tech/AI, 11 Anthropic, 1 JPMorgan)
+  - Jobs evaluated: 2 full evaluations (#484, #485)
+  - Applications prepared: 0 (both evaluations at 3.0/5 — monitor threshold, not apply-eligible)
+  - Primary roles: 0
+  - Secondary roles: 0
+  - Rejected/Skipped: 15 (9 Anthropic domain-mismatch skips, 5 closed on verification, 1 domain mismatch)
 
-| URL | Company | Status |
-|-----|---------|--------|
-| J&J r-072301 Finance RTE Manager | J&J | 404 — CLOSED |
-| EY 1396995633 NextGen AI Manager | EY | "No longer available" |
-| Cognizant 00067578661 Sr TPM/DM | Cognizant | 404 — CLOSED |
-| J&J r-092471 Sr Mgr RTE | J&J | 404 — CLOSED |
-| ServiceNow 744000148618994 Principal TPM | ServiceNow | 404 — CLOSED |
-| EY 1434451633 Service Delivery Mgr | EY | "No longer available" |
-| MetLife RTE Composite AI | MetLife | Removed May 2026 |
-| Cocoon TPM 5684112004 | Cocoon | 404 — CLOSED |
-| SuccessKPI Sr TPM Director | SuccessKPI | "No current openings" |
-| Citi Program Mgmt SVP 87632959920 | Citi | 404 — CLOSED |
-| Box Agile Practitioner 7545081 | Box | Redirects to main listing |
-| UHG Agile Practitioner 21909499 | UHG | 404 — CLOSED |
-| Deloitte Sr Mgr Delivery Leader 360060 | Deloitte | 404 — CLOSED |
-| Softrams Sr PM 46ad45c0 | Softrams | 404 — CLOSED |
-| ServiceNow Director TPM 744000137206440 | ServiceNow | 404 — CLOSED |
-| Deloitte Product Eng DM 319183 | Deloitte | 404 — CLOSED |
-| Prudential Lead TPM 82373181 | Prudential | "No longer accepting" |
+- Key Decisions:
+  - Triaged 11 Anthropic roles: 9 immediate SKIP (ML/research/specialized domains), 2 evaluated at 3.0/5
+  - Marked 21 pending pipeline URLs as CLOSED after verification sweep
+  - Did not pursue roles below 3.0/5 threshold per skills-model.md scoring rules
+  - Flagged massive pipeline attrition as critical finding for user
 
-**Implication:** Job postings in this market are closing within days of posting. The 4-day gap between scans (Nov 26 → Nov 30) was enough for the vast majority of pending URLs to close. Recommendation: increase scan frequency to daily or every-other-day, and evaluate high-priority URLs within 24h of discovery.
+- What Worked:
+  - 3-agent parallel scan covered all 35 companies efficiently
+  - Anthropic API endpoint returned fresh structured data for clean evaluation
+  - Pipeline verification sweep cleared 21 stale entries, improving data quality
 
-## New URLs Added to Scan History (2026-11-30)
+- What Failed:
+  - 0 apply-eligible roles found — 5th consecutive scan at near-zero yield
+  - Bot-blocking (Cloudflare 403) prevented verification of J&J, ServiceNow, Cognizant, Deloitte URLs
+  - All 5 newly-found consulting/tech URLs were already closed when fetched
 
-1. `r-072301` — J&J Finance RTE Manager — **closed_404**
-2. `1396995633` — EY NextGen AI Manager Hoboken — **closed_no_longer_available**
-3. `r-084888` — J&J Transcend Manager POM/MAKE — skipped_domain_mismatch_supply_chain
-4. `1428855833` — EY Digital and AI Procurement Tech Manager — skipped_domain_mismatch_procurement
-5. `1441072133` — EY FSO Tech Solution Delivery WAM Mgr Hoboken — skipped_duplicate_role_of_1435517933
+- Friction:
+  - 4-day scan gap (Nov 26 → Nov 30) caused massive attrition — most pending URLs died before evaluation
+  - Portal saturation extreme — same URLs recycling across all 12 search queries and 35 tracked companies
 
-## Pipeline State
+- Missing Context:
+  - User's current application status on previously-prepared roles (20+ "awaiting Erick's go" since Sep-Nov)
+  - Whether any of the 20+ prepared resumes were actually submitted
+  - User's interest level in Anthropic 3.0/5 "monitor" roles (#484 Life Sciences, #485 SOX Compliance)
 
-- **Reports:** 483 total (last: #483 Deloitte Sr Mgr Lead Delivery Leader, 2026-11-26)
-- **Pending URLs:** ~40+ (but most verified closed as of today)
-- **Scan saturation:** Extreme — portals returning same results, new finds closing before evaluation
+- What To Do Differently:
+  - Increase scan frequency to daily (the 4-day gap was fatal to pipeline freshness)
+  - Evaluate HIGH PRIORITY URLs within hours of discovery, not in next scan cycle
+  - Add new companies/portals — current 35 tracked companies are fully saturated
+  - Consider Indeed, ZipRecruiter, or direct ATS monitoring for faster discovery
 
-## Recommendations
+- Reusable Insight:
+  - Job postings in this market segment close within 3-5 days. Any pipeline with >48h latency between discovery and evaluation loses most of its candidates to closure. Speed-to-evaluate is the single highest-leverage improvement.
 
-1. **Increase scan frequency** to daily to catch roles before they close
-2. **Evaluate same-day** any HIGH PRIORITY URL discovered in future scans
-3. **Prune pending pipeline** — bulk-verify remaining URLs and move closed ones to Done
-4. **Consider broadening search** — add new portals/companies or expand geographic/domain filters
-5. **Direct company monitoring** — for top-priority employers (J&J, Citi, EY, Cognizant), consider monitoring their careers pages directly rather than relying on aggregator discovery
+- Top Mistake:
+  - None this run (clean execution). The systemic issue is scan cadence — the pipeline's 4-day gap is the root cause of zero yield.
+
+- Top Improvement Opportunity:
+  - Daily automated scans with same-day evaluation of any role scoring 3.5+ would dramatically improve yield. The current batch-and-wait model is losing candidates to market velocity.
 
 ---
 
-## Run 2 — Anthropic Evaluations + Full Verification Sweep
+## Portal Scan Detail
 
-### Anthropic Batch Evaluation (11 roles)
+### Agent 1: Consulting / Tech / AI Companies
+- Channels: Citi, ServiceNow, EY, J&J, Deloitte, Accenture, Cognizant, CoreWeave, OpenAI, IBM, Booz Allen, Dice, LinkedIn
+- New URLs found: 5 genuinely new
+- Evaluable: 0 (all 5 closed on verification)
+- Skipped: 3 (domain mismatch, duplicate)
 
-Evaluated all 11 Anthropic TPM/PM roles discovered in portal scans:
+### Agent 2: Greenhouse / Ashby / Lever Portals
+- Channels: Anthropic API, Glean API, 4 search queries across boards.greenhouse.io, jobs.ashbyhq.com, jobs.lever.co
+- New URLs found: 11 (all Anthropic)
+- Evaluated: 2 at 3.0/5 (#484 TPM Life Sciences, #485 TPM SOX Compliance)
+- Skipped: 9 (specialized ML/research/domain mismatch)
 
-| # | Role | Score | Disposition |
-|---|------|-------|-------------|
-| — | TPM Model Quality & Benchmarks | — | SKIP — specialized ML benchmarking |
-| — | TPM Model Training & Quality | — | SKIP — specialized ML training infra |
-| — | TPM Engineering Productivity | — | SKIP — specialized dev-tools platform |
-| — | TPM AI Safety (Alignment Science) | — | SKIP — research-adjacent |
-| — | TPM Inference | — | SKIP — specialized ML serving |
-| — | TPM AI Safety (Alignment Finetuning) | — | SKIP — research-adjacent |
-| — | TPM Platform | — | SKIP — cloud infra platform (3 CS but Anthropic bar) |
-| — | TPM Research Infrastructure | — | SKIP — ML research infra |
-| — | TPM Trust & Safety | — | SKIP — content moderation domain |
-| 484 | TPM Life Sciences | 3.0/5 | MONITOR — no domain blocker, CS-1/CS-5 fit |
-| 485 | TPM SOX Compliance | 3.0/5 | MONITOR — CS-7 strong but specialized domain gap |
+### Agent 3: Financial Services / Healthcare
+- Channels: Citi, Goldman Sachs, JPMorgan, Prudential, MetLife, J&J, Merck, UnitedHealth Group
+- New URLs found: 1 (JPMorgan Lead TPM Data Tech Risk & Controls — JC — $147-200K)
+- Closures verified: 21 pending URLs confirmed closed
+- Bot-blocked: J&J, ServiceNow, Cognizant, Deloitte (Cloudflare 403)
 
-**Reports generated:** #484, #485 (both at 3.0/5, below 4.0 apply threshold)
+---
 
-### Full Pipeline Verification Sweep
+## Evaluations
 
-Verified all pending pipeline entries (~80+ URLs) via Playwright. Results:
+| # | Company | Role | Score | Disposition | Label |
+|---|---------|------|-------|-------------|-------|
+| 484 | Anthropic | TPM Life Sciences | 3.0/5 | MONITOR | [SECONDARY TARGET ROLE] |
+| 485 | Anthropic | TPM SOX Compliance | 3.0/5 | MONITOR | [SECONDARY TARGET ROLE] |
 
-- **21 entries confirmed CLOSED** — marked with strikethrough in pipeline.md
-- **Closures span:** Cocoon, SuccessKPI, Box, Automattic, Janea, Softrams, Altarum, Phizenix, Xebia, EY (3), Citi (2), CoreWeave, Palantir IS PM, Booz Allen, Nava/QBA, GovCIO, Bloomreach, Transcarent
-- **1 new discovery:** JPMorgan Lead TPM Data Tech Risk & Controls — Jersey City — $147-200K (found via Dice similar-jobs during verification)
-- **Unverifiable (bot-blocked):** J&J (Cloudflare 403), ServiceNow (403), Cognizant (403), Deloitte (406) — recommend manual check
-- **Still open but SKIP:** Palantir TPM DC (clearance/location mismatch)
+Both roles at the 3.0/5 threshold. Life Sciences has CS-1/CS-5 fit, explicitly says life sciences background not required. SOX Compliance has 5 CS engaged but specialized SOX program experience gap. Neither recommended for immediate application unless no stronger options exist.
 
-### Portal Scan Status
+---
 
-5th consecutive scan returning near-zero new results across all 35 tracked companies and 12 search queries. Configuration is fully saturated — same URLs recycling.
+## Pipeline Attrition (Critical Finding)
 
-### Pipeline State (End of Day)
+21 pending URLs from Nov 13-26 scans confirmed CLOSED:
 
-- **Reports:** 485 total (latest: #485 Anthropic TPM SOX Compliance)
-- **Scan-history entries:** 987+
-- **Commits:** 3 today (`3cc8b5b` scan, `d3555d9` Anthropic evals, `758bcc5` closure sweep)
-- **Branch:** `claude/magical-gauss-d4z558` — pushed to origin
+| Company | Role | Original Scan | Status |
+|---------|------|---------------|--------|
+| Cocoon | TPM | Nov 26 | 404 |
+| SuccessKPI | Sr TPM Director | Nov 26 | No openings |
+| Box | Agile Practitioner | Nov 26 | Redirects |
+| Automattic | AI Ops Manager | Nov 20 | 404 |
+| Janea Systems | AI Innovation Lead | Nov 20 | 404 |
+| Softrams | Sr Program Manager | Nov 20 | 404 |
+| Altarum | Agile PM | Nov 20 | 404 |
+| Phizenix | RTE NYC | Nov 19 | 404 |
+| Xebia | Agile/PM | Nov 19 | 404 |
+| EY | Service Delivery Mgr | Nov 26 | No longer available |
+| EY | CT Tech Activation PM | Nov 19 | No longer available |
+| EY | AI Technical PM | Nov 19 | No longer available |
+| Citi | Program Mgmt SVP | Nov 26 | 404 |
+| Citi | PM Lead Product Dev | Nov 19 | 404 |
+| CoreWeave | Bare Metal TPM | Nov 19 | 404 |
+| Palantir | IS PM NYC | Nov 13 | 404 |
+| Booz Allen | AI PM McLean | Nov 13 | 404 |
+| Nava/QBA | Program Manager | Nov 13 | 404 |
+| GovCIO | Program Manager | Nov 13 | 404 |
+| Bloomreach | Director TPM | Nov 20 | 404 |
+| Transcarent | TPM | Nov 20 | 404 |
 
-### Action Items for User
+**Root cause:** Market velocity — PM/TPM postings in NJ/NY/Remote close within 3-5 days.
 
-1. **Manual verification needed:** J&J (5 roles), ServiceNow (7 roles), Cognizant (1 role) — bot-blocked, cannot auto-verify
-2. **New JPMorgan lead:** Lead TPM Data Tech Risk & Controls (JC, $147-200K) — evaluate if interested
-3. **Anthropic MONITOR roles:** #484 Life Sciences, #485 SOX Compliance — both 3.0/5, apply only if no stronger options
-4. **Portal saturation:** Consider adding new companies/portals or broadening search terms
-5. **Market velocity:** Entries closing within 3-5 days — evaluate high-priority URLs within 24h of discovery
+---
+
+## Action Items for User
+
+1. **Manual verification needed:** J&J (5 roles), ServiceNow (7 roles), Cognizant (1 role) — bot-blocked during scan
+2. **New JPMorgan lead:** Lead TPM Data Tech Risk & Controls — Jersey City — $147-200K — evaluate if interested
+3. **Anthropic 3.0/5 roles:** #484 Life Sciences, #485 SOX Compliance — apply only if no stronger options
+4. **20+ prepared resumes pending:** Multiple roles from Sep-Nov have "awaiting Erick's go" status — submit before they close
+5. **Portal saturation:** Consider adding new companies/portals or broadening search terms
+
+---
+
+## Pipeline Health
+
+- `node merge-tracker.mjs` — ✅ No pending additions
+- `node verify-pipeline.mjs` — ✅ 0 errors, 1 warning (pre-existing #108/#109 Glean false positive)
+- Reports: 485 total
+- Scan-history: 993 entries
+- Branch: `claude/magical-gauss-d4z558` — pushed to origin
+
+---
+
+## Validation Check
+
+- No vague language: ✅
+- At least 1 insight: ✅ (market velocity insight — 3-5 day closure window)
+- Numeric fields filled: ✅
+- File written successfully: ✅
