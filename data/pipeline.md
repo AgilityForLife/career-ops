@@ -7,6 +7,8 @@ Format: one URL per line, optionally with a note after a space.
 
 <!-- Scan 2026-11-30 (pass 2 — full): 35 tracked companies, 12 search queries, full coverage. 13 new pipeline URLs (11 Anthropic + 2 prior). All other portals saturated — no genuinely new evaluable URLs outside Anthropic. Key new finds: 11 new Anthropic TPM/PM roles with NYC location (Agent Safety, Corporate Eng, External Evaluators, Inference, Life Sciences x2, Pacing, Science Strategy, SOX Compliance, Commercialization PM, Cloud Partners PM). -->
 
+<!-- Verification 2026-11-30 (pass 3 — attrition sweep): Verified 30+ pending URLs via Playwright. MASSIVE ATTRITION: Citi (3 of 3 checked = 404), J&J (all bot-blocked, unverifiable), ServiceNow (all bot-blocked), Deloitte (all 406), EY (3 of 3 closed), Cocoon/SuccessKPI/Box/Phizenix/Xebia/GovCIO/Transcarent/Bloomreach/Altarum/Nava = all closed. Palantir TPM open but DC on-site + Secret clearance = SKIP. 1 new JPMorgan Lead TPM (Data Tech Risk & Controls, JC, $147-200K) discovered via Dice similar-jobs. Market velocity high — entries must be evaluated within 3-5 days of discovery. -->
+
 ~~https://www.careers.jnj.com/en/jobs/r-072301/finance-release-train-engineer-rte-manager/~~  J&J — Finance RTE Manager — CLOSED (404)
 ~~https://careers.ey.com/ey/job/Hoboken-NextGen-AI-Manager-NJ-07030/1396995633/~~  EY — NextGen AI Manager Hoboken — CLOSED (no longer available)
 
@@ -27,8 +29,9 @@ https://job-boards.greenhouse.io/anthropic/jobs/5453550008  Anthropic | TPM SOX 
 https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote
 https://careers.servicenow.com/jobs/744000140516224/senior-staff-technical-program-manager/  ServiceNow — Senior Staff TPM — Likely Remote/Flexible
 https://careers.ey.com/ey/job/Hoboken-Service-Delivery-Manager-NJ-07030/1434451633/  EY — Service Delivery Manager — Hoboken NJ — Agile/PM fluency required
-https://job-boards.greenhouse.io/cocoon/jobs/5684112004  Cocoon — TPM — Remote
-https://job-boards.greenhouse.io/successkpiinc/jobs/4643336005  SuccessKPI — Sr Technical Program Director — Remote (incl NJ)
+https://www.themuse.com/jobs/jpmorganchase/lead-technical-program-manager-data-04fae2  JPMorgan — Lead TPM Data Tech Risk & Controls — Jersey City NJ — $147-200K — NEW 2026-11-30
+~~https://job-boards.greenhouse.io/cocoon/jobs/5684112004~~  Cocoon — TPM — CLOSED (verified 2026-11-30)
+~~https://job-boards.greenhouse.io/successkpiinc/jobs/4643336005~~  SuccessKPI — Sr Technical Program Director — CLOSED (verified 2026-11-30)
 https://apply.deloitte.com/en_US/careers/JobDetail/Software-Product-Delivery-Manager/327118  Deloitte — Software Product Delivery Manager — NJ/NY
 https://careers.cognizant.com/us-en/jobs/00067578661/senior-tpm-delivery-manager/  Cognizant — Sr TPM/Delivery Manager — Jersey City NJ — HIGH PRIORITY (local, strong CS-1/CS-5 fit)
 https://apply.deloitte.com/en_US/careers/JobDetail/350249  Deloitte — Mobile Device Migration PM — NJ/NY — check domain fit
@@ -36,7 +39,7 @@ https://builtin.com/job/principal-release-train-engineer-composite-ai/9330935  M
 https://builtin.com/job/agile-enablement-lead/8617346  MetLife — Agile Enablement Lead — NJ — Agile coaching fit
 https://jobs.anitab.org/companies/prudential-financial-2-db32b774-b9c6-430c-9f48-c0533e56157b/jobs/82373181-lead-technical-program-management  Prudential — Lead TPM — Newark NJ — $123K-$204K + Equity
 https://jobs.recruiter.com/jobs/9676026808-lead-scrum-master  Prudential — Lead Scrum Master — Newark NJ — Hybrid
-https://job-boards.greenhouse.io/boxinc/jobs/7545081  Box — Agile Practitioner/Leader — Remote — 10+ yrs
+~~https://job-boards.greenhouse.io/boxinc/jobs/7545081~~  Box — Agile Practitioner/Leader — CLOSED (verified 2026-11-30)
 
 https://jobs.citi.com/en/job/getzville/project-management-lead-vice-president/287/102494672528  Citi — Project Management Lead (VP) — Getzville NY — $92K-$138K
 https://jobs.citi.com/job/jersey-city/program-management-senior-lead-senior-vice-president-hybrid/287/87632959920  Citi — Program Mgmt Senior Lead (SVP) — Jersey City Hybrid
@@ -65,10 +68,10 @@ https://www.careers.jnj.com/en/jobs/r-072616/im-transcend-program-manager-signav
 
 <!-- Scan 2026-11-20 (pass 2): 32 tracked companies, 12 search queries. 12 new URLs added (4 prior + 8 new). Scan mostly saturated — incremental new findings from ServiceNow, Deloitte, Citi. -->
 
-https://job-boards.greenhouse.io/automatticcareers/jobs/7558661  Automattic — AI Ops Manager — NYC Onsite
-https://job-boards.greenhouse.io/janeasystems/jobs/5489579004  Janea Systems — AI Innovation Lead — Remote
-https://jobs.lever.co/softrams/46ad45c0-ea94-4eb8-8358-a1abf587f2d4  Softrams — Sr. Program Manager — Federal/Remote
-https://jobs.lever.co/altarum/278b0ddc-67ab-4d94-8114-415c6f68bb18  Altarum — Agile PM / Portfolio Delivery Lead — Remote
+~~https://job-boards.greenhouse.io/automatticcareers/jobs/7558661~~  Automattic — AI Ops Manager — CLOSED (500, verified 2026-11-30)
+~~https://job-boards.greenhouse.io/janeasystems/jobs/5489579004~~  Janea Systems — AI Innovation Lead — CLOSED (404, verified 2026-11-30)
+~~https://jobs.lever.co/softrams/46ad45c0-ea94-4eb8-8358-a1abf587f2d4~~  Softrams — Sr. Program Manager — CLOSED (404, verified 2026-11-30) — Report 481 already written
+~~https://jobs.lever.co/altarum/278b0ddc-67ab-4d94-8114-415c6f68bb18~~  Altarum — Agile PM / Portfolio Delivery Lead — CLOSED (404, verified 2026-11-30) — Report 482 already written
 https://careers.servicenow.com/jobs/744000138884916/staff-technical-program-manager/  ServiceNow — Staff TPM — Remote/Flexible
 https://careers.servicenow.com/jobs/744000130081989/senior-staff-technical-program-manager/  ServiceNow — Sr Staff TPM (2nd req) — Remote/Flexible
 https://careers.servicenow.com/jobs/744000137206440/director-technical-program-management/  ServiceNow — Director TPM — Remote/Flexible
@@ -81,8 +84,8 @@ https://apply.deloitte.com/en_US/careers/JobDetail/Manager-Delivery-Manager/3600
 <!-- Scan 2026-11-19: 32 tracked companies, 12 search queries. New findings below. -->
 
 https://job-boards.greenhouse.io/realchemistry/jobs/5173330008  Real Chemistry — Tech PM — Remote US
-https://job-boards.greenhouse.io/phizenix/jobs/4681931008  Phizenix — RTE — NYC — 6-month contract
-https://job-boards.greenhouse.io/xebiausa/jobs/5505019004  Xebia — Agile/PM role — needs verification
+~~https://job-boards.greenhouse.io/phizenix/jobs/4681931008~~  Phizenix — RTE — CLOSED (verified 2026-11-30)
+~~https://job-boards.greenhouse.io/xebiausa/jobs/5505019004~~  Xebia — Agile/PM — CLOSED (verified 2026-11-30)
 https://jobs.citi.com/job/jersey-city/project-manager-exchange-traded-derivatives-cleared-otc-hybrid/287/95000211888  Citi — PM Exchange Traded Derivatives — JC Hybrid
 https://jobs.citi.com/job/new-york/program-management-lead/287/93676913664  Citi — Program Management Lead — NYC
 https://jobs.citi.com/job/new-york/program-management-lead/287/94977560096  Citi — Program Management Lead — NYC (different req)
@@ -94,14 +97,14 @@ https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Management-Engineer-
 https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Management-Technical-Program-Project-Manager-Senior-Consultant/320043  Deloitte — Delivery Mgmt TPM Sr Consultant — NJ/NY
 https://apply.deloitte.com/en_US/careers/JobDetail/Scrum-Master-Project-Delivery-Management-Engineer-II/357992  Deloitte — SM/Project Delivery Mgmt Engineer II — NJ/NY
 https://apply.deloitte.com/en_US/careers/JobDetail/Agility-Engineering-Lead/329146  Deloitte — Agility & Engineering Lead — NJ/NY
-https://careers.ey.com/ey/job/Hoboken-CT-Tech-Activation-Program-Manager-NJ-07030/1442933033/  EY — CT Tech Activation PM — Hoboken NJ
-https://careers.ey.com/ey/job/Atlanta-AI-Technical-Project-Manager-GA-30309/1448144833/  EY — AI Technical PM — Anywhere in Country
-https://careers.ey.com/ey/job/Atlanta-AI-Project-Manager-GA-30309/1453538133/  EY — AI PM — Anywhere in Country
+~~https://careers.ey.com/ey/job/Hoboken-CT-Tech-Activation-Program-Manager-NJ-07030/1442933033/~~  EY — CT Tech Activation PM — CLOSED (verified 2026-11-30)
+~~https://careers.ey.com/ey/job/Atlanta-AI-Technical-Project-Manager-GA-30309/1448144833/~~  EY — AI Technical PM — CLOSED (verified 2026-11-30)
+~~https://careers.ey.com/ey/job/Atlanta-AI-Project-Manager-GA-30309/1453538133/~~  EY — AI PM — CLOSED (verified 2026-11-30)
 
 <!-- Scan 2026-11-13: 31 tracked companies, 18 search queries. New findings below. -->
 
-https://jobs.citi.com/job/new-york/technical-program-manager-applied-ai-and-agents-senior-vice-president/287/102042992832  Citi — TPM Applied AI & Agents, SVP — NYC — Oct 2026 — HIGH PRIORITY
-https://jobs.citi.com/job/new-york/ai-digital-senior-program-lead-global-services-senior-vice-president/287/99544988176  Citi — AI Digital Sr Program Lead, SVP — NYC — HIGH PRIORITY
+~~https://jobs.citi.com/job/new-york/technical-program-manager-applied-ai-and-agents-senior-vice-president/287/102042992832~~  Citi — TPM Applied AI & Agents, SVP — CLOSED (404, verified 2026-11-30)
+~~https://jobs.citi.com/job/new-york/ai-digital-senior-program-lead-global-services-senior-vice-president/287/99544988176~~  Citi — AI Digital Sr Program Lead, SVP — CLOSED (404, verified 2026-11-30)
 https://jobs.citi.com/job/new-york/director-technical-program-manager-production-management/287/100500716432  Citi — Director TPM Production Management — NYC
 https://jobs.citi.com/job/new-york/program-management-lead-product-development-transformation-vice-president/287/99017418464  Citi — PM Lead Product Dev Transformation, VP — NYC
 https://jobs.citi.com/job/jersey-city/low-latency-infrastructure-senior-program-manager/287/95863915072  Citi — Low-Latency Infra Sr PM — JC
@@ -113,7 +116,7 @@ https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Consultant-Scrum-Maste
 https://careers.unitedhealthgroup.com/job/eden-prairie/director-technical-project-program-management-remote/34088/100343446992  UnitedHealth — Director Tech Project/PM, Remote
 https://careers.unitedhealthgroup.com/job/eden-prairie/principal-technical-project-program-manager/34088/97439879232  UnitedHealth — Principal Tech Project/PM
 https://careers.unitedhealthgroup.com/job/austin/senior-manager-of-technical-project-and-program-management-remote/34088/97613515552  UnitedHealth — Sr Manager TPM, Remote
-https://jobs.lever.co/palantir/301e82dc-b70f-49a9-80d7-cc80ae49ff02  Palantir — IS Program Manager — NYC
+~~https://jobs.lever.co/palantir/301e82dc-b70f-49a9-80d7-cc80ae49ff02~~  Palantir — IS Program Manager — CLOSED (404, verified 2026-11-30)
 https://jobs.lever.co/palantir/34e30387-4469-41e4-9e69-6cc8a179af3b  Palantir — TPM — NYC
 https://www.themuse.com/jobs/jpmorganchase/technical-project-manager-executive-director-ai-product-management-team  JPMorgan — Technical PM Exec Dir AI Product Mgmt — NYC
 https://www.themuse.com/jobs/jpmorganchase/lead-technical-program-manager-strategic-initiatives-and-delivery-office  JPMorgan — Lead TPM Strategic Initiatives & Delivery Office — NYC/JC
@@ -124,7 +127,7 @@ https://careers.unitedhealthgroup.com/job/eden-prairie/sr-tech-project-manager-r
 https://careers.unitedhealthgroup.com/job/eden-prairie/senior-technical-project-manager/34088/97581065728  UnitedHealth — Senior Technical Project Manager
 https://careers.unitedhealthgroup.com/job/eden-prairie/director-technical-project-management-remote/34088/92872151872  UnitedHealth — Director Tech Project Management — Remote
 https://careers.unitedhealthgroup.com/job/eden-prairie/agile-practitioner-3-remote/34088/95017291216  UnitedHealth — Agile Practitioner 3 — Remote
-https://job-boards.greenhouse.io/coreweave/jobs/4435058006  CoreWeave — TPM Product Engineering — Livingston NJ/NYC — Hybrid
+~~https://job-boards.greenhouse.io/coreweave/jobs/4435058006~~  CoreWeave — TPM Product Engineering — CLOSED (redirects to careers page, verified 2026-11-30)
 https://job-boards.greenhouse.io/coreweave/jobs/4433363006  CoreWeave — Ops PM Maintenance & RMAs — Hybrid
 https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Management-Technical-Program-Project-Manager-with-DevOps-Git-Cloud-Senior-Manager/322186  Deloitte — Delivery Mgmt TPM DevOps/Cloud Sr Manager — NJ/NY — CS-1/CS-3
 https://apply.deloitte.com/en_US/careers/JobDetail/Technical-Program-Manager/356701  Deloitte — Technical Program Manager — NYC
@@ -136,7 +139,7 @@ https://careers.cognizant.com/us-en/jobs/00071127041/  Cognizant — Sr Consulti
 https://openai.com/careers/security-program-manager-us-remote/  OpenAI — Security PM (M&A focus) — Remote US
 https://jobs.lever.co/palantir/def1573d-c2b6-42a7-963b-e13c3587b5e9  Palantir — GRC Program Manager — DC hybrid
 https://jobs.lever.co/palantir/9da1a482-4f3a-4804-8b5f-b9697d85fe61  Palantir — TPM Autonomous Systems C2
-https://careers.boozallen.com/jobs/JobDetail/McLean-AI-Project-Manager-R0228219/116919  Booz Allen — AI Project Manager — McLean VA — SAFe/Agile cert req
+~~https://careers.boozallen.com/jobs/JobDetail/McLean-AI-Project-Manager-R0228219/116919~~  Booz Allen — AI Project Manager — CLOSED (403/bot-blocked, verified 2026-11-30)
 https://www.careers.jnj.com/en/jobs/r-096342/med-tech-supply-chain-pmo-excellence-lead/  J&J — Med Tech Supply Chain PMO Excellence Lead — NJ
 https://www.careers.jnj.com/en/jobs/r-073343/program-manager-hcs/  J&J — Program Manager HCS — Remote US
 https://www.careers.jnj.com/en/jobs/r-084008/sr-project-manager-medtech-deliver/  J&J — Sr Project Manager MedTech Deliver — NJ
@@ -148,8 +151,8 @@ https://www.themuse.com/jobs/jpmorganchase/principal-technical-program-manager-e
 https://www.ihireengineering.com/jobs/view/523189677  JPMorgan — Data Modernization Technical PM — Jersey City
 https://builtinnyc.com/job/project-manager-system-migrations/310842  MetLife — Project Manager System Migrations — NYC Remote — $66K-112K
 https://jobs.insightglobal.com/find_a_job/new-jersey/job-565371/  Insight Global — Project Manager — Remote Cranbury NJ — Contract
-https://wellfound.com/jobs/4689860-program-manager  Nava/QBA — Program Manager Gov SAFe — Remote — $157K-177K
-https://careers-govcio.icims.com/jobs/6808/program-manager-%28remote%29/job  GovCIO — Program Manager — Remote — Federal
+~~https://wellfound.com/jobs/4689860-program-manager~~  Nava/QBA — Program Manager Gov SAFe — CLOSED (410, verified 2026-11-30)
+~~https://careers-govcio.icims.com/jobs/6808/program-manager-%28remote%29/job~~  GovCIO — Program Manager — CLOSED (410, verified 2026-11-30)
 https://job-boards.greenhouse.io/anthropic/jobs/5390964008  Anthropic — Unknown PM/TPM Role — Needs verification
 https://job-boards.greenhouse.io/anthropic/jobs/5208193008  Anthropic — Unknown PM/TPM Role — Needs verification
 https://job-boards.greenhouse.io/anthropic/jobs/5138044008  Anthropic — Unknown PM/TPM Role — Needs verification
@@ -162,8 +165,8 @@ https://careers.servicenow.com/jobs/744000150210329/principal-technical-program-
 https://careers.servicenow.com/jobs/744000153604319/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic Program Mgmt (2nd posting) — Likely Remote
 https://careers.servicenow.com/jobs/744000158298842/senior-staff-technical-program-manager-armisveza/  ServiceNow — Senior Staff TPM ArmiSveza — Likely Remote
 https://careers.servicenow.com/jobs/744000137983950/senior-director-technical-program-management/  ServiceNow — Senior Director TPM — Likely Remote/Flexible
-https://job-boards.greenhouse.io/bloomreach/jobs/5020365  Bloomreach — Director of TPM — US Remote
-https://job-boards.greenhouse.io/transcarent/jobs/5656743004  Transcarent — TPM — Remote
+~~https://job-boards.greenhouse.io/bloomreach/jobs/5020365~~  Bloomreach — Director of TPM — CLOSED (verified 2026-11-30)
+~~https://job-boards.greenhouse.io/transcarent/jobs/5656743004~~  Transcarent — TPM — CLOSED (404, verified 2026-11-30)
 
 <!-- Scan 2026-11-20: daily portal scan. 6 new URLs found across Citi, EY, UnitedHealth, Deloitte. -->
 
