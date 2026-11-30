@@ -5,6 +5,23 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
+<!-- Scan 2026-11-30 (pass 2 — full): 35 tracked companies, 12 search queries, full coverage. 13 new pipeline URLs (11 Anthropic + 2 prior). All other portals saturated — no genuinely new evaluable URLs outside Anthropic. Key new finds: 11 new Anthropic TPM/PM roles with NYC location (Agent Safety, Corporate Eng, External Evaluators, Inference, Life Sciences x2, Pacing, Science Strategy, SOX Compliance, Commercialization PM, Cloud Partners PM). -->
+
+~~https://www.careers.jnj.com/en/jobs/r-072301/finance-release-train-engineer-rte-manager/~~  J&J — Finance RTE Manager — CLOSED (404)
+~~https://careers.ey.com/ey/job/Hoboken-NextGen-AI-Manager-NJ-07030/1396995633/~~  EY — NextGen AI Manager Hoboken — CLOSED (no longer available)
+
+https://job-boards.greenhouse.io/anthropic/jobs/5398328008  Anthropic — Commercialization Program Manager — NYC/SF/Seattle
+https://job-boards.greenhouse.io/anthropic/jobs/5491573008  Anthropic — Program Manager, Cloud Partners — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5460216008  Anthropic — TPM, Agent Safety & Security — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5453548008  Anthropic — TPM, Corporate Engineering — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5479122008  Anthropic — TPM, External Evaluators — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5453262008  Anthropic — TPM, Inference — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5439391008  Anthropic — TPM, Life Sciences — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5481980008  Anthropic — TPM, Life Sciences Research (Genetic Medicine) — Boston/SF/NYC/Seattle
+https://job-boards.greenhouse.io/anthropic/jobs/5479135008  Anthropic — TPM, Pacing — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5455454008  Anthropic — TPM, Science Strategy & Communications — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5453550008  Anthropic — TPM, SOX Compliance — SF/NYC
+
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
 
 https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote
