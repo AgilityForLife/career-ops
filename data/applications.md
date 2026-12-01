@@ -2,6 +2,8 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 484 | 2026-12-01 | ServiceNow | Sr Staff TPM — VCSAM | 3.9/5 | Evaluada | ❌ | [484](reports/484-servicenow-sr-staff-tpm-vcsam-2026-12-01.md) | PRIMARY — Flexible/Remote; $190.9-334.1K; CS-1/CS-3/CS-4/CS-5/CS-7; security domain gap; delivery-governance focus; APPLY |
+| 485 | 2026-12-01 | Deloitte | Manager, Program & Project Management (MPPM) | 3.2/5 | Evaluada | ❌ | [485](reports/485-deloitte-manager-program-project-management-2026-12-01.md) | SECONDARY — Human Capital practice; CS-1/CS-5; GenAI req differentiator; $128-252.5K; closes Dec 4; travel 0-50% concern |
 | 480 | 2026-11-26 | ServiceNow | Director TPM | 3.8/5 | Evaluada | ❌ | [480](reports/480-servicenow-director-tpm-2026-11-26.md) | SECONDARY — AI-native PM req; CS-1/CS-5; $200K+ est; verify remote |
 | 481 | 2026-11-26 | Softrams | Sr Program Manager (Federal) | 3.5/5 | Evaluada | ❌ | [481](reports/481-softrams-sr-program-mgr-federal-2026-11-26.md) | SECONDARY — remote; federal healthcare IT; CS-1/CS-5/CS-7; verify comp |
 | 482 | 2026-11-26 | Altarum | Agile PM / Portfolio Delivery Lead | 3.8/5 | Evaluada | ❌ | [482](reports/482-altarum-agile-pm-portfolio-delivery-2026-11-26.md) | PRIMARY — remote; 6.5 CS; portfolio-level Agile delivery; SAFe CS-6 req; APPLY |

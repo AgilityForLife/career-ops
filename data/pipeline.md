@@ -5,6 +5,11 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
+<!-- Scan 2026-12-01: 32 tracked companies, 12 search queries. 2 new evaluable URLs added (ServiceNow VCSAM TPM, Deloitte MPPM Manager). Scan heavily saturated — 5th consecutive scan with diminishing returns from portals.yml search queries. Key new find: ServiceNow Sr Staff TPM VCSAM (Nov 17, strong CS-1/CS-3/CS-4/CS-5/CS-7 fit, $190-334K). Deloitte MPPM closes Dec 4 (urgent). Several new UHG/J&J URLs 404'd on direct fetch. Citi AI Transformation Group Manager is engineering management (not PM/delivery) — skipped. Calendly Sr TPM appears closed. CyberMedia TPM page redirected to board index. 8+ additional new URLs logged to scan-history as added/skipped (domain mismatch, location, closed). -->
+
+https://careers.servicenow.com/jobs/744000162185079/senior-staff-technical-program-manager-vulnerability-configuration-attack-surface-management/  ServiceNow — Sr Staff TPM Vulnerability/VCSAM — Flexible/Remote — $190.9-334.1K — Nov 2026 — HIGH PRIORITY
+https://apply.deloitte.com/en_US/careers/InviteToApply?jobId=375375  Deloitte — Manager Program & Project Management (MPPM) — 44 US locs — $128-252.5K — CLOSES DEC 4
+
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
 
 https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote
