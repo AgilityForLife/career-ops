@@ -37,15 +37,15 @@ https://coreweave.com/careers/job?4730704006  CoreWeave — Sr TPM Security Prog
 https://coreweave.com/careers/job?4730726006  CoreWeave — Sr TPM Security Risk & M&A Security — Manhattan NY — security domain
 https://coreweave.com/careers/job?4717269006  CoreWeave — Sr TPM Compute Firmware — Manhattan NY — hardware-adjacent
 
-https://jobs.citi.com/job/new-york/project-management-lead/287/81532951088  Citi — Project Management Lead — NYC (Citigroup Global Markets)
-https://jobs.citi.com/job/new-york/citi-wealth-head-of-program-management-governance-and-agile-transformation-director/287/78206315104  Citi — Head of PM, Governance & Agile Transformation (Director) — NYC
-https://jobs.citi.com/job/jersey-city/it-business-lead-analyst-project-manager-c13-jersey-city-new-york/287/76949799968  Citi — IT Business Lead Analyst/PM C13 — JC/NYC
+<!-- CLOSED 2026-12-02: https://jobs.citi.com/job/new-york/project-management-lead/287/81532951088  Citi — Project Management Lead — NYC — 404 -->
+<!-- CLOSED 2026-12-02: https://jobs.citi.com/job/new-york/citi-wealth-head-of-program-management-governance-and-agile-transformation-director/287/78206315104  Citi — Head of PM, Governance & Agile Transformation (Director) — NYC — 404 -->
+<!-- CLOSED 2026-12-02: https://jobs.citi.com/job/jersey-city/it-business-lead-analyst-project-manager-c13-jersey-city-new-york/287/76949799968  Citi — IT Business Lead Analyst/PM C13 — JC/NYC — 404 -->
 https://higher.gs.com/roles/181778  Goldman Sachs — PM GBM Electronic Trading Platform — NYC — $130-250K
 https://higher.gs.com/roles/179775  Goldman Sachs — Engineering Associate PM — NYC
 https://higher.gs.com/roles/152137  Goldman Sachs — Engineering Associate PM — NYC
 https://higher.gs.com/roles/140990  Goldman Sachs — Implementation & Execution PM Compliance Remediation VP — NYC
 https://higher.gs.com/roles/152916  Goldman Sachs — PM role (title TBD) — NYC
-https://builtin.com/job/senior-project-lead-control-functions-technology/8044177  MetLife — Senior Project Lead Control Functions Technology — NYC hybrid — posted 2 days ago
+<!-- CLOSED 2026-12-02: https://builtin.com/job/senior-project-lead-control-functions-technology/8044177  MetLife — Senior Project Lead — removed Jan 2026 -->
 
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
 
@@ -87,6 +87,8 @@ https://www.careers.jnj.com/en/jobs/r-081270/transcend-business-cutover-hypercar
 https://www.careers.jnj.com/en/jobs/r-083700/transcend-pmo-senior-operations-manager/  J&J — Transcend PMO Senior Ops Manager — Titusville NJ — ERP transformation
 https://www.careers.jnj.com/en/jobs/r-083324/sr-manager-program-success/  J&J — Sr Manager Program Success — NJ — needs domain check
 https://www.careers.jnj.com/en/jobs/r-072616/im-transcend-program-manager-signavio/  J&J — IM Transcend PM Signavio — NJ — process mining/ERP
+https://www.careers.jnj.com/en/jobs/r-084884/transcend-process-manager-otc/  J&J — Transcend Process Manager OTC — NJ — ERP/process, likely weak CS fit
+https://www.careers.jnj.com/en/jobs/r-072329/transcend-process-manager-gts/  J&J — Transcend Process Manager GTS — NJ — ERP/process, likely weak CS fit
 
 <!-- Scan 2026-11-20 (pass 2): 32 tracked companies, 12 search queries. 12 new URLs added (4 prior + 8 new). Scan mostly saturated — incremental new findings from ServiceNow, Deloitte, Citi. -->
 
