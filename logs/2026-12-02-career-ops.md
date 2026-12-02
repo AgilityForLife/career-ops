@@ -56,3 +56,38 @@ Greenhouse API direct calls broke through the "saturated" ceiling — web search
 - #488: CoreWeave Sr TPM → 4.4/5 PROCEED (6/7 CS, NJ, DCIM/asset migration)
 - #489: CoreWeave Staff TPM Infra Maintenance → 4.5/5 **HIGH PRIORITY** (6/7 CS, CS-3 dominant, NJ, $177-237K)
 - #490: CoreWeave TPM Engineering Excellence → 4.3/5 PROCEED (6/7 CS, CS-3 strong, NJ, CI/CD governance)
+
+## Continuation Session (Pass 2)
+
+### Financial Services Deep Scan
+- **Citi:** 3 new URLs found, all 3 confirmed closed (404)
+- **Goldman Sachs:** 5 new URLs found — higher.gs.com requires JS rendering, can't verify via WebFetch. Need manual browser check.
+  - PM GBM Electronic Trading ($130-250K) — /roles/181778
+  - 2x Engineering Associate PM — /roles/179775, /roles/152137
+  - Implementation PM Compliance Remediation VP — /roles/140990
+  - PM TBD — /roles/152916
+- **MetLife:** 1 new URL (Sr Project Lead Control Functions NYC) — confirmed closed (removed Jan 2026)
+
+### Full Coverage Verification (All Groups)
+Ran web searches for all 32 tracked companies + 12 search queries. Results: 100% saturation confirmed across Big Tech/AI, Consulting/Gov, Healthcare/Pharma, and all portals.yml queries. Zero new URLs beyond what prior session and Financial Services deep scan found.
+
+### Closure Audit: 20 Pipeline URLs Confirmed Closed
+| Company | Count | Details |
+|---------|-------|---------|
+| Citi | 5 | PM Lead, Head PM Director, IT Lead, TPM AI Agents SVP, AI Digital Sr PM SVP |
+| MetLife | 4 | Principal RTE, Agile Enablement Lead, Principal Tech PM, Director Agile Portfolio |
+| CoreWeave | 1 | TPM Enterprise Readiness |
+| EY | 1 | Service Delivery Manager Hoboken |
+| SuccessKPI | 1 | Sr Technical Program Director |
+| Prudential | 1 | Lead TPM Newark |
+| ServiceNow | 1 | Principal TPM Strategic PM |
+| Cognizant | 1 | Sr TPM/Delivery Manager JC (was HIGH PRIORITY) |
+| J&J | 1 | Sr Manager RTE (was HIGH PRIORITY, CS-6) |
+| Dice | 2 | PM CDAO JC, Agile PM/SM Digital Transformation |
+
+### Action Items
+1. **APPLY: CoreWeave #489** — Staff TPM Infra Maintenance, Livingston NJ, $177-237K, 4.5/5
+2. **Review: CoreWeave #488, #490** — Sr TPM and TPM Engineering Excellence, both 4.3-4.4/5
+3. **Evaluate: 9 remaining CoreWeave roles** still in pipeline (Sr TPM Security cluster + Capacity Delivery + Dev PM)
+4. **Manual verify: Goldman Sachs 5 URLs** — need browser access to higher.gs.com
+5. **Consider: Pipeline cleanup** — bulk-close stale URLs older than 30 days to reduce noise
