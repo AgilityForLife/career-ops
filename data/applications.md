@@ -2,6 +2,9 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 488 | 2026-12-02 | CoreWeave | Senior Technical Program Manager | 4.4/5 | Evaluada | ❌ | [488](reports/488-coreweave-sr-tpm-2026-12-02.md) | PROCEED: 6/7 CS. NJ-based. DCIM/asset migration, cross-functional delivery. $157-210K+equity. |
+| 489 | 2026-12-02 | CoreWeave | Staff TPM Infra Maintenance & Change Mgmt | 4.5/5 | Evaluada | ❌ | [489](reports/489-coreweave-staff-tpm-infra-maintenance-2026-12-02.md) | HIGH PRIORITY: 6/7 CS, CS-3 dominant match (CAB/change control). NJ. $177-237K+equity. Strongest batch match. |
+| 490 | 2026-12-02 | CoreWeave | TPM Engineering Excellence | 4.3/5 | Evaluada | ❌ | [490](reports/490-coreweave-tpm-engineering-excellence-2026-12-02.md) | PROCEED: 6/7 CS, CS-3 strong (CI/CD, release governance). NJ. $157-210K+equity. 7+ yrs TPM req. |
 | 484 | 2026-12-02 | Anthropic | AI Outcomes Manager, Financial Services | 2.8/5 | Evaluada | ❌ | [484](reports/484-anthropic-ai-outcomes-mgr-finserv-2026-12-02.md) | DO NOT APPLY — Customer Success role, not PM. $200-265K. |
 | 485 | 2026-12-02 | Anthropic | Commercialization Program Manager | 3.4/5 | Evaluada | ❌ | [485](reports/485-anthropic-commercialization-pm-2026-12-02.md) | APPLY w/ caveats — strong PM, billing domain gap. $190-300K. NYC hybrid. |
 | 486 | 2026-12-02 | Anthropic | Customer PM, Executive Briefings | 2.5/5 | Evaluada | ❌ | [486](reports/486-anthropic-customer-pm-exec-briefings-2026-12-02.md) | DO NOT APPLY — events/briefing role, not tech delivery. $255-320K. |
