@@ -5,6 +5,48 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
+<!-- Scan 2026-12-02 (complete): 32 tracked companies, 12 search queries + Greenhouse API direct calls. 38 genuinely new URLs added (24 pass 1-2 + 14 pass 3 via API). MAJOR FIND pass 3: 12 new CoreWeave TPM roles via Greenhouse API (most NJ/NYC-based, $170K+ range), Anthropic remote PM Cloud Partners. API-driven scan broke through "saturated" ceiling — direct-ATS queries found roles web search missed. Pass 2: Citi 3, Goldman 5, MetLife 1. Pass 1: Anthropic 3, MetLife 5, CoreWeave 3, Salesforce 2, Dice 2. -->
+
+https://job-boards.greenhouse.io/anthropic/jobs/5449415008  Anthropic — Customer Program Manager Executive Briefings — SF/NYC — NEW: AI company, PM role
+https://job-boards.greenhouse.io/anthropic/jobs/5398328008  Anthropic — Commercialization Program Manager — NYC/SF/SEA — NEW: AI company, PM role
+https://job-boards.greenhouse.io/anthropic/jobs/5391062008  Anthropic — AI Outcomes Manager Financial Services — Remote-Friendly US — NEW: AI+FinServ, strong domain
+https://builtin.com/job/agile-coach-enablement/4726091  MetLife — Agile Coach Enablement — NJ Hybrid — Agile coaching fit
+https://builtin.com/job/sr-agile-program-manager/7351733  MetLife — Sr Agile Program Manager — Cary NC Hybrid — location check needed
+https://builtin.com/job/principal-technology-program-manager/7779392  MetLife — Principal Technology Program Manager — NJ/NYC area — seniority fit
+https://builtin.com/job/director-agile-portfolio-management/3580569  MetLife — Director Agile Portfolio Management — NJ area — high seniority fit
+https://builtin.com/job/avp-enterprise-agile-enablement/3391651  MetLife — AVP Enterprise Agile Enablement — NJ area — Agile leadership
+https://builtin.com/job/vp-global-program-manager-erp-modernization-initiative/3814744  MetLife — VP Global PM ERP Modernization Initiative — NJ area — high seniority
+https://www.builtinnyc.com/job/technical-program-manager-enterprise-readiness/10049957  CoreWeave — TPM Enterprise Readiness — Livingston NJ/NYC — $177-237K — Hybrid
+https://builtin.com/job/staff-technical-program-manager-tpm-infrastructure-and-node-delivery/7601793  CoreWeave — Staff TPM Infrastructure & Node Delivery — NJ/NYC area
+https://builtin.com/job/technical-program-manager-nw-capacity-delivery/7201421  CoreWeave — TPM NW Capacity Delivery — Multi-location
+https://www.themuse.com/jobs/salesforce/agile-delivery-coach-senior-manager  Salesforce — Agile Delivery Coach Senior Manager — SF/Remote — Agile coaching fit
+https://www.themuse.com/jobs/salesforce/program-delivery-leader-multiple-levels  Salesforce — Program Delivery Leader Multiple Levels — Remote — Delivery lead fit
+https://www.dice.com/job-detail/a4dbd767-e4fd-4f93-9545-ad02b2bb25cf  Dice — Program Manager CDAO — Jersey City NJ — JPMorgan contract
+https://www.dice.com/job-detail/f0e8825d-25b0-4801-ade9-a3e9448b9a99  Dice — Agile PM / Scrum Master Digital Transformation — NYC area
+https://job-boards.greenhouse.io/anthropic/jobs/5491573008  Anthropic — Program Manager Cloud Partners — Remote-Friendly US — HIGH PRIORITY (remote PM at Anthropic!)
+https://coreweave.com/careers/job?4722350006  CoreWeave — Development PM Data Center Development — Livingston NJ/NYC — NJ-based PM
+https://coreweave.com/careers/job?4721022006  CoreWeave — Senior TPM — Livingston NJ/Manhattan NY/SF/Bellevue — NJ+NYC, strong CS-1/CS-3 fit
+https://coreweave.com/careers/job?4719921006  CoreWeave — Sr TPM Capacity Delivery — Livingston NJ/Manhattan NY — NJ+NYC
+https://coreweave.com/careers/job?4717272006  CoreWeave — Staff TPM Infrastructure Maintenance & Change Mgmt — Livingston NJ/Manhattan NY — NJ+NYC, CS-3 fit
+https://coreweave.com/careers/job?4729321006  CoreWeave — TPM Engineering Excellence — Livingston NJ/Manhattan NY — NJ+NYC, CS-3 fit
+https://coreweave.com/careers/job?4730711006  CoreWeave — Sr TPM Assurance Engineering — Manhattan NY
+https://coreweave.com/careers/job?4732868006  CoreWeave — Sr TPM Offensive Security — Manhattan NY — security domain
+https://coreweave.com/careers/job?4730698006  CoreWeave — Sr TPM Production IAM — Manhattan NY — security domain
+https://coreweave.com/careers/job?4730716006  CoreWeave — Sr TPM Product Security — Manhattan NY — security domain
+https://coreweave.com/careers/job?4730704006  CoreWeave — Sr TPM Security Program Operations — Manhattan NY — CS-7 fit (compliance/security)
+https://coreweave.com/careers/job?4730726006  CoreWeave — Sr TPM Security Risk & M&A Security — Manhattan NY — security domain
+https://coreweave.com/careers/job?4717269006  CoreWeave — Sr TPM Compute Firmware — Manhattan NY — hardware-adjacent
+
+https://jobs.citi.com/job/new-york/project-management-lead/287/81532951088  Citi — Project Management Lead — NYC (Citigroup Global Markets)
+https://jobs.citi.com/job/new-york/citi-wealth-head-of-program-management-governance-and-agile-transformation-director/287/78206315104  Citi — Head of PM, Governance & Agile Transformation (Director) — NYC
+https://jobs.citi.com/job/jersey-city/it-business-lead-analyst-project-manager-c13-jersey-city-new-york/287/76949799968  Citi — IT Business Lead Analyst/PM C13 — JC/NYC
+https://higher.gs.com/roles/181778  Goldman Sachs — PM GBM Electronic Trading Platform — NYC — $130-250K
+https://higher.gs.com/roles/179775  Goldman Sachs — Engineering Associate PM — NYC
+https://higher.gs.com/roles/152137  Goldman Sachs — Engineering Associate PM — NYC
+https://higher.gs.com/roles/140990  Goldman Sachs — Implementation & Execution PM Compliance Remediation VP — NYC
+https://higher.gs.com/roles/152916  Goldman Sachs — PM role (title TBD) — NYC
+https://builtin.com/job/senior-project-lead-control-functions-technology/8044177  MetLife — Senior Project Lead Control Functions Technology — NYC hybrid — posted 2 days ago
+
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
 
 https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote

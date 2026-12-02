@@ -2,6 +2,9 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 484 | 2026-12-02 | Anthropic | AI Outcomes Manager, Financial Services | 2.8/5 | Evaluada | ❌ | [484](reports/484-anthropic-ai-outcomes-mgr-finserv-2026-12-02.md) | DO NOT APPLY — Customer Success role, not PM. $200-265K. |
+| 485 | 2026-12-02 | Anthropic | Commercialization Program Manager | 3.4/5 | Evaluada | ❌ | [485](reports/485-anthropic-commercialization-pm-2026-12-02.md) | APPLY w/ caveats — strong PM, billing domain gap. $190-300K. NYC hybrid. |
+| 486 | 2026-12-02 | Anthropic | Customer PM, Executive Briefings | 2.5/5 | Evaluada | ❌ | [486](reports/486-anthropic-customer-pm-exec-briefings-2026-12-02.md) | DO NOT APPLY — events/briefing role, not tech delivery. $255-320K. |
 | 480 | 2026-11-26 | ServiceNow | Director TPM | 3.8/5 | Evaluada | ❌ | [480](reports/480-servicenow-director-tpm-2026-11-26.md) | SECONDARY — AI-native PM req; CS-1/CS-5; $200K+ est; verify remote |
 | 481 | 2026-11-26 | Softrams | Sr Program Manager (Federal) | 3.5/5 | Evaluada | ❌ | [481](reports/481-softrams-sr-program-mgr-federal-2026-11-26.md) | SECONDARY — remote; federal healthcare IT; CS-1/CS-5/CS-7; verify comp |
 | 482 | 2026-11-26 | Altarum | Agile PM / Portfolio Delivery Lead | 3.8/5 | Evaluada | ❌ | [482](reports/482-altarum-agile-pm-portfolio-delivery-2026-11-26.md) | PRIMARY — remote; 6.5 CS; portfolio-level Agile delivery; SAFe CS-6 req; APPLY |
