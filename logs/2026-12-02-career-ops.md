@@ -85,9 +85,26 @@ Ran web searches for all 32 tracked companies + 12 search queries. Results: 100%
 | J&J | 1 | Sr Manager RTE (was HIGH PRIORITY, CS-6) |
 | Dice | 2 | PM CDAO JC, Agile PM/SM Digital Transformation |
 
+## Pipeline Cleanup
+- **20 URLs confirmed closed** and marked in pipeline.md (Citi 5, MetLife 4, CoreWeave 1, EY 1, SuccessKPI 1, Prudential 1, ServiceNow 1, Cognizant 1, J&J 1, Dice 2)
+- **7 URLs marked as evaluated** (#484-490)
+- **2 new J&J URLs added** (Transcend Process Manager OTC + GTS — likely weak CS fit)
+- Pipeline health: OK (0 errors, 1 pre-existing warning)
+
+## Final Statistics
+- **New URLs found this scan:** 40 total (38 from web+API + 2 J&J)
+- **Evaluations completed:** 7 reports (#484-490)
+- **Strong fits (4.0+):** 3 — all CoreWeave NJ-based TPM roles
+- **Moderate fits (3.0-3.9):** 1 — Anthropic Commercialization PM
+- **Skips (<3.0):** 3 — Anthropic AI Outcomes Mgr, Customer PM Exec Briefings, PM Cloud Partners
+- **URLs closed on verification:** 20
+- **Pipeline entries remaining:** ~170+ pending evaluation
+- **Tracker total:** 319 entries
+
 ### Action Items
 1. **APPLY: CoreWeave #489** — Staff TPM Infra Maintenance, Livingston NJ, $177-237K, 4.5/5
 2. **Review: CoreWeave #488, #490** — Sr TPM and TPM Engineering Excellence, both 4.3-4.4/5
 3. **Evaluate: 9 remaining CoreWeave roles** still in pipeline (Sr TPM Security cluster + Capacity Delivery + Dev PM)
 4. **Manual verify: Goldman Sachs 5 URLs** — need browser access to higher.gs.com
 5. **Consider: Pipeline cleanup** — bulk-close stale URLs older than 30 days to reduce noise
+6. **Reconfigure Merck portal** — 7+ consecutive scans with zero ATS results

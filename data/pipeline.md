@@ -7,28 +7,28 @@ Format: one URL per line, optionally with a note after a space.
 
 <!-- Scan 2026-12-02 (complete): 32 tracked companies, 12 search queries + Greenhouse API direct calls. 38 genuinely new URLs added (24 pass 1-2 + 14 pass 3 via API). MAJOR FIND pass 3: 12 new CoreWeave TPM roles via Greenhouse API (most NJ/NYC-based, $170K+ range), Anthropic remote PM Cloud Partners. API-driven scan broke through "saturated" ceiling — direct-ATS queries found roles web search missed. Pass 2: Citi 3, Goldman 5, MetLife 1. Pass 1: Anthropic 3, MetLife 5, CoreWeave 3, Salesforce 2, Dice 2. -->
 
-https://job-boards.greenhouse.io/anthropic/jobs/5449415008  Anthropic — Customer Program Manager Executive Briefings — SF/NYC — NEW: AI company, PM role
-https://job-boards.greenhouse.io/anthropic/jobs/5398328008  Anthropic — Commercialization Program Manager — NYC/SF/SEA — NEW: AI company, PM role
-https://job-boards.greenhouse.io/anthropic/jobs/5391062008  Anthropic — AI Outcomes Manager Financial Services — Remote-Friendly US — NEW: AI+FinServ, strong domain
+<!-- EVALUATED #486 2026-12-02: https://job-boards.greenhouse.io/anthropic/jobs/5449415008  Anthropic — Customer PM Exec Briefings — 2.5/5 SKIP -->
+<!-- EVALUATED #485 2026-12-02: https://job-boards.greenhouse.io/anthropic/jobs/5398328008  Anthropic — Commercialization PM — 3.4/5 Apply w/ caveats -->
+<!-- EVALUATED #484 2026-12-02: https://job-boards.greenhouse.io/anthropic/jobs/5391062008  Anthropic — AI Outcomes Mgr FinServ — 2.8/5 SKIP -->
 https://builtin.com/job/agile-coach-enablement/4726091  MetLife — Agile Coach Enablement — NJ Hybrid — Agile coaching fit
 https://builtin.com/job/sr-agile-program-manager/7351733  MetLife — Sr Agile Program Manager — Cary NC Hybrid — location check needed
 https://builtin.com/job/principal-technology-program-manager/7779392  MetLife — Principal Technology Program Manager — NJ/NYC area — seniority fit
-https://builtin.com/job/director-agile-portfolio-management/3580569  MetLife — Director Agile Portfolio Management — NJ area — high seniority fit
+<!-- CLOSED 2026-12-02: https://builtin.com/job/director-agile-portfolio-management/3580569  MetLife — Director Agile Portfolio Management — closed -->
 https://builtin.com/job/avp-enterprise-agile-enablement/3391651  MetLife — AVP Enterprise Agile Enablement — NJ area — Agile leadership
 https://builtin.com/job/vp-global-program-manager-erp-modernization-initiative/3814744  MetLife — VP Global PM ERP Modernization Initiative — NJ area — high seniority
-https://www.builtinnyc.com/job/technical-program-manager-enterprise-readiness/10049957  CoreWeave — TPM Enterprise Readiness — Livingston NJ/NYC — $177-237K — Hybrid
+<!-- CLOSED 2026-12-02: https://www.builtinnyc.com/job/technical-program-manager-enterprise-readiness/10049957  CoreWeave — TPM Enterprise Readiness — closed -->
 https://builtin.com/job/staff-technical-program-manager-tpm-infrastructure-and-node-delivery/7601793  CoreWeave — Staff TPM Infrastructure & Node Delivery — NJ/NYC area
 https://builtin.com/job/technical-program-manager-nw-capacity-delivery/7201421  CoreWeave — TPM NW Capacity Delivery — Multi-location
 https://www.themuse.com/jobs/salesforce/agile-delivery-coach-senior-manager  Salesforce — Agile Delivery Coach Senior Manager — SF/Remote — Agile coaching fit
 https://www.themuse.com/jobs/salesforce/program-delivery-leader-multiple-levels  Salesforce — Program Delivery Leader Multiple Levels — Remote — Delivery lead fit
-https://www.dice.com/job-detail/a4dbd767-e4fd-4f93-9545-ad02b2bb25cf  Dice — Program Manager CDAO — Jersey City NJ — JPMorgan contract
-https://www.dice.com/job-detail/f0e8825d-25b0-4801-ade9-a3e9448b9a99  Dice — Agile PM / Scrum Master Digital Transformation — NYC area
-https://job-boards.greenhouse.io/anthropic/jobs/5491573008  Anthropic — Program Manager Cloud Partners — Remote-Friendly US — HIGH PRIORITY (remote PM at Anthropic!)
+<!-- CLOSED 2026-12-02: https://www.dice.com/job-detail/a4dbd767-e4fd-4f93-9545-ad02b2bb25cf  Dice — PM CDAO — JC — closed -->
+<!-- CLOSED 2026-12-02: https://www.dice.com/job-detail/f0e8825d-25b0-4801-ade9-a3e9448b9a99  Dice — Agile PM/SM Digital Transformation — closed -->
+<!-- EVALUATED #487 2026-12-02: https://job-boards.greenhouse.io/anthropic/jobs/5491573008  Anthropic — PM Cloud Partners — 2.2/5 SKIP (marketing role, SF/SEA required) -->
 https://coreweave.com/careers/job?4722350006  CoreWeave — Development PM Data Center Development — Livingston NJ/NYC — NJ-based PM
-https://coreweave.com/careers/job?4721022006  CoreWeave — Senior TPM — Livingston NJ/Manhattan NY/SF/Bellevue — NJ+NYC, strong CS-1/CS-3 fit
+<!-- EVALUATED #488 2026-12-02: https://coreweave.com/careers/job?4721022006  CoreWeave — Sr TPM — 4.4/5 PROCEED -->
 https://coreweave.com/careers/job?4719921006  CoreWeave — Sr TPM Capacity Delivery — Livingston NJ/Manhattan NY — NJ+NYC
-https://coreweave.com/careers/job?4717272006  CoreWeave — Staff TPM Infrastructure Maintenance & Change Mgmt — Livingston NJ/Manhattan NY — NJ+NYC, CS-3 fit
-https://coreweave.com/careers/job?4729321006  CoreWeave — TPM Engineering Excellence — Livingston NJ/Manhattan NY — NJ+NYC, CS-3 fit
+<!-- EVALUATED #489 2026-12-02: https://coreweave.com/careers/job?4717272006  CoreWeave — Staff TPM Infra Maintenance — 4.5/5 **HIGH PRIORITY APPLY** -->
+<!-- EVALUATED #490 2026-12-02: https://coreweave.com/careers/job?4729321006  CoreWeave — TPM Engineering Excellence — 4.3/5 PROCEED -->
 https://coreweave.com/careers/job?4730711006  CoreWeave — Sr TPM Assurance Engineering — Manhattan NY
 https://coreweave.com/careers/job?4732868006  CoreWeave — Sr TPM Offensive Security — Manhattan NY — security domain
 https://coreweave.com/careers/job?4730698006  CoreWeave — Sr TPM Production IAM — Manhattan NY — security domain
@@ -49,17 +49,17 @@ https://higher.gs.com/roles/152916  Goldman Sachs — PM role (title TBD) — NY
 
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
 
-https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote
+<!-- CLOSED 2026-12-02: https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM — closed -->
 https://careers.servicenow.com/jobs/744000140516224/senior-staff-technical-program-manager/  ServiceNow — Senior Staff TPM — Likely Remote/Flexible
-https://careers.ey.com/ey/job/Hoboken-Service-Delivery-Manager-NJ-07030/1434451633/  EY — Service Delivery Manager — Hoboken NJ — Agile/PM fluency required
+<!-- CLOSED 2026-12-02: https://careers.ey.com/ey/job/Hoboken-Service-Delivery-Manager-NJ-07030/1434451633/  EY — Service Delivery Manager — Hoboken — closed -->
 https://job-boards.greenhouse.io/cocoon/jobs/5684112004  Cocoon — TPM — Remote
-https://job-boards.greenhouse.io/successkpiinc/jobs/4643336005  SuccessKPI — Sr Technical Program Director — Remote (incl NJ)
+<!-- CLOSED 2026-12-02: https://job-boards.greenhouse.io/successkpiinc/jobs/4643336005  SuccessKPI — Sr Technical Program Director — closed -->
 https://apply.deloitte.com/en_US/careers/JobDetail/Software-Product-Delivery-Manager/327118  Deloitte — Software Product Delivery Manager — NJ/NY
-https://careers.cognizant.com/us-en/jobs/00067578661/senior-tpm-delivery-manager/  Cognizant — Sr TPM/Delivery Manager — Jersey City NJ — HIGH PRIORITY (local, strong CS-1/CS-5 fit)
+<!-- CLOSED 2026-12-02: https://careers.cognizant.com/us-en/jobs/00067578661/senior-tpm-delivery-manager/  Cognizant — Sr TPM/Delivery Mgr — JC NJ — closed -->
 https://apply.deloitte.com/en_US/careers/JobDetail/350249  Deloitte — Mobile Device Migration PM — NJ/NY — check domain fit
-https://builtin.com/job/principal-release-train-engineer-composite-ai/9330935  MetLife — Principal RTE Composite AI — Whippany NJ — SAFe CS-6 fit
-https://builtin.com/job/agile-enablement-lead/8617346  MetLife — Agile Enablement Lead — NJ — Agile coaching fit
-https://jobs.anitab.org/companies/prudential-financial-2-db32b774-b9c6-430c-9f48-c0533e56157b/jobs/82373181-lead-technical-program-management  Prudential — Lead TPM — Newark NJ — $123K-$204K + Equity
+<!-- CLOSED 2026-12-02: https://builtin.com/job/principal-release-train-engineer-composite-ai/9330935  MetLife — Principal RTE Composite AI — closed -->
+<!-- CLOSED 2026-12-02: https://builtin.com/job/agile-enablement-lead/8617346  MetLife — Agile Enablement Lead — closed -->
+<!-- CLOSED 2026-12-02: https://jobs.anitab.org/companies/prudential-financial-2-db32b774-b9c6-430c-9f48-c0533e56157b/jobs/82373181-lead-technical-program-management  Prudential — Lead TPM — Newark — closed -->
 https://jobs.recruiter.com/jobs/9676026808-lead-scrum-master  Prudential — Lead Scrum Master — Newark NJ — Hybrid
 https://job-boards.greenhouse.io/boxinc/jobs/7545081  Box — Agile Practitioner/Leader — Remote — 10+ yrs
 
@@ -82,7 +82,7 @@ https://careers.unitedhealthgroup.com/en/jobs/34088/99821103376  UHG — Princip
 https://careers.unitedhealthgroup.com/job/21909499  UHG — Agile Practitioner 2 — National Remote
 https://careers.unitedhealthgroup.com/en/jobs/34088/96944675472  UHG — Agile Practitioner 1 — Schaumburg IL
 https://careers.unitedhealthgroup.com/en/jobs/34088/99380785728  UHG — Sr Technology PM — Irvine CA
-https://www.careers.jnj.com/en/jobs/r-092471/ts-finance-senior-manager-release-train-engineer-rte/  J&J — Sr Manager RTE (Release Train Engineer) — Raritan/New Brunswick NJ — SAFe CS-6 — HIGH PRIORITY
+<!-- CLOSED 2026-12-02: https://www.careers.jnj.com/en/jobs/r-092471/ts-finance-senior-manager-release-train-engineer-rte/  J&J — Sr Manager RTE — closed -->
 https://www.careers.jnj.com/en/jobs/r-081270/transcend-business-cutover-hypercare-manager/  J&J — Transcend Business Cutover & Hypercare Manager — Titusville NJ — CS-1/CS-7 fit
 https://www.careers.jnj.com/en/jobs/r-083700/transcend-pmo-senior-operations-manager/  J&J — Transcend PMO Senior Ops Manager — Titusville NJ — ERP transformation
 https://www.careers.jnj.com/en/jobs/r-083324/sr-manager-program-success/  J&J — Sr Manager Program Success — NJ — needs domain check
