@@ -5,23 +5,26 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
+<!-- Scan 2026-12-03 (full pass): 32 tracked companies, 12 search queries. EXTREME SATURATION. 8 search query candidates all closed/410. Tracked companies all saturated. Pipeline attrition: 25+ pending URLs from Nov 13-26 now 404/closed. 3 roles evaluated (#484 J&J 2.0/SKIP, #485 Deloitte 3.5/CONDITIONAL, #486 Nava 3.8/CONDITIONAL). New finds: Nava PBC PM (Greenhouse), Phizenix Agile Coach AI-Native (Remote). Query refresh or longer scan cadence strongly recommended. -->
+
+https://job-boards.greenhouse.io/navapbc/jobs/4443978009  Nava PBC — Program Manager — Remote US — $138.6K-$154K — Evaluated #486 (3.8/5 SECONDARY)
+https://job-boards.greenhouse.io/phizenix  Phizenix — Agile Coach (AI-Native / Agentic Ways of Working) — Remote — NEW FIND
+
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
 
 https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote
 https://careers.servicenow.com/jobs/744000140516224/senior-staff-technical-program-manager/  ServiceNow — Senior Staff TPM — Likely Remote/Flexible
-https://careers.ey.com/ey/job/Hoboken-Service-Delivery-Manager-NJ-07030/1434451633/  EY — Service Delivery Manager — Hoboken NJ — Agile/PM fluency required
-https://job-boards.greenhouse.io/cocoon/jobs/5684112004  Cocoon — TPM — Remote
-https://job-boards.greenhouse.io/successkpiinc/jobs/4643336005  SuccessKPI — Sr Technical Program Director — Remote (incl NJ)
-https://apply.deloitte.com/en_US/careers/JobDetail/Software-Product-Delivery-Manager/327118  Deloitte — Software Product Delivery Manager — NJ/NY
+https://careers.ey.com/ey/job/Hoboken-Service-Delivery-Manager-NJ-07030/1434451633/  EY — Service Delivery Manager — Hoboken NJ — ⛔ CLOSED 2026-12-03
+https://apply.deloitte.com/en_US/careers/JobDetail/Software-Product-Delivery-Manager/327118  Deloitte — Software Product Delivery Manager — NJ/NY — ⛔ CLOSED 2026-12-03 (404)
 https://careers.cognizant.com/us-en/jobs/00067578661/senior-tpm-delivery-manager/  Cognizant — Sr TPM/Delivery Manager — Jersey City NJ — HIGH PRIORITY (local, strong CS-1/CS-5 fit)
-https://apply.deloitte.com/en_US/careers/JobDetail/350249  Deloitte — Mobile Device Migration PM — NJ/NY — check domain fit
+https://apply.deloitte.com/en_US/careers/JobDetail/350249  Deloitte — Mobile Device Migration PM — NJ/NY — ⛔ CLOSED 2026-12-03 (404)
 https://builtin.com/job/principal-release-train-engineer-composite-ai/9330935  MetLife — Principal RTE Composite AI — Whippany NJ — SAFe CS-6 fit
 https://builtin.com/job/agile-enablement-lead/8617346  MetLife — Agile Enablement Lead — NJ — Agile coaching fit
 https://jobs.anitab.org/companies/prudential-financial-2-db32b774-b9c6-430c-9f48-c0533e56157b/jobs/82373181-lead-technical-program-management  Prudential — Lead TPM — Newark NJ — $123K-$204K + Equity
 https://jobs.recruiter.com/jobs/9676026808-lead-scrum-master  Prudential — Lead Scrum Master — Newark NJ — Hybrid
 https://job-boards.greenhouse.io/boxinc/jobs/7545081  Box — Agile Practitioner/Leader — Remote — 10+ yrs
 
-https://jobs.citi.com/en/job/getzville/project-management-lead-vice-president/287/102494672528  Citi — Project Management Lead (VP) — Getzville NY — $92K-$138K
+https://jobs.citi.com/en/job/getzville/project-management-lead-vice-president/287/102494672528  Citi — Project Management Lead (VP) — Getzville NY — ⛔ CLOSED 2026-12-03 (404)
 https://jobs.citi.com/job/jersey-city/program-management-senior-lead-senior-vice-president-hybrid/287/87632959920  Citi — Program Mgmt Senior Lead (SVP) — Jersey City Hybrid
 https://higher.gs.com/roles/179569  Goldman Sachs — PM/TPM role (title TBD)
 https://higher.gs.com/roles/180838  Goldman Sachs — PM/TPM role (title TBD)
@@ -29,15 +32,13 @@ https://higher.gs.com/roles/185406  Goldman Sachs — PM/TPM role (title TBD)
 https://higher.gs.com/roles/181648  Goldman Sachs — PM/TPM role (title TBD)
 https://higher.gs.com/roles/181784  Goldman Sachs — PM/TPM role (title TBD)
 https://higher.gs.com/roles/181675  Goldman Sachs — PM/TPM role (title TBD)
-https://jobs.jnj.com/en/jobs/r-110854  J&J — Manager Project Management Capabilities — closing Dec 3
-https://jobs.jnj.com/en/jobs/r-109437  J&J — Manager Implementation — #Li-Remote
 https://careers.unitedhealthgroup.com/en/jobs/34088/93920232528  UHG — Technical Project Manager
 https://careers.unitedhealthgroup.com/en/jobs/34088/95017291904  UHG — Sr Technical Project Manager
 https://careers.unitedhealthgroup.com/en/jobs/34088/99226763664  UHG — PM role (title TBD)
 https://careers.unitedhealthgroup.com/en/jobs/34088/99356735376  UHG — PM role (title TBD)
 https://careers.unitedhealthgroup.com/en/jobs/34088/99991461472  UHG — Technical Program Lead — Mesa AZ
 https://careers.unitedhealthgroup.com/en/jobs/34088/99821103376  UHG — Principal Technology Product & Program Manager
-https://careers.unitedhealthgroup.com/job/21909499  UHG — Agile Practitioner 2 — National Remote
+
 https://careers.unitedhealthgroup.com/en/jobs/34088/96944675472  UHG — Agile Practitioner 1 — Schaumburg IL
 https://careers.unitedhealthgroup.com/en/jobs/34088/99380785728  UHG — Sr Technology PM — Irvine CA
 https://www.careers.jnj.com/en/jobs/r-092471/ts-finance-senior-manager-release-train-engineer-rte/  J&J — Sr Manager RTE (Release Train Engineer) — Raritan/New Brunswick NJ — SAFe CS-6 — HIGH PRIORITY
@@ -78,21 +79,13 @@ https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Management-Technical
 https://apply.deloitte.com/en_US/careers/JobDetail/Scrum-Master-Project-Delivery-Management-Engineer-II/357992  Deloitte — SM/Project Delivery Mgmt Engineer II — NJ/NY
 https://apply.deloitte.com/en_US/careers/JobDetail/Agility-Engineering-Lead/329146  Deloitte — Agility & Engineering Lead — NJ/NY
 https://careers.ey.com/ey/job/Hoboken-CT-Tech-Activation-Program-Manager-NJ-07030/1442933033/  EY — CT Tech Activation PM — Hoboken NJ
-https://careers.ey.com/ey/job/Atlanta-AI-Technical-Project-Manager-GA-30309/1448144833/  EY — AI Technical PM — Anywhere in Country
-https://careers.ey.com/ey/job/Atlanta-AI-Project-Manager-GA-30309/1453538133/  EY — AI PM — Anywhere in Country
 
 <!-- Scan 2026-11-13: 31 tracked companies, 18 search queries. New findings below. -->
 
-https://jobs.citi.com/job/new-york/technical-program-manager-applied-ai-and-agents-senior-vice-president/287/102042992832  Citi — TPM Applied AI & Agents, SVP — NYC — Oct 2026 — HIGH PRIORITY
-https://jobs.citi.com/job/new-york/ai-digital-senior-program-lead-global-services-senior-vice-president/287/99544988176  Citi — AI Digital Sr Program Lead, SVP — NYC — HIGH PRIORITY
-https://jobs.citi.com/job/new-york/director-technical-program-manager-production-management/287/100500716432  Citi — Director TPM Production Management — NYC
 https://jobs.citi.com/job/new-york/program-management-lead-product-development-transformation-vice-president/287/99017418464  Citi — PM Lead Product Dev Transformation, VP — NYC
 https://jobs.citi.com/job/jersey-city/low-latency-infrastructure-senior-program-manager/287/95863915072  Citi — Low-Latency Infra Sr PM — JC
 https://jobs.citi.com/job/new-york/program-management-lead-alumni-network-vice-president/287/102261625120  Citi — PM Lead Alumni Network, VP — NYC — lower priority domain
 https://higher.gs.com/roles/172262  Goldman Sachs — VP Project Management, GBM — NYC
-https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Consultant-AGILE-Coach/353865  Deloitte — Senior Consultant Agile Coach — JC/Morristown/NY
-https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Leader-Core-Financial-Systems/360482  Deloitte — Delivery Leader Core Financial Systems — JC/Morristown/NY — remote tag
-https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Consultant-Scrum-Master-Release-Train-Engineer/353916  Deloitte — Senior Consultant SM/RTE — JC/Morristown/NY
 https://careers.unitedhealthgroup.com/job/eden-prairie/director-technical-project-program-management-remote/34088/100343446992  UnitedHealth — Director Tech Project/PM, Remote
 https://careers.unitedhealthgroup.com/job/eden-prairie/principal-technical-project-program-manager/34088/97439879232  UnitedHealth — Principal Tech Project/PM
 https://careers.unitedhealthgroup.com/job/austin/senior-manager-of-technical-project-and-program-management-remote/34088/97613515552  UnitedHealth — Sr Manager TPM, Remote
@@ -195,6 +188,23 @@ https://builtin.com/job/technical-program-delivery-product-management-lead/72366
 <!-- URLs currently being evaluated -->
 
 ## Done
+
+<!-- Evaluated 2026-12-03: 3 evaluations from scan + pipeline processing. 12 URLs confirmed closed/404. -->
+https://www.careers.jnj.com/en/jobs/r-110854/manager-project-management-capabilities/  J&J | Manager PM Capabilities (2.0/5) [DO NOT APPLY] — PM tools admin role; 1.5 CS; pharma domain gap; closed Dec 3
+https://job-boards.greenhouse.io/navapbc/jobs/4443978009  Nava PBC | Program Manager (3.7/5) [APPLY w/ caveats] — remote; 5.5 CS; gov experience gap (required); $138.6K-$154K
+https://careers.ey.com/ey/job/Hoboken-CT-Tech-Activation-Program-Manager-NJ-07030/1442933033/  EY | Program Manager CT Tech Activation (3.0/5) [BORDERLINE] — Hoboken NJ; strategy/ops CTO role; 2.5 CS; posted Dec 2
+https://jobs.citi.com/job/new-york/technical-program-manager-applied-ai-and-agents-senior-vice-president/287/102042992832  Citi | TPM Applied AI & Agents SVP — CLOSED (404)
+https://jobs.citi.com/job/new-york/ai-digital-senior-program-lead-global-services-senior-vice-president/287/99544988176  Citi | AI Digital Sr Program Lead SVP — CLOSED (404)
+https://jobs.citi.com/job/new-york/director-technical-program-manager-production-management/287/100500716432  Citi | Director TPM Production Mgmt — CLOSED (404)
+https://www.careers.jnj.com/en/jobs/r-109437/  J&J | Manager Implementation — CLOSED (404)
+https://job-boards.greenhouse.io/cocoon/jobs/5684112004  Cocoon | TPM — CLOSED (404)
+https://job-boards.greenhouse.io/successkpiinc/jobs/4643336005  SuccessKPI | Sr Technical Program Director — CLOSED (no openings)
+https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Consultant-AGILE-Coach/353865  Deloitte | Sr Consultant Agile Coach — CLOSED (404)
+https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Consultant-Scrum-Master-Release-Train-Engineer/353916  Deloitte | Sr Consultant SM/RTE — CLOSED (404)
+https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Leader-Core-Financial-Systems/360482  Deloitte | Delivery Leader Core Financial Systems — CLOSED (404)
+https://careers.ey.com/ey/job/Atlanta-AI-Technical-Project-Manager-GA-30309/1448144833/  EY | AI Technical PM — CLOSED
+https://careers.ey.com/ey/job/Atlanta-AI-Project-Manager-GA-30309/1453538133/  EY | AI PM — CLOSED
+https://careers.unitedhealthgroup.com/job/21909499  UHG | Agile Practitioner 2 — CLOSED (404)
 
 <!-- Evaluated 2026-11-20: 5 pending URLs from Nov 13 + Nov 19 scans. Batch mode (network-restricted). -->
 https://careers.ey.com/ey/job/Hoboken-Program-Manager-NJ-07030/1378107933  EY | Program Manager Hoboken (3.3/5) [APPLY w/ caveats] - CS-1/CS-5; $165.8-302.3K; may be stale

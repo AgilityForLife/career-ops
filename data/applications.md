@@ -2,6 +2,11 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 484 | 2026-12-03 | Johnson & Johnson | Manager PM Capabilities | 2.0/5 | Evaluada | ❌ | [484](reports/484-jnj-manager-pm-capabilities-2026-12-03.md) | DO NOT APPLY — PM tools admin role; 1.5 CS; pharma/drug dev domain gap; closing today |
+| 485 | 2026-12-03 | Nava PBC | Program Manager | 3.8/5 | Evaluada | ❌ | [486](reports/486-nava-pbc-program-manager-2026-12-03.md) | APPLY w/ caveats; remote US; $138.6-154K; 2nd req (see #443 at $157-177K); CS-1/CS-5/CS-7; gov consulting gap; prefer #443 if open |
+| 486 | 2026-12-03 | Deloitte | Delivery Management Engineer III | 3.5/5 | Evaluada | ❌ | [485](reports/485-deloitte-delivery-mgmt-engineer-iii-2026-12-03.md) | SECONDARY — DevOps/Cloud delivery; CS-1/CS-2/CS-3/CS-5; $116-229K; hands-on CI/CD gap; 50% travel |
+| 487 | 2026-12-03 | Nava PBC | Program Manager | 3.7/5 | Discarded | ❌ | [485](reports/485-nava-pbc-program-manager-2026-12-03.md) | DUPLICATE of #485 — same Nava PBC Greenhouse posting |
+| 488 | 2026-12-03 | Nava PBC | Program Manager | 3.8/5 | Discarded | ❌ | [486](reports/486-nava-pbc-program-manager-2026-12-03.md) | DUPLICATE of #485 — same Nava PBC Greenhouse posting |
 | 480 | 2026-11-26 | ServiceNow | Director TPM | 3.8/5 | Evaluada | ❌ | [480](reports/480-servicenow-director-tpm-2026-11-26.md) | SECONDARY — AI-native PM req; CS-1/CS-5; $200K+ est; verify remote |
 | 481 | 2026-11-26 | Softrams | Sr Program Manager (Federal) | 3.5/5 | Evaluada | ❌ | [481](reports/481-softrams-sr-program-mgr-federal-2026-11-26.md) | SECONDARY — remote; federal healthcare IT; CS-1/CS-5/CS-7; verify comp |
 | 482 | 2026-11-26 | Altarum | Agile PM / Portfolio Delivery Lead | 3.8/5 | Evaluada | ❌ | [482](reports/482-altarum-agile-pm-portfolio-delivery-2026-11-26.md) | PRIMARY — remote; 6.5 CS; portfolio-level Agile delivery; SAFe CS-6 req; APPLY |
