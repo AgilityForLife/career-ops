@@ -7,11 +7,12 @@
 | Date | 2026-12-03 |
 | Tracked Companies Scanned | 32 |
 | Search Queries Executed | 12 |
-| New Evaluable URLs Found | 2 |
-| Evaluations Written | 4 |
+| New Evaluable URLs Found | 36 (2 from search queries + 34 from finance/healthcare portals) |
+| Evaluations Written | 10 (#484-487, #489-494) |
 | Pipeline URLs Cleaned (Closed) | 15 |
-| Scan History Entries Added | 34 |
-| Pipeline Health | 0 real errors, 1 warning (pre-existing Glean #108/#109) |
+| Scan History Entries Added | 82 (48 from search queries/consulting/big-tech + 34 from finance/healthcare) |
+| Pipeline Health | 0 errors, 1 warning (pre-existing Glean #108/#109) |
+| Tracker Entries | 322 (was 313) |
 
 ## Scan Results
 
@@ -55,6 +56,62 @@ All other results were either already tracked, already in scan-history, or confi
 - Tier 4 de-emphasis cap triggered — coaching-core role ("coaching as the main job")
 - Novel AI-native angle (Claude, Copilot, Cursor coaching) but structural mismatch with TPM positioning
 
+### #487 — Deloitte — Delivery Management Engineer III
+- **Score:** 3.5/5 | **Verdict:** SECONDARY
+- **Report:** [487](../reports/487-deloitte-delivery-mgmt-engineer-iii-2026-12-03.md)
+- Core Strengths engaged: 4 (CS-1, CS-2, CS-3, CS-5)
+- DevOps/Cloud delivery; $116-229K; hands-on CI/CD gap; 50% travel
+
+### #490 — Citi — Head of PM, Governance & Agile Transformation Director
+- **Score:** 3.9/5 | **Verdict:** CLOSED (would be PRIMARY)
+- **Report:** [490](../reports/490-citi-head-pm-agile-transformation-2026-12-03.md)
+- Core Strengths engaged: 5 (CS-1, CS-5, CS-6, CS-7 strong; CS-3, CS-4 partial)
+- $170K-$300K + incentive; Director-level; excellent CS-6 SPC6 alignment
+- **Status: CLOSED (June 2025 anticipated close)**. Monitor for repost — ideal archetype.
+
+### #491 — MetLife — Director Enterprise Program Leader
+- **Score:** 3.8/5 | **Verdict:** APPLY w/ caveats
+- **Report:** [491](../reports/491-metlife-director-enterprise-program-leader-2026-12-03.md)
+- Core Strengths engaged: 5 (CS-1, CS-4, CS-5, CS-7 full; CS-3, CS-6 partial)
+- $160-175K + incentive; NJ/NYC virtual-first (~1 day/month)
+- BuiltIn listing from Aug 2025 — verify if reposted before applying
+
+### #492 — UnitedHealth Group (Optum) — Director Technical PM
+- **Score:** 4.3/5 | **Verdict:** CLOSED (would be PRIMARY — near-ideal archetype)
+- **Report:** [492](../reports/492-uhg-director-technical-pm-2026-12-03.md)
+- Core Strengths engaged: **7/7** — all CS fully engaged
+- $134.6K-$230.8K; Remote US; AI/ML program delivery at portfolio scale
+- **Status: CLOSED (removed March 2026)**. Best archetype match of the run. Watch for re-posting.
+
+### #493 — Goldman Sachs — PM Electronic Trading Platform
+- **Score:** 2.5/5 | **Verdict:** DO NOT APPLY
+- **Report:** [493](../reports/493-goldman-sachs-pm-electronic-trading-2026-12-03.md)
+- Core Strengths engaged: 2 partial (CS-1, CS-5)
+- Hardware/infrastructure PM — data centers, server provisioning, not cloud/data delivery
+- $130-250K but narrow domain; likely closed (Aug 2026 posting)
+- Previously evaluated as #153 (2.8/5, Sep 2026) — consistent low-fit verdict
+
+### #494 — Goldman Sachs — Compliance Remediation VP
+- **Score:** 3.6/5 | **Verdict:** CONDITIONAL APPLY
+- **Report:** [494](../reports/494-goldman-sachs-compliance-remediation-vp-2026-12-03.md)
+- Core Strengths engaged: 3.5 (CS-5 strong, CS-7 strong, CS-1 partial, CS-4 partial)
+- VP-level; $115-250K + bonus; regulatory compliance remediation (non-technical PM)
+- CS-2/CS-3 absent; IB domain gap; posting may be closed
+
+## Finance/Healthcare Scan Results
+
+34 new URLs identified across 8 companies:
+- **JPMorgan Chase:** 7 (all aggregator — TheMuse/Dice Lead TPM roles)
+- **Goldman Sachs:** 4 (direct ATS — 1 location mismatch Dallas)
+- **Citi:** 3 (direct ATS — Director + Lead PM roles)
+- **Prudential Financial:** 6 (all aggregator — $115-189K on one)
+- **MetLife:** 8 (all aggregator BuiltIn — Director/VP/AVP level)
+- **Johnson & Johnson:** 2 (direct ATS — NJ locations)
+- **UnitedHealth Group:** 4 (mix direct + aggregator — Remote)
+- **Merck:** 0 (no PM/TPM roles found)
+
+All 34 added to scan-history.tsv. 19 highest-priority URLs added to pipeline.md for future evaluation.
+
 ## Pipeline Cleanup
 
 Removed 15 URLs from Pending (confirmed closed via WebFetch):
@@ -68,10 +125,12 @@ Removed 15 URLs from Pending (confirmed closed via WebFetch):
 
 ## Data Integrity
 
-- `node merge-tracker.mjs`: Merged 4 new TSV files total (3 from pass 1, 1 from pass 2); removed 2 stale duplicates post-merge
-- `node verify-pipeline.mjs`: 4 false-positive errors (verify script uses Spanish-only canonical statuses, doesn't recognize English labels from states.yml), 1 warning (pre-existing Glean #108/#109 duplicate)
-- Scan-history.tsv: 1030 entries (was 982)
-- Applications.md: 317 entries (was 313)
+- `node merge-tracker.mjs`: 2 runs — first merged 4 initial TSVs; second merged 5 finance/healthcare evaluation TSVs (+4 added, 1 skipped as duplicate of existing #153 Goldman Sachs)
+- `node verify-pipeline.mjs`: 0 errors, 1 warning (pre-existing Glean #108/#109 duplicate)
+- `node normalize-statuses.mjs`: Normalized English statuses to canonical Spanish forms expected by verify script
+- Report numbering: Fixed collisions from parallel scan agents (two #485s, two #486s → renumbered to #487, #488)
+- Scan-history.tsv: 1064 entries (was 982, +82)
+- Applications.md: 322 entries (was 313, +9)
 
 ## Recommendations
 
