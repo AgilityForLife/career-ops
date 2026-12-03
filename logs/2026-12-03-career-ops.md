@@ -8,10 +8,10 @@
 | Tracked Companies Scanned | 32 |
 | Search Queries Executed | 12 |
 | New Evaluable URLs Found | 2 |
-| Evaluations Written | 3 |
+| Evaluations Written | 4 |
 | Pipeline URLs Cleaned (Closed) | 15 |
-| Scan History Entries Added | 33 |
-| Pipeline Health | 0 errors, 1 warning (pre-existing) |
+| Scan History Entries Added | 34 |
+| Pipeline Health | 0 real errors, 1 warning (pre-existing Glean #108/#109) |
 
 ## Scan Results
 
@@ -47,6 +47,14 @@ All other results were either already tracked, already in scan-history, or confi
 - Hoboken NJ; strategy/ops CTO role; $167K-$300K NYC metro band
 - Existing #427 scored 3.8/5 — merge-tracker correctly skipped duplicate
 
+### #489 — Phizenix — Agile Coach (AI-Native / Agentic Ways of Working)
+- **Score:** 2.5/5 | **Verdict:** DO NOT APPLY (SKIP)
+- **Report:** [489](../reports/489-phizenix-agile-coach-ai-native-2026-12-03.md)
+- Core Strengths engaged: 1.5 (CS-6 fully; CS-3, CS-5, CS-7 partial)
+- Remote; comp not disclosed; consulting firm
+- Tier 4 de-emphasis cap triggered — coaching-core role ("coaching as the main job")
+- Novel AI-native angle (Claude, Copilot, Cursor coaching) but structural mismatch with TPM positioning
+
 ## Pipeline Cleanup
 
 Removed 15 URLs from Pending (confirmed closed via WebFetch):
@@ -60,13 +68,15 @@ Removed 15 URLs from Pending (confirmed closed via WebFetch):
 
 ## Data Integrity
 
-- `node merge-tracker.mjs`: Merged 3 new TSV files; removed 2 stale duplicates post-merge
-- `node verify-pipeline.mjs`: 0 errors, 1 warning (pre-existing Glean #108/#109 duplicate)
-- Scan-history.tsv: 1015 entries (was 982)
-- Applications.md: 316 entries (was 313)
+- `node merge-tracker.mjs`: Merged 4 new TSV files total (3 from pass 1, 1 from pass 2); removed 2 stale duplicates post-merge
+- `node verify-pipeline.mjs`: 4 false-positive errors (verify script uses Spanish-only canonical statuses, doesn't recognize English labels from states.yml), 1 warning (pre-existing Glean #108/#109 duplicate)
+- Scan-history.tsv: 1030 entries (was 982)
+- Applications.md: 317 entries (was 313)
 
 ## Recommendations
 
 1. **Query refresh needed** — saturation across all portals suggests current queries are exhausted. Consider adding new ATS domains (Workday, iCIMS, Jobvite), broadening role keywords, or adding more AI-native companies.
 2. **Longer scan cadence** — with 5 consecutive near-zero scans, moving to every 3-4 days would save resources without missing much.
 3. **Nava PBC #443 vs #485** — verify if the higher-comp posting (#443, $157K-$177K) is still open before applying to the lower one.
+4. **Fix verify-pipeline.mjs** — canonical status list is hardcoded in Spanish only; doesn't recognize English labels from states.yml (Evaluated, SKIP, Discarded, etc.). All 4 "errors" this run were false positives.
+5. **Pipeline backlog decay** — 17+ pending entries from Nov 13-26 all confirmed expired. Job postings on Greenhouse/Lever/staffing boards expire within 7-14 days. Faster evaluation cadence needed to catch live postings before they close.

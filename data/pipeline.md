@@ -5,10 +5,31 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
-<!-- Scan 2026-12-03 (full pass): 32 tracked companies, 12 search queries. EXTREME SATURATION. 8 search query candidates all closed/410. Tracked companies all saturated. Pipeline attrition: 25+ pending URLs from Nov 13-26 now 404/closed. 3 roles evaluated (#484 J&J 2.0/SKIP, #485 Deloitte 3.5/CONDITIONAL, #486 Nava 3.8/CONDITIONAL). New finds: Nava PBC PM (Greenhouse), Phizenix Agile Coach AI-Native (Remote). Query refresh or longer scan cadence strongly recommended. -->
+<!-- Scan 2026-12-03 (full pass): 32 tracked companies, 12 search queries. EXTREME SATURATION — 5th consecutive near-zero scan. 8 search query candidates all closed/410. Tracked companies all saturated. Pipeline attrition: 17+ pending URLs from Nov 13-26 confirmed expired/closed. 4 roles evaluated: #484 J&J 2.0/SKIP, #485 Nava PBC 3.8/CONDITIONAL, #486 EY 3.0/BORDERLINE, #489 Phizenix 2.5/SKIP. 15 URLs cleaned from pending (confirmed closed). Query refresh or longer scan cadence strongly recommended. -->
 
-https://job-boards.greenhouse.io/navapbc/jobs/4443978009  Nava PBC — Program Manager — Remote US — $138.6K-$154K — Evaluated #486 (3.8/5 SECONDARY)
-https://job-boards.greenhouse.io/phizenix  Phizenix — Agile Coach (AI-Native / Agentic Ways of Working) — Remote — NEW FIND
+https://job-boards.greenhouse.io/navapbc/jobs/4443978009  Nava PBC — Program Manager — Remote US — $138.6K-$154K — Evaluated #485 (3.7/5 APPLY w/ caveats)
+https://job-boards.greenhouse.io/phizenix/jobs/5485159008  Phizenix — Agile Coach (AI-Native / Agentic Ways of Working) — Remote — Evaluated #489 (2.5/5 SKIP)
+
+<!-- Finance/Healthcare Scan 2026-12-03: 34 new URLs across JPMorgan (7), Goldman Sachs (4), Citi (3), Prudential (6), MetLife (8), J&J (2), UHG (4). Mostly aggregator (TheMuse/BuiltIn/Dice). Top picks by CS-alignment below. -->
+https://higher.gs.com/roles/181778  Goldman Sachs — PM Electronic Trading Platform — NYC — $130-250K — CS-1/CS-2 strong fit — EVALUATE
+https://jobs.citi.com/job/-/-/287/78206315104  Citi — Head of PM, Governance & Agile Transformation Director — NYC — CS-1/CS-6 strong fit — EVALUATE
+https://www.builtin.com/job/metlife/director-enterprise-program-leader/6958067  MetLife — Director Enterprise Program Leader — NYC/NJ — CS-1 fit — EVALUATE
+https://careers.unitedhealthgroup.com/job/23145548  UnitedHealth Group — Director Technical PM — Remote — CS-1 fit — EVALUATE
+https://higher.gs.com/roles/140990  Goldman Sachs — Implementation & Execution PM Compliance VP — NYC — CS-7 fit — EVALUATE
+https://www.builtin.com/job/metlife/vp-global-program-manager-erp-modernization/3814744  MetLife — VP Global PM ERP Modernization — NYC/Virtual — CS-1/CS-2 fit
+https://www.builtin.com/job/metlife/avp-enterprise-agile-enablement/3391651  MetLife — AVP Enterprise Agile Enablement — CS-6 transformation fit
+https://www.builtin.com/job/prudential-financial/manager-project-management/8852058  Prudential — Manager PM — $115-189K — above comp floor
+https://jobs.citi.com/job/-/-/287/75826951664  Citi — Program Management Lead — NYC
+https://jobs.citi.com/job/-/-/287/81532951088  Citi — Project Management Lead — NYC
+https://careers.unitedhealthgroup.com/job/22659120  UnitedHealth Group — Principal Technical PM — Remote
+https://careers.unitedhealthgroup.com/job/22468116  UnitedHealth Group — Principal Technical PM — Remote
+https://www.builtin.com/job/metlife/director-agile-portfolio-management/3580569  MetLife — Director Agile Portfolio Management — CS-6 fit
+https://www.builtin.com/job/metlife/senior-project-lead-control-functions-tech/8044177  MetLife — Senior Project Lead Control Functions Tech — NYC hybrid — CS-7 fit
+https://higher.gs.com/roles/179775  Goldman Sachs — Engineering Associate PM — NYC — verify seniority
+https://higher.gs.com/roles/189238  Goldman Sachs — Core Engineering VP PM — Dallas — location mismatch
+https://www.themuse.com/jobs/prudentialfinancial/director-program-management  Prudential — Director Program Management — aggregator verify
+https://www.builtin.com/job/metlife/principal-technology-project-manager/7779392  MetLife — Principal Technology PM — aggregator verify
+https://www.builtin.com/job/metlife/sr-agile-project-manager/7351733  MetLife — Sr Agile PM — CS-6 fit — aggregator
 
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
 
