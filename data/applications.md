@@ -2,6 +2,10 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 492 | 2026-12-04 | Anthropic | Commercialization PM | 2.8/5 | NO APLICAR | ❌ | [492](reports/492-anthropic-commercialization-pm-2026-12-04.md) | SKIP — Commercial ops/billing domain mismatch. $190-300K. NYC hybrid. 2 CS engaged. |
+| 493 | 2026-12-04 | Anthropic | TPM Inference | 3.5/5 | Evaluada | ❌ | [493](reports/493-anthropic-tpm-inference-2026-12-04.md) | EVALUATE FURTHER — Strong CS alignment (4/7) but ML inference depth gap. $290-435K. NYC hybrid. Worth applying if willing to position cloud infra → ML infra bridge. |
+| 495 | 2026-12-04 | Anthropic | TPM External Evaluators | 2.5/5 | NO APLICAR | ❌ | [495](reports/495-anthropic-tpm-external-evaluators-2026-12-04.md) | SKIP — Partner/evaluator management role, not technical delivery. AI model eval fluency required. $290-365K. NYC. |
+| 496 | 2026-12-04 | Accenture | PM Manager Creative Studio | 2.3/5 | NO APLICAR | ❌ | [496](reports/496-accenture-pm-manager-nyc-2026-12-04.md) | SKIP — Creative operations PM role, not technical PM. Marketing & Experience practice. $87-225K NY. |
 | 483 | 2026-11-26 | Deloitte | Sr Manager Lead Delivery Leader (360060) | 1.0/5 | Descartado | ❌ | [483](reports/483-deloitte-sr-mgr-lead-delivery-leader-360060-2026-11-26.md) | REJECTED — posting expired Aug 31 2026; use req 360485 instead |
 | 484 | 2026-12-04 | CoreWeave | Staff TPM Infrastructure Maintenance & Change Mgmt | 4.0/5 | Evaluada | ❌ | [484](reports/484-coreweave-staff-tpm-infra-maintenance-change-mgmt-2026-12-04.md) | PRIMARY — APPLY. CS-3 bullseye (change mgmt governance). Livingston NJ local. $177-237K+equity. Maps directly to Verisk CAB/change-control/40% outage reduction. |
 | 485 | 2026-12-04 | CoreWeave | TPM Engineering Excellence | 3.7/5 | Evaluada | ❌ | [485](reports/485-coreweave-tpm-engineering-excellence-2026-12-04.md) | SECONDARY — APPLY w/ caveats. CS-3 fit (CI/CD guardrails, release reliability). Livingston NJ. $165-266K+equity. Gap: dev-infra depth vs governance-level. |
