@@ -5,7 +5,68 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
+<!-- Scan 2026-12-04 (pass 2 — Greenhouse API + EY): Anthropic API: 14 new NYC-eligible TPM roles (Agent Safety, Corporate Eng, External Evaluators, Inference, Life Sciences x2, Pacing, Science Strategy, SOX Compliance, Cloud Partners PM, Customer PM, Commercialization PM, Head of PMO, Sr DC Capacity Delivery Mgr). CoreWeave API: 16 new NJ/NYC TPM roles (Sr TPM generic, Staff TPM Inference, Staff TPM Infra Maintenance, Sr TPM Capacity Delivery, Sr TPM Business Continuity, Sr TPM Offensive Security, Sr TPM Production IAM, Sr TPM Product Security, Sr TPM Security Ops, Sr TPM Compute Firmware, TPM Cloud Security, TPM Engineering Excellence, Security TPM Customer Trust, Dev PM Data Center Dev, Eng Program Coordinator, Sr Special Projects Mgr). EY: 2 new NYC (FS Tech Transformation Mgr, FS Product Manager). Glean: 3 TPM roles all CA-only — skipped. CoreWeave Sr Hardware TPM Storage Bellevue-only — skipped. Anthropic Workforce Transformation PM SF-only — skipped. -->
+
+<!-- Scan 2026-12-04 (pass 1): 12 search queries + 32 tracked companies. Saturation heavy across all sectors. New finds: ServiceNow 5 new reqs (PM Specialist CRM, Program Director, PM, Program Lead Transformation, PM Production Ops), PwC 2 (Program Strategist Mgr, PMO PM Manager), Accenture 1 (PM Manager NYC), Dice 3 (CDAO PM JC, Agile PM/SM, IT PM Remote), Greenhouse 2 (Luster National Construction PM, Chefman PM). Big Tech (IBM/Microsoft/AWS/Google) fully saturated. Consulting (Deloitte/EY/KPMG/Booz Allen) all returning known results. -->
+
+https://job-boards.greenhouse.io/anthropic/jobs/5460216008  Anthropic — TPM Agent Safety & Security — SF/NYC — AI safety domain
+https://job-boards.greenhouse.io/anthropic/jobs/5453548008  Anthropic — TPM Corporate Engineering — SF/NYC — internal tooling/IT infra
+https://job-boards.greenhouse.io/anthropic/jobs/5479122008  Anthropic — TPM External Evaluators — SF/NYC — eval infrastructure
+https://job-boards.greenhouse.io/anthropic/jobs/5453262008  Anthropic — TPM Inference — SF/NYC/Seattle — inference platform delivery
+https://job-boards.greenhouse.io/anthropic/jobs/5439391008  Anthropic — TPM Life Sciences — SF/NYC — pharma/life-sci AI (CS-5 fit!)
+https://job-boards.greenhouse.io/anthropic/jobs/5481980008  Anthropic — TPM Life Sciences Research (Genetic Medicine) — Boston/SF/NYC/Seattle — pharma AI
+https://job-boards.greenhouse.io/anthropic/jobs/5479135008  Anthropic — TPM Pacing — SF/NYC — model release pacing
+https://job-boards.greenhouse.io/anthropic/jobs/5455454008  Anthropic — TPM Science Strategy & Communications — SF/NYC — research ops
+https://job-boards.greenhouse.io/anthropic/jobs/5453550008  Anthropic — TPM SOX Compliance — SF/NYC — CS-7 regulated delivery fit!
+https://job-boards.greenhouse.io/anthropic/jobs/5491573008  Anthropic — PM Cloud Partners — SF/NYC — cloud partnership programs
+https://job-boards.greenhouse.io/anthropic/jobs/5449415008  Anthropic — Customer PM Executive Briefings — SF/NYC — customer-facing exec programs
+https://job-boards.greenhouse.io/anthropic/jobs/5398328008  Anthropic — Commercialization PM — NYC/SF/Seattle — go-to-market programs
+https://job-boards.greenhouse.io/anthropic/jobs/5482207008  Anthropic — Head of PMO Workplace — NYC/SF/Seattle — workplace/facilities PMO
+https://job-boards.greenhouse.io/anthropic/jobs/5128936008  Anthropic — Sr Data Center Capacity Delivery Manager — SF/NYC — DC operations (check vs rejected 5013743008)
+
+https://boards.greenhouse.io/coreweave/jobs/4721022006  CoreWeave — Senior TPM — Dallas/Livingston NJ/NYC — generic title, HIGH PRIORITY
+https://boards.greenhouse.io/coreweave/jobs/4727743006  CoreWeave — Staff TPM Inference — Livingston NJ/NYC — inference platform
+https://boards.greenhouse.io/coreweave/jobs/4717272006  CoreWeave — Staff TPM Infrastructure Maintenance & Change Mgmt — Livingston NJ/NYC — CS-3 DevOps governance fit!
+https://boards.greenhouse.io/coreweave/jobs/4719921006  CoreWeave — Sr TPM Capacity Delivery — Livingston NJ/NYC — capacity planning
+https://boards.greenhouse.io/coreweave/jobs/4733418006  CoreWeave — Sr TPM Business Continuity Compliance ISO 22301 — Livingston NJ/NYC — CS-7 compliance fit
+https://boards.greenhouse.io/coreweave/jobs/4732868006  CoreWeave — Sr TPM Offensive Security — Livingston NJ/NYC — security domain
+https://boards.greenhouse.io/coreweave/jobs/4730698006  CoreWeave — Sr TPM Production IAM — NYC — identity/access mgmt
+https://boards.greenhouse.io/coreweave/jobs/4730716006  CoreWeave — Sr TPM Product Security — NYC — product security
+https://boards.greenhouse.io/coreweave/jobs/4730704006  CoreWeave — Sr TPM Security Program Operations — Livingston NJ/NYC — security ops
+https://boards.greenhouse.io/coreweave/jobs/4717269006  CoreWeave — Sr TPM Compute Firmware — NYC — hardware/firmware domain
+https://boards.greenhouse.io/coreweave/jobs/4730695006  CoreWeave — TPM Cloud Security — Livingston NJ/NYC — cloud security (CS-2 adjacent)
+https://boards.greenhouse.io/coreweave/jobs/4729321006  CoreWeave — TPM Engineering Excellence — Livingston NJ/NYC — eng excellence (CS-3 fit!)
+https://boards.greenhouse.io/coreweave/jobs/4733420006  CoreWeave — Security TPM Customer Trust — Livingston NJ/NYC — customer trust
+https://boards.greenhouse.io/coreweave/jobs/4722350006  CoreWeave — Dev PM Data Center Development — Livingston NJ/NYC — DC construction (Procore?)
+https://boards.greenhouse.io/coreweave/jobs/4730432006  CoreWeave — Engineering Program Coordinator — Livingston NJ/NYC — coordinator level
+https://boards.greenhouse.io/coreweave/jobs/4690387006  CoreWeave — Sr Special Projects Manager — Livingston NJ/NYC — special projects
+
+https://careers.ey.com/ey/job/new-york-financial-services-technology-consulting-product-operating-model-transformation-manager-nyc-ny-10001-8604/1440729333/  EY — FS Tech Product Operating Model Transformation Manager — NYC
+https://careers.ey.com/ey/job/New-York-Financial-Services-Technology-Consulting-Product-Manager-Manager-NYC-NY-10001-8604/1440728933/  EY — FS Tech Product Manager Manager — NYC
+
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
+
+<!-- CLOSED 2026-12-04: https://careers.servicenow.com/jobs/744000153044499/program-director/  ServiceNow — Program Director — 404 -->
+<!-- CLOSED 2026-12-04: https://careers.servicenow.com/jobs/744000152486749/program-lead-transformation-enablement/  ServiceNow — Program Lead Transformation — 404 -->
+https://careers.servicenow.com/jobs/744000137727149/project-manager-production-operations/  ServiceNow — PM Production Operations — Likely Remote
+https://careers.servicenow.com/jobs/744000123921999/program-manager/  ServiceNow — Program Manager — Location TBD
+https://careers.servicenow.com/jobs/744000162825230/program-management-specialist-crm-success-engineering-and-solution-consulting/  ServiceNow — PM Specialist CRM Success Engineering — Consulting domain, check fit
+https://jobs.us.pwc.com/job/new-york/program-strategist-manager/932/90524265920  PwC — Program Strategist Manager — NYC
+https://jobs.us.pwc.com/job/new-york/pmo-program-management-manager-commercial-technology-and-innovation/932/99364543408  PwC — PMO PM Manager Commercial Tech & Innovation — NYC
+https://www.accenture.com/us-en/careers/jobdetails?id=R00373001_en  Accenture — Program & Project Management Manager — NYC
+https://careers.cognizant.com/us-en/jobs/00071427421/  Cognizant — Unknown role (title TBD) — NJ area
+https://www.careers.jnj.com/en/jobs/r-110854/manager-project-management-capabilities/  J&J — Manager PM Capabilities — NJ Hybrid — Deadline was 12/03, may have closed
+https://www.careers.jnj.com/en/jobs/r-096342/med-tech-supply-chain-pmo-excellence-lead/  J&J — MedTech Supply Chain PMO Excellence Lead — Raritan/NB NJ
+https://www.careers.jnj.com/en/jobs/r-083324/sr-manager-program-success/  J&J — Sr Manager Program Success — Raritan NJ / Remote — 12-month contract
+<!-- CLOSED 2026-12-04: https://builtin.com/job/sr-agile-coach-ii/9011850  MetLife — Sr Agile Coach II — Removed May 2026, location was Cary NC not NJ/NY -->
+<!-- CLOSED 2026-12-04: https://builtin.com/job/technical-program-manager-enterprise-readiness/10049957  CoreWeave — TPM Enterprise Readiness — Removed Jul 2026 -->
+https://builtin.com/job/technical-program-manager-it-transformation/9284151  CoreWeave — TPM IT Transformation — NJ/NY
+
+<!-- CLOSED 2026-12-04: https://www.dice.com/job-detail/a4dbd767-e4fd-4f93-9545-ad02b2bb25cf  Dice — CDAO PM — 410 Gone -->
+<!-- CLOSED 2026-12-04: https://www.dice.com/job-detail/f0e8825d-25b0-4801-ade9-a3e9448b9a99  Dice — Agile PM/SM — 410 Gone -->
+<!-- CLOSED 2026-12-04: https://www.dice.com/job-detail/7aeea2ad-84b8-4e65-b8c3-48c33aea0ac7  Dice — IT PM Remote — 410 Gone -->
+https://job-boards.greenhouse.io/lusternational/jobs/4706705008  Luster National — Construction PM — NJ/NY area (Procore cert relevant)
+https://job-boards.greenhouse.io/chefman/jobs/4186115009  Chefman — Project Manager — Onsite Mahwah NJ
 
 https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote
 https://careers.servicenow.com/jobs/744000140516224/senior-staff-technical-program-manager/  ServiceNow — Senior Staff TPM — Likely Remote/Flexible
