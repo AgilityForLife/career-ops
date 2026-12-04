@@ -2,6 +2,10 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 499 | 2026-12-04 | UnitedHealth Group | Director, Technical Project Management | 3.8/5 | Evaluada | ❌ | [499](reports/499-uhg-director-tech-pm-2026-12-04.md) | Remote US; 6/7 CS engaged; AI/ML delivery gap; posting may be closed (Built In removed Mar 2026) |
+| 500 | 2026-12-04 | Citi | Head of PM, Governance & Agile Transformation (Director) | 3.9/5 | Descartado | ❌ | [500](reports/500-citi-head-pm-governance-agile-2026-12-04.md) | Posting expired Jun 2025 — exceptional CS-6/CS-1/CS-5/CS-7 fit; monitor for repost |
+| 497 | 2026-12-04 | UnitedHealth Group | Principal Technical Program Manager | 3.9/5 | Evaluada | ❌ | [497](reports/497-uhg-principal-tpm-2026-12-04.md) | Remote, $110-189K, CS-1/CS-5/CS-7 strong, regulated env match — SECONDARY APPLY, verify active |
+| 498 | 2026-12-04 | AECOM | VP Program Management Consultant Lead NY & NJ | 1.5/5 | Descartado | ❌ | [498](reports/498-aecom-vp-pm-consultant-lead-2026-12-04.md) | Expired Jul 2026 + PE license required + construction domain mismatch |
 | 492 | 2026-12-04 | Anthropic | Commercialization PM | 2.8/5 | NO APLICAR | ❌ | [492](reports/492-anthropic-commercialization-pm-2026-12-04.md) | SKIP — Commercial ops/billing domain mismatch. $190-300K. NYC hybrid. 2 CS engaged. |
 | 493 | 2026-12-04 | Anthropic | TPM Inference | 3.5/5 | Evaluada | ❌ | [493](reports/493-anthropic-tpm-inference-2026-12-04.md) | EVALUATE FURTHER — Strong CS alignment (4/7) but ML inference depth gap. $290-435K. NYC hybrid. Worth applying if willing to position cloud infra → ML infra bridge. |
 | 495 | 2026-12-04 | Anthropic | TPM External Evaluators | 2.5/5 | NO APLICAR | ❌ | [495](reports/495-anthropic-tpm-external-evaluators-2026-12-04.md) | SKIP — Partner/evaluator management role, not technical delivery. AI model eval fluency required. $290-365K. NYC. |

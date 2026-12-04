@@ -2,7 +2,7 @@
 
 ## Summary
 
-Scheduled automated scan + evaluation run. 12 search queries + 32 tracked companies scanned across 2 passes. 13 new evaluations completed today (8 from prior context + 5 in continuation session).
+Scheduled automated scan + evaluation run. 12 search queries + 32 tracked companies scanned across 3 passes. 18 evaluations completed today (#483–#500). 25 new pipeline URLs added from consulting/gov + financial/healthcare scans. 8 dead URLs cleared.
 
 ## Scan Results
 
@@ -44,7 +44,7 @@ Scheduled automated scan + evaluation run. 12 search queries + 32 tracked compan
 | 490 | Anthropic | TPM Agent Safety & Security | 3.0/5 | SKIP |
 | 491 | Anthropic | TPM Corporate Engineering | 3.0/5 | SKIP |
 
-### Continuation Session (5)
+### Continuation Session (10)
 | # | Company | Role | Score | Action |
 |---|---------|------|-------|--------|
 | 492 | Anthropic | Commercialization PM | 2.8/5 | SKIP — commercial ops/billing gap |
@@ -52,6 +52,16 @@ Scheduled automated scan + evaluation run. 12 search queries + 32 tracked compan
 | 494 | Anthropic | PM Cloud Partners | 1.5/5 | SKIP — marketing role |
 | 495 | Anthropic | TPM External Evaluators | 2.5/5 | SKIP — partner mgmt, not delivery |
 | 496 | Accenture | PM Manager Creative Studio | 2.3/5 | SKIP — creative ops domain mismatch |
+| 497 | UHG (Optum) | Principal TPM | 3.9/5 | **SECONDARY APPLY** — 4 CS strong, remote, healthcare regulated |
+| 498 | AECOM | VP PM Consultant Lead | 1.5/5 | REJECTED — expired + PE license + construction domain |
+| 499 | UHG (Optum) | Director, Tech Project Mgmt | 3.8/5 | **SECONDARY APPLY** — 6/7 CS engaged, remote, may be closed |
+| 500 | Citi | Head of PM Governance & Agile (Dir) | 3.9/5 | DISCARDED — expired Jun 2025, exceptional CS fit, monitor repost |
+
+### Pass 3 — Consulting/Gov + Financial/Healthcare Scans
+- **Consulting/Gov:** Accenture (3), Deloitte (1), PwC (1), AECOM (1), Parsons (4) — 10 new URLs
+- **Financial/Healthcare:** Goldman Sachs (6), UHG (5), Citi (2), J&J (2) — 15 new URLs
+- **Saturated:** KPMG, Booz Allen, Leidos, SAIC returning known results
+- **Anomaly:** Merck zero results for 3+ consecutive scans
 
 ## Action Items (for Erick)
 
@@ -63,18 +73,24 @@ Scheduled automated scan + evaluation run. 12 search queries + 32 tracked compan
    - NYC hybrid, $290-365K
    - Sanofi pharma R&D bridge is a rare differentiator; no life-sci background required
 
-### Apply with Caveats (2 secondary targets)
+### Apply with Caveats (4 secondary targets)
 3. **CoreWeave — TPM Engineering Excellence** (#485, 3.7/5) — Livingston NJ, $165-266K + equity
 4. **CoreWeave — Senior TPM IT Product & Strategy** (#486, 3.8/5) — Livingston NJ, $157-210K + equity
+5. **UHG (Optum) — Principal TPM** (#497, 3.9/5) — Remote, $110-189K — 4 strong CS, healthcare regulated delivery
+6. **UHG (Optum) — Director Tech Project Mgmt** (#499, 3.8/5) — Remote, $135-231K — 6/7 CS, may be expired
 
 ### Consider (1)
-5. **Anthropic — TPM Inference** (#493, 3.5/5) — NYC hybrid, $290-435K — Worth applying if willing to position cloud infra to ML infra bridge
+7. **Anthropic — TPM Inference** (#493, 3.5/5) — NYC hybrid, $290-435K — Worth applying if willing to position cloud infra to ML infra bridge
+
+### Watch for Repost (1)
+8. **Citi Wealth — Head of PM, Governance & Agile Transformation** (#500, 3.9/5) — expired Jun 2025 — 5/7 CS engaged, CS-6 SAFe SPC6 bullseye
 
 ## Pipeline Status
-- **Total applications tracked:** 326
-- **Pending pipeline URLs:** ~35 remaining (Anthropic, CoreWeave, EY, ServiceNow, PwC, J&J, Cognizant, misc)
+- **Total applications tracked:** 330
+- **Pending pipeline URLs:** ~389 (Anthropic, CoreWeave, EY, ServiceNow, PwC, J&J, Cognizant, Goldman Sachs, UHG, Citi, Parsons, AECOM, misc)
 - **Dead URLs cleared:** 8
-- **Scan history entries:** 1055+
+- **Scan history entries:** 1,080
+- **New URLs added today:** 25 (from pass 3 consulting/gov + financial/healthcare)
 
 ## Network Issues
 - `jobs.us.pwc.com` blocked by session network policy — PwC evaluations deferred
@@ -84,5 +100,7 @@ Scheduled automated scan + evaluation run. 12 search queries + 32 tracked compan
 ## Pipeline Health
 - All statuses canonical
 - All report links valid
+- All scores valid
 - No pending TSVs
 - 1 pre-existing duplicate warning (#108/#109 Glean)
+- 0 errors, pipeline green
