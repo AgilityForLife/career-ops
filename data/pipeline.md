@@ -7,25 +7,23 @@ Format: one URL per line, optionally with a note after a space.
 
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
 
-<!-- Scan 2026-12-07: search queries + tracked companies. Search queries still heavily saturated. 5 new URLs from search queries. FinSvc+Healthcare segment (JPMorgan/Citi/GS/Prudential/MetLife/J&J/Merck/UHG): 6 of 8 saturated; 3 new MetLife (Sr Agile Coach II, Principal TPM, Sr Project Lead), 3 new Goldman Sachs (titles TBD, need Playwright verification). -->
+<!-- Scan 2026-12-07: 12 search queries + 31 tracked companies scanned. Search queries + most tracked companies remain heavily saturated (5th consecutive scan). 5 new URLs from search queries + 5 from tracked companies added to pipeline. Notable: Goldman Sachs PM Electronic Trading NYC ($130-250K), Deloitte Manager role, ServiceNow Sr Mgr IS, Accenture 3 new NJ/NY PM postings. Big Tech (IBM/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated. Financial (JPM/Citi/Prudential/MetLife) saturated. Gov (Booz Allen/Leidos/SAIC) saturated. Infrastructure (WSP/AECOM/Parsons) domain mismatch — construction/engineering PM, not tech PM. -->
 
-https://job-boards.greenhouse.io/rxsense/jobs/4533350005  RxSense — PM role (TBD) — Princeton NJ area
-https://job-boards.greenhouse.io/onesixsolutions27/jobs/4419993006  OneSix Solutions — AI-related role (TBD)
-https://job-boards.greenhouse.io/lindawernerassociates/jobs/5059447008  Linda Werner Associates — PM Knowledge/Content role
-https://boards.greenhouse.io/oddball/jobs/5812419003  Oddball — PM role (TBD)
-https://boards.greenhouse.io/myriad360/jobs/7929961002  Myriad360 — PMO/Portfolio Manager (new req, different from prior 8628749002)
+https://higher.gs.com/roles/181778  Goldman Sachs — PM Electronic Trading Platform — NYC — $130K-$250K
+https://www.accenture.com/us-en/careers/jobdetails?id=R00373001_en  Accenture — PM Manager Creative Studio NYC $87-224K — DOMAIN MISMATCH (creative ops, not tech delivery)
+https://www.accenture.com/us-en/careers/jobdetails?id=R00373556_en  Accenture — PM/Delivery — NJ/NY
+https://www.accenture.com/us-en/careers/jobdetails?id=R00373778_en  Accenture — PM role — NJ/NY
+
+https://boards.greenhouse.io/oddball/jobs/5812419003  Oddball — Delivery Manager — Remote — gov tech (found via scan 12/7)
 
 https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote
 https://careers.servicenow.com/jobs/744000140516224/senior-staff-technical-program-manager/  ServiceNow — Senior Staff TPM — Likely Remote/Flexible
 https://careers.ey.com/ey/job/Hoboken-Service-Delivery-Manager-NJ-07030/1434451633/  EY — Service Delivery Manager — Hoboken NJ — Agile/PM fluency required
-https://job-boards.greenhouse.io/cocoon/jobs/5684112004  Cocoon — TPM — Remote
-https://job-boards.greenhouse.io/successkpiinc/jobs/4643336005  SuccessKPI — Sr Technical Program Director — Remote (incl NJ)
+<!-- CLOSED 2026-12-07: Cocoon TPM (404), SuccessKPI Sr TPD (no openings) -->
 https://apply.deloitte.com/en_US/careers/JobDetail/Software-Product-Delivery-Manager/327118  Deloitte — Software Product Delivery Manager — NJ/NY
-https://careers.cognizant.com/us-en/jobs/00067578661/senior-tpm-delivery-manager/  Cognizant — Sr TPM/Delivery Manager — Jersey City NJ — HIGH PRIORITY (local, strong CS-1/CS-5 fit)
+<!-- CLOSED 2026-12-07: Cognizant Sr TPM/Delivery Manager JC (404 — posting removed) -->
 https://apply.deloitte.com/en_US/careers/JobDetail/350249  Deloitte — Mobile Device Migration PM — NJ/NY — check domain fit
-https://builtin.com/job/principal-release-train-engineer-composite-ai/9330935  MetLife — Principal RTE Composite AI — Whippany NJ — SAFe CS-6 fit
-https://builtin.com/job/agile-enablement-lead/8617346  MetLife — Agile Enablement Lead — NJ — Agile coaching fit
-https://jobs.anitab.org/companies/prudential-financial-2-db32b774-b9c6-430c-9f48-c0533e56157b/jobs/82373181-lead-technical-program-management  Prudential — Lead TPM — Newark NJ — $123K-$204K + Equity
+<!-- CLOSED 2026-12-07: MetLife Principal RTE (removed May 15), MetLife Agile Enablement Lead (removed Mar 3), Prudential Lead TPM (no longer accepting) -->
 https://jobs.recruiter.com/jobs/9676026808-lead-scrum-master  Prudential — Lead Scrum Master — Newark NJ — Hybrid
 https://job-boards.greenhouse.io/boxinc/jobs/7545081  Box — Agile Practitioner/Leader — Remote — 10+ yrs
 
@@ -37,7 +35,7 @@ https://higher.gs.com/roles/185406  Goldman Sachs — PM/TPM role (title TBD)
 https://higher.gs.com/roles/181648  Goldman Sachs — PM/TPM role (title TBD)
 https://higher.gs.com/roles/181784  Goldman Sachs — PM/TPM role (title TBD)
 https://higher.gs.com/roles/181675  Goldman Sachs — PM/TPM role (title TBD)
-https://jobs.jnj.com/en/jobs/r-110854  J&J — Manager Project Management Capabilities — closing Dec 3
+<!-- CLOSED 2026-12-07: J&J r-110854 Manager PM Capabilities — closed Dec 3 per posting -->
 https://jobs.jnj.com/en/jobs/r-109437  J&J — Manager Implementation — #Li-Remote
 https://careers.unitedhealthgroup.com/en/jobs/34088/93920232528  UHG — Technical Project Manager
 https://careers.unitedhealthgroup.com/en/jobs/34088/95017291904  UHG — Sr Technical Project Manager
