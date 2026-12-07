@@ -14,6 +14,10 @@ Format: one URL per line, optionally with a note after a space.
 <!-- EVALUATED 2026-12-07: Accenture R00373556 → Discarded, posting expired/removed -->
 <!-- EVALUATED 2026-12-07: Accenture R00373778 Utilities PM → SKIP 2.5/5, mid-level low comp -->
 <!-- EVALUATED 2026-12-07: Oddball Delivery Manager #486 → 3.2/5, remote but comp below target -->
+<!-- CLOSED 2026-12-07: EY FS Tech Product Operating Model Transformation Manager NYC — posting removed ("The Job is no longer available") -->
+<!-- CLOSED 2026-12-07: EY FS Tech Consulting Product Manager NYC — posting removed ("The Job is no longer available") -->
+<!-- EVALUATED 2026-12-07: AECOM VP PM Consultant Lead #487 → 1.5/5, SKIP — construction/engineering PM, PE license required, 0/7 CS -->
+<!-- EVALUATED 2026-12-07: Parsons TPM Emerging Transportation #488 → 2.8/5, SKIP — transportation tech domain gap, posting may be closed -->
 <!-- CLOSED 2026-12-07: MetLife Sr. Agile Coach II (builtin/9011850) — posting removed May 8; also Cary NC hybrid 3-day = location deal-breaker -->
 <!-- CLOSED 2026-12-07: MetLife Principal Technology PM (builtin/7779392) — posting removed Jan 27; also Cary NC hybrid 3-day = location deal-breaker -->
 <!-- CLOSED 2026-12-07: MetLife Senior Project Lead CFT (builtin/8044177) — posting removed Jan 27 2026; NYC hybrid $101-135K — would have been 3.5/5 CS-1/CS-5/CS-7 fit but closed -->
