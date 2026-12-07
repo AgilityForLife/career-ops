@@ -671,3 +671,7 @@ https://builtin.com/job/senior-project-lead-control-functions-technology/8044177
 https://higher.gs.com/roles/176709  Goldman Sachs — PM/TPM role (title TBD) — NYC presumed
 https://higher.gs.com/roles/160555  Goldman Sachs — PM/TPM role (title TBD) — NYC presumed — older ID, may be stale
 https://higher.gs.com/roles/153184  Goldman Sachs — PM/TPM role (title TBD) — NYC presumed — older ID, may be stale
+https://careers.ey.com/ey/job/new-york-financial-services-technology-consulting-product-operating-model-transformation-manager-nyc-ny-10001-8604/1440729333/  EY — FS Tech Consulting Product Operating Model Transformation Manager — NYC — $151K-$252K
+https://careers.ey.com/ey/job/new-york-financial-services-technology-consulting-product-manager-manager-nyc-ny-10001-8604/1440728933/  EY — FS Tech Consulting Product Manager — NYC — $151K-$252K
+https://jobs.smartrecruiters.com/aecom2/744000132496880  AECOM — VP Program Management Consultant Lead — NY/NJ hybrid — transportation
+https://joinrise.co/parsons/technical-project-manager-efph  Parsons — Technical PM Emerging Transportation Technology — Remote US — $125K-$225K
