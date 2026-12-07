@@ -7,6 +7,14 @@ Format: one URL per line, optionally with a note after a space.
 
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
 
+<!-- Scan 2026-12-07: search queries + tracked companies. Search queries still heavily saturated. 5 new URLs from search queries. FinSvc+Healthcare segment (JPMorgan/Citi/GS/Prudential/MetLife/J&J/Merck/UHG): 6 of 8 saturated; 3 new MetLife (Sr Agile Coach II, Principal TPM, Sr Project Lead), 3 new Goldman Sachs (titles TBD, need Playwright verification). -->
+
+https://job-boards.greenhouse.io/rxsense/jobs/4533350005  RxSense — PM role (TBD) — Princeton NJ area
+https://job-boards.greenhouse.io/onesixsolutions27/jobs/4419993006  OneSix Solutions — AI-related role (TBD)
+https://job-boards.greenhouse.io/lindawernerassociates/jobs/5059447008  Linda Werner Associates — PM Knowledge/Content role
+https://boards.greenhouse.io/oddball/jobs/5812419003  Oddball — PM role (TBD)
+https://boards.greenhouse.io/myriad360/jobs/7929961002  Myriad360 — PMO/Portfolio Manager (new req, different from prior 8628749002)
+
 https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote
 https://careers.servicenow.com/jobs/744000140516224/senior-staff-technical-program-manager/  ServiceNow — Senior Staff TPM — Likely Remote/Flexible
 https://careers.ey.com/ey/job/Hoboken-Service-Delivery-Manager-NJ-07030/1434451633/  EY — Service Delivery Manager — Hoboken NJ — Agile/PM fluency required
@@ -657,3 +665,9 @@ https://job-boards.greenhouse.io/wilsonelser/jobs/5288359008  Wilson Elser | Sen
 https://job-boards.greenhouse.io/life360/jobs/8627517002  Life360 | Staff TPM AI Native (3.4/5) [SECONDARY] - PREPARE ONLY; CS-1/CS-4/CS-5 engaged; AI-native framing uncertain; remote US/Canada; limited JD detail
 https://job-boards.greenhouse.io/snorkelai/jobs/6132370004  Snorkel AI | TPM Enterprise AI (3.2/5) [SECONDARY] - PREPARE ONLY; customer-facing delivery + AI technical fluency are material gaps; remote US
 https://job-boards.greenhouse.io/airtable/jobs/8586863002  Airtable | PM Professional Services East (3.2/5) [SECONDARY] - PREPARE ONLY; exceptional comp $179.5-221.5K but PS/consulting + platform + AI tool fluency triple gates; NYC/remote
+https://builtin.com/job/sr-agile-coach-ii/9011850  MetLife — Sr. Agile Coach II — location TBD (likely NJ)
+https://builtin.com/job/principal-technology-program-manager/7779392  MetLife — Principal Technology Program Manager — location TBD
+https://builtin.com/job/senior-project-lead-control-functions-technology/8044177  MetLife — Senior Project Lead, Control Functions Technology — NYC hybrid — $101-135K
+https://higher.gs.com/roles/176709  Goldman Sachs — PM/TPM role (title TBD) — NYC presumed
+https://higher.gs.com/roles/160555  Goldman Sachs — PM/TPM role (title TBD) — NYC presumed — older ID, may be stale
+https://higher.gs.com/roles/153184  Goldman Sachs — PM/TPM role (title TBD) — NYC presumed — older ID, may be stale
