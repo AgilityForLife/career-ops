@@ -9,12 +9,11 @@ Format: one URL per line, optionally with a note after a space.
 
 <!-- Scan 2026-12-07: 12 search queries + 31 tracked companies scanned. Search queries + most tracked companies remain heavily saturated (5th consecutive scan). 5 new URLs from search queries + 5 from tracked companies added to pipeline. Notable: Goldman Sachs PM Electronic Trading NYC ($130-250K), Deloitte Manager role, ServiceNow Sr Mgr IS, Accenture 3 new NJ/NY PM postings. Big Tech (IBM/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated. Financial (JPM/Citi/Prudential/MetLife) saturated. Gov (Booz Allen/Leidos/SAIC) saturated. Infrastructure (WSP/AECOM/Parsons) domain mismatch — construction/engineering PM, not tech PM. -->
 
-https://higher.gs.com/roles/181778  Goldman Sachs — PM Electronic Trading Platform — NYC — $130K-$250K
-https://www.accenture.com/us-en/careers/jobdetails?id=R00373001_en  Accenture — PM Manager Creative Studio NYC $87-224K — DOMAIN MISMATCH (creative ops, not tech delivery)
-https://www.accenture.com/us-en/careers/jobdetails?id=R00373556_en  Accenture — PM/Delivery — NJ/NY
-https://www.accenture.com/us-en/careers/jobdetails?id=R00373778_en  Accenture — PM role — NJ/NY
-
-https://boards.greenhouse.io/oddball/jobs/5812419003  Oddball — Delivery Manager — Remote — gov tech (found via scan 12/7)
+<!-- EVALUATED 2026-12-07: Goldman Sachs PM Electronic Trading #484 → 4.0/5, proceed with Technical PM resume -->
+<!-- EVALUATED 2026-12-07: Accenture R00373001 Creative Studio → SKIP 2.0/5, marketing domain mismatch -->
+<!-- EVALUATED 2026-12-07: Accenture R00373556 → Discarded, posting expired/removed -->
+<!-- EVALUATED 2026-12-07: Accenture R00373778 Utilities PM → SKIP 2.5/5, mid-level low comp -->
+<!-- EVALUATED 2026-12-07: Oddball Delivery Manager #486 → 3.2/5, remote but comp below target -->
 
 https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote
 https://careers.servicenow.com/jobs/744000140516224/senior-staff-technical-program-manager/  ServiceNow — Senior Staff TPM — Likely Remote/Flexible

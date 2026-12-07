@@ -2,6 +2,16 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 485 | 2026-12-07 | ServiceNow | Sr Mgr Project/Program IS Mgmt | 3.6/5 | Evaluada | ❌ | [485](reports/485-servicenow-sr-mgr-project-program-is-2026-12-07.md) | Santa Clara $165-290K+equity, digital transformation, Agile/Scrum — pursue only if remote confirmed |
+| 486 | 2026-12-07 | Oddball | Delivery Manager (Remote) | 3.2/5 | Evaluada | ❌ | [486](reports/486-oddball-delivery-manager-remote-2026-12-07.md) | Remote $90-140K, federal gov programs (VA/CMS), comp below target — low priority |
+| 491 | 2026-12-07 | RxSense | (No PM roles open) | 0.0/5 | SKIP | ❌ | — | No PM/TPM roles listed — only engineering, finance, marketing, IT positions |
+| 493 | 2026-12-07 | OneSix Solutions | AI-related role (TBD) | 0.0/5 | Descartado | ❌ | — | Greenhouse returned HTTP 500 — posting unavailable/removed |
+| 494 | 2026-12-07 | Linda Werner Associates | PM Knowledge/Content | 2.0/5 | SKIP | ❌ | — | Staffing agency — PM roles are brand ops/legal compliance, not tech delivery. Marketing domain |
+| 495 | 2026-12-07 | Myriad360 | PMO/Portfolio Manager | 0.0/5 | Descartado | ❌ | — | Posting closed — Greenhouse redirects to careers page, only Account Manager role open |
+| 496 | 2026-12-07 | Accenture | PM Manager Creative Studio | 2.0/5 | SKIP | ❌ | — | NYC $87-224K, marketing/creative ops domain — not tech delivery, CS mismatch |
+| 497 | 2026-12-07 | Accenture | PM/Delivery NJ/NY | 0.0/5 | Descartado | ❌ | — | Posting expired/removed — "no jobs available" on page |
+| 498 | 2026-12-07 | Accenture | Utilities/Tech PM Consultant | 2.5/5 | SKIP | ❌ | — | NYC/NJ $68-154K, SAP/ERP utilities domain, mid-level 3yr min — downlevel comp and scope |
+| 499 | 2026-12-07 | Deloitte | Manager (TBD) | 0.0/5 | Descartado | ❌ | — | Posting returned 404 — expired/removed |
 | 480 | 2026-11-26 | ServiceNow | Director TPM | 3.8/5 | Evaluada | ❌ | [480](reports/480-servicenow-director-tpm-2026-11-26.md) | SECONDARY — AI-native PM req; CS-1/CS-5; $200K+ est; verify remote |
 | 481 | 2026-11-26 | Softrams | Sr Program Manager (Federal) | 3.5/5 | Evaluada | ❌ | [481](reports/481-softrams-sr-program-mgr-federal-2026-11-26.md) | SECONDARY — remote; federal healthcare IT; CS-1/CS-5/CS-7; verify comp |
 | 482 | 2026-11-26 | Altarum | Agile PM / Portfolio Delivery Lead | 3.8/5 | Evaluada | ❌ | [482](reports/482-altarum-agile-pm-portfolio-delivery-2026-11-26.md) | PRIMARY — remote; 6.5 CS; portfolio-level Agile delivery; SAFe CS-6 req; APPLY |
@@ -176,7 +186,7 @@
 | 149 | 2026-09-10 | Goldman Sachs | VP, Technical Program Manager, Autonomous Alpha Generation Platform | 3.1/5 | Evaluada | ✅ | [148](reports/148-goldman-vp-tpm-autonomous-alpha-generation-2026-09-10.md) | Quant/AI trading platform TPM; strong delivery mechanics fit but no direct trading-domain evidence; wide comp band $100-300K |
 | 150 | 2026-11-20 | Goldman Sachs | Delivery PM VP — Transaction Banking | 4.0/5 | Evaluada | ✅ | [447](reports/447-goldman-sachs-delivery-pm-vp-2026-11-20.md) | Re-eval 2026-11-20 (3.6→4). TxB delivery; 6/7 CS; $125-250K; excellent Delivery Lead match |
 | 151 | 2026-09-10 | Goldman Sachs | Office of Transformation, Digital Transformation Project Manager (AI-Driven Strategic Initiatives), VP | 3.4/5 | Evaluada | ✅ | [150](reports/150-goldman-office-of-transformation-digital-pm-vp-2026-09-10.md) | Strong match for updated training/rollout/adoption positioning; BTII AI-adoption work genuinely relevant here; comp $100-250K |
-| 153 | 2026-09-10 | Goldman Sachs | Project Manager, Global Banking & Markets, Electronic Trading Platform | 2.8/5 | Descartado | ❌ | [152](reports/152-goldman-pm-global-banking-markets-electronic-trading-2026-09-10.md) | DO NOT APPLY — JD unverifiable (Indeed redirect blocked), no trading-tech domain evidence in cv.md |
+| 153 | 2026-12-07 | Goldman Sachs | PM Electronic Trading Platform | 4.0/5 | Evaluada | ❌ | [484](reports/484-goldman-sachs-pm-electronic-trading-2026-12-07.md) | Re-eval 2026-12-07 (2.8→4). NYC $130-250K, infrastructure delivery in regulated financial services, strong CS-1/CS-3/CS-5/CS-7 fit |
 | 154 | 2026-09-11 | Anthropic | Technical Program Manager, Security | 3.8/5 | Evaluada | ✅ | [252](reports/252-anthropic-tpm-security-2026-09-11.md) | Re-eval 2026-09-11 (3.5→3.8). APPLY — strongest CS-7 match, RSP=regulated-delivery analog to Sanofi, CS-4 bonus, $290-365K |
 | 155 | 2026-09-10 | Anthropic | Technical Program Manager, Enterprise Readiness | 4.0/5 | Evaluada | ✅ | [154](reports/154-anthropic-tpm-enterprise-readiness-2026-09-10.md) | APPLY — strong genuine fit, matches training/rollout/adoption positioning; $365K-$435K |
 | 156 | 2026-09-10 | Anthropic | Technical Program Manager, GTM Systems | 2.9/5 | Descartado | ❌ | [155](reports/155-anthropic-tpm-gtm-systems-2026-09-10.md) | DO NOT APPLY — Salesforce GTM/RevOps depth required is dated/early-career for Erick, CS-2 absent |
