@@ -2,6 +2,8 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 500 | 2026-12-07 | AECOM | VP, Program Management Consultant Lead | 1.5/5 | NO APLICAR | ❌ | [487](reports/487-aecom-vp-pm-consultant-lead-2026-12-07.md) | SKIP; construction/engineering PM — PE license + engineering degree required; 0/7 CS; domain mismatch |
+| 501 | 2026-12-07 | Parsons | Technical PM, Emerging Transportation Technology | 2.8/5 | NO APLICAR | ❌ | [488](reports/488-parsons-tpm-emerging-transportation-2026-12-07.md) | SKIP; transportation tech domain gap; 2/7 CS; $125K-$225K remote but posting may be closed |
 | 485 | 2026-12-07 | ServiceNow | Sr Mgr Project/Program IS Mgmt | 3.6/5 | Evaluada | ❌ | [485](reports/485-servicenow-sr-mgr-project-program-is-2026-12-07.md) | Santa Clara $165-290K+equity, digital transformation, Agile/Scrum — pursue only if remote confirmed |
 | 486 | 2026-12-07 | Oddball | Delivery Manager (Remote) | 3.2/5 | Evaluada | ❌ | [486](reports/486-oddball-delivery-manager-remote-2026-12-07.md) | Remote $90-140K, federal gov programs (VA/CMS), comp below target — low priority |
 | 491 | 2026-12-07 | RxSense | (No PM roles open) | 0.0/5 | SKIP | ❌ | — | No PM/TPM roles listed — only engineering, finance, marketing, IT positions |
