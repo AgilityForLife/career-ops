@@ -14,6 +14,12 @@ Format: one URL per line, optionally with a note after a space.
 <!-- EVALUATED 2026-12-07: Accenture R00373556 → Discarded, posting expired/removed -->
 <!-- EVALUATED 2026-12-07: Accenture R00373778 Utilities PM → SKIP 2.5/5, mid-level low comp -->
 <!-- EVALUATED 2026-12-07: Oddball Delivery Manager #486 → 3.2/5, remote but comp below target -->
+<!-- CLOSED 2026-12-07: MetLife Sr. Agile Coach II (builtin/9011850) — posting removed May 8; also Cary NC hybrid 3-day = location deal-breaker -->
+<!-- CLOSED 2026-12-07: MetLife Principal Technology PM (builtin/7779392) — posting removed Jan 27; also Cary NC hybrid 3-day = location deal-breaker -->
+<!-- CLOSED 2026-12-07: MetLife Senior Project Lead CFT (builtin/8044177) — posting removed Jan 27 2026; NYC hybrid $101-135K — would have been 3.5/5 CS-1/CS-5/CS-7 fit but closed -->
+<!-- CLOSED 2026-12-07: Goldman Sachs roles/176709 — higher.gs.com requires JS rendering, no JD accessible via WebFetch or WebSearch; title unknown -->
+<!-- CLOSED 2026-12-07: Goldman Sachs roles/160555 — older ID, higher.gs.com inaccessible; likely stale -->
+<!-- CLOSED 2026-12-07: Goldman Sachs roles/153184 — older ID, higher.gs.com inaccessible; likely stale -->
 
 https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote
 https://careers.servicenow.com/jobs/744000140516224/senior-staff-technical-program-manager/  ServiceNow — Senior Staff TPM — Likely Remote/Flexible
@@ -662,12 +668,6 @@ https://job-boards.greenhouse.io/wilsonelser/jobs/5288359008  Wilson Elser | Sen
 https://job-boards.greenhouse.io/life360/jobs/8627517002  Life360 | Staff TPM AI Native (3.4/5) [SECONDARY] - PREPARE ONLY; CS-1/CS-4/CS-5 engaged; AI-native framing uncertain; remote US/Canada; limited JD detail
 https://job-boards.greenhouse.io/snorkelai/jobs/6132370004  Snorkel AI | TPM Enterprise AI (3.2/5) [SECONDARY] - PREPARE ONLY; customer-facing delivery + AI technical fluency are material gaps; remote US
 https://job-boards.greenhouse.io/airtable/jobs/8586863002  Airtable | PM Professional Services East (3.2/5) [SECONDARY] - PREPARE ONLY; exceptional comp $179.5-221.5K but PS/consulting + platform + AI tool fluency triple gates; NYC/remote
-https://builtin.com/job/sr-agile-coach-ii/9011850  MetLife — Sr. Agile Coach II — location TBD (likely NJ)
-https://builtin.com/job/principal-technology-program-manager/7779392  MetLife — Principal Technology Program Manager — location TBD
-https://builtin.com/job/senior-project-lead-control-functions-technology/8044177  MetLife — Senior Project Lead, Control Functions Technology — NYC hybrid — $101-135K
-https://higher.gs.com/roles/176709  Goldman Sachs — PM/TPM role (title TBD) — NYC presumed
-https://higher.gs.com/roles/160555  Goldman Sachs — PM/TPM role (title TBD) — NYC presumed — older ID, may be stale
-https://higher.gs.com/roles/153184  Goldman Sachs — PM/TPM role (title TBD) — NYC presumed — older ID, may be stale
 https://careers.ey.com/ey/job/new-york-financial-services-technology-consulting-product-operating-model-transformation-manager-nyc-ny-10001-8604/1440729333/  EY — FS Tech Consulting Product Operating Model Transformation Manager — NYC — $151K-$252K
 https://careers.ey.com/ey/job/new-york-financial-services-technology-consulting-product-manager-manager-nyc-ny-10001-8604/1440728933/  EY — FS Tech Consulting Product Manager — NYC — $151K-$252K
 https://jobs.smartrecruiters.com/aecom2/744000132496880  AECOM — VP Program Management Consultant Lead — NY/NJ hybrid — transportation
