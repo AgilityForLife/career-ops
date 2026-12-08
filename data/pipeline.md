@@ -5,6 +5,29 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
+<!-- Scan 2026-12-08 (pass 2 — continuation): Portal scan + pipeline attrition check. CRITICAL FINDING: 20+ pending URLs from Nov 13-26 tested — ALL returned 404/closed. Pipeline backlog of ~163 pending URLs is effectively dead after 12-day gap. Portals heavily saturated. New finds from pass 1: 16 Anthropic, 1 Citi, 1 Glean. Pass 2 added: 1 ServiceNow (Costa Rica/Flexible, GTM domain gap). Chainguard Sr TPM (Remote US, $169-198K, posted Dec 3) also identified but Greenhouse index redirect prevented JD fetch. 7 evaluations completed: Citi TPM AI&Agents 3.5/5, Anthropic Enterprise Readiness 3.6/5, Anthropic SOX 3.5/5, Anthropic Life Sciences 3.0/5, ServiceNow GTM 3.0/5, Anthropic Cloud Partners 1.5/5 (rejected), Glean FD PM 1.5/5 (rejected). Top apply-eligible: Anthropic Enterprise Readiness, Citi TPM AI&Agents, Anthropic SOX Compliance. -->
+
+https://job-boards.greenhouse.io/anthropic/jobs/5460216008  Anthropic — TPM, Agent Safety & Security — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5453548008  Anthropic — TPM, Corporate Engineering — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5453550008  Anthropic — TPM, SOX Compliance — SF/NYC — HIGH PRIORITY (CS-7 regulated compliance)
+https://job-boards.greenhouse.io/anthropic/jobs/5413314008  Anthropic — TPM, Enterprise Readiness — SF/NYC — HIGH PRIORITY (CS-1/CS-5 enterprise delivery)
+https://job-boards.greenhouse.io/anthropic/jobs/5406817008  Anthropic — TPM, Billing — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5479122008  Anthropic — TPM, External Evaluators — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5453262008  Anthropic — TPM, Inference — SF/NYC/Seattle
+https://job-boards.greenhouse.io/anthropic/jobs/5439391008  Anthropic — TPM, Life Sciences — SF/NYC — PRIORITY (CS-5 pharma adjacency)
+https://job-boards.greenhouse.io/anthropic/jobs/5481980008  Anthropic — TPM, Life Sciences Research (Genetic Medicine) — Boston/SF/NYC/Seattle
+https://job-boards.greenhouse.io/anthropic/jobs/5479135008  Anthropic — TPM, Pacing — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5455454008  Anthropic — TPM, Science Strategy & Communications — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5491573008  Anthropic — PM, Cloud Partners — SF/NYC — PRIORITY (CS-2 cloud partnerships)
+https://job-boards.greenhouse.io/anthropic/jobs/5398328008  Anthropic — Commercialization Program Manager — NYC/SF/Seattle
+https://job-boards.greenhouse.io/anthropic/jobs/5449415008  Anthropic — Customer PM, Executive Briefings — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5453564008  Anthropic — Policy PM, Safeguards Regulatory — SF/NYC/DC
+https://job-boards.greenhouse.io/anthropic/jobs/5128936008  Anthropic — Sr Data Center Capacity Delivery Manager — SF/NYC
+https://job-boards.greenhouse.io/gleanwork/jobs/4651950005  Glean — Forward Deployed Product Manager — Remote US
+https://jobs.citi.com/job/new-york/technical-program-manager-applied-ai-and-agents-senior-vice-president/287/102161077472  Citi — TPM Applied AI & Agents (SVP) — NYC Hybrid — HIGH PRIORITY (CS-1/CS-5/CS-7 financial services + AI)
+https://careers.servicenow.com/jobs/jbr0003844/staff-technical-program-manager/  ServiceNow — Staff TPM AI Platform GTM — Costa Rica (Flexible) — GTM domain gap, skip
+https://job-boards.greenhouse.io/chainguard/jobs/4683546006  Chainguard — Sr TPM — Remote US — $169-198K — Posted Dec 3 — needs JD verification
+
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
 
 https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote

@@ -2,6 +2,12 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 490 | 2026-12-08 | Glean | Forward Deployed PM | 1.5/5 | Evaluada | ❌ | [490](reports/490-glean-forward-deployed-pm-2026-12-08.md) | REJECTED — product role, 0/7 CS; DO NOT APPLY |
+| 484 | 2026-12-08 | Anthropic | TPM, Life Sciences | 3.7/5 | Evaluada | ❌ | [484](reports/484-anthropic-tpm-life-sciences-2026-12-08.md) | SECONDARY — Cross-org TPM, Sanofi pharma adjacency, no life sci background needed; $290-365K |
+| 485 | 2026-12-08 | ServiceNow | Staff TPM AI Platform GTM | 3.0/5 | Evaluada | ❌ | [484](reports/484-servicenow-staff-tpm-ai-platform-gtm-2026-12-08.md) | SECONDARY — Costa Rica location; GTM domain gap; 3/7 CS; SKIP |
+| 486 | 2026-12-08 | Anthropic | TPM Enterprise Readiness | 3.6/5 | Evaluada | ❌ | [486](reports/486-anthropic-tpm-enterprise-readiness-2026-12-08.md) | Re-eval 2026-12-08 (3.5→3.6). SECONDARY — NYC hybrid; $365-435K; CS-1/CS-4/CS-5/CS-7; security/compliance depth gap; APPLY w/ caveats |
+| 488 | 2026-12-08 | Anthropic | TPM, Agent Safety & Security | 3.0/5 | Evaluada | ❌ | [488](reports/488-anthropic-tpm-agent-safety-security-2026-12-08.md) | SECONDARY — Cross-functional fit but deep AI security domain wall; $365-435K |
+| 489 | 2026-12-08 | Anthropic | TPM, Corporate Engineering | 3.0/5 | NO APLICAR | ❌ | [489](reports/489-anthropic-tpm-corporate-engineering-2026-12-08.md) | Corporate IT domain gap (endpoint/office buildout/AV); $290-365K |
 | 480 | 2026-11-26 | ServiceNow | Director TPM | 3.8/5 | Evaluada | ❌ | [480](reports/480-servicenow-director-tpm-2026-11-26.md) | SECONDARY — AI-native PM req; CS-1/CS-5; $200K+ est; verify remote |
 | 481 | 2026-11-26 | Softrams | Sr Program Manager (Federal) | 3.5/5 | Evaluada | ❌ | [481](reports/481-softrams-sr-program-mgr-federal-2026-11-26.md) | SECONDARY — remote; federal healthcare IT; CS-1/CS-5/CS-7; verify comp |
 | 482 | 2026-11-26 | Altarum | Agile PM / Portfolio Delivery Lead | 3.8/5 | Evaluada | ❌ | [482](reports/482-altarum-agile-pm-portfolio-delivery-2026-11-26.md) | PRIMARY — remote; 6.5 CS; portfolio-level Agile delivery; SAFe CS-6 req; APPLY |
