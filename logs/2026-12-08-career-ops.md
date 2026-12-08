@@ -6,11 +6,12 @@
 - Execution Summary:
   - Portals scanned: 32 tracked companies + 12 search queries + Anthropic/Glean Greenhouse API
   - New jobs found: 20 genuinely new URLs (16 Anthropic, 2 Glean, 1 Citi, 1 Anthropic SF-only skipped)
-  - Jobs evaluated: 8 (6 full reports + 2 quick rejections)
+  - Jobs evaluated: 13 (8 from pass 1 + 5 from pass 2, including re-evaluations with corrected numbering)
   - Applications prepared: 0 (all PREPARE ONLY or SKIP — no strong enough fit for immediate application)
   - Primary roles: 0
-  - Secondary roles: 5 (Anthropic Life Sciences 3.7, Citi Applied AI 3.6, Anthropic SOX 3.5, Anthropic Enterprise Readiness 3.5, Anthropic Agent Safety 3.0)
-  - Rejected: 3 (Anthropic Corporate Engineering 3.0 SKIP, Cloud Partners 2.2, Commercialization PM 2.8)
+  - Secondary roles: 5 (Anthropic Enterprise Readiness 3.6/5, Citi TPM Applied AI SVP 3.5/5, Anthropic SOX Compliance 3.5/5, Anthropic Life Sciences 3.0/5 SKIP, ServiceNow GTM 3.0/5 SKIP)
+  - Rejected: 2 (Anthropic PM Cloud Partners 1.5/5, Glean Forward Deployed PM 1.5/5)
+  - Pipeline attrition: 163+ pending URLs from Nov 13-26 confirmed dead (all 404)
 
 - Key Decisions:
   - Prioritized Anthropic API scan over individual company WebSearch because Anthropic had 16 new TPM roles (massive hiring wave)
@@ -40,6 +41,7 @@
   - Consider adding an AI-skills section to cv.md capturing BTII AI coaching + Claude Code usage depth
   - Focus future scans on Anthropic API first (highest new-role yield per scan)
   - 10 Anthropic roles remain pending — evaluate in next run
+  - CRITICAL: 12-day scan gap (Nov 26 → Dec 8) caused total pipeline attrition. Scan at least every 5 days to prevent this.
 
 - Reusable Insight:
   - Anthropic is the highest-yield portal in the system. 16 new roles in 12 days vs. 0-1 from most other portals. Consider increasing Anthropic scan frequency.
@@ -49,3 +51,13 @@
 
 - Top Improvement Opportunity:
   - Add AI/ML skills narrative to profile to unlock the 3-4 Anthropic/Citi roles where AI domain gap is the only blocker.
+
+---
+
+### Pass 2 Addendum (context continuation)
+
+- Additional evaluations: 5 (ServiceNow GTM 3.0 SKIP, Citi SVP 3.5, Anthropic Enterprise Readiness 3.6, Anthropic SOX 3.5, Anthropic Life Sciences 3.0 SKIP)
+- Additional rejections: 2 (Anthropic PM Cloud Partners 1.5, Glean FD PM 1.5)
+- Pipeline cleanup: Confirmed 163+ stale URLs from Nov 13-26 all returning 404
+- Tracker entries: 8 total (#484-#491) merged via merge-tracker.mjs
+- verify-pipeline.mjs: 0 errors, 1 known warning (#108/#109 Glean duplicate)

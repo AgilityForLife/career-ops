@@ -28,6 +28,17 @@ https://jobs.citi.com/job/new-york/technical-program-manager-applied-ai-and-agen
 https://careers.servicenow.com/jobs/jbr0003844/staff-technical-program-manager/  ServiceNow — Staff TPM AI Platform GTM — Costa Rica (Flexible) — GTM domain gap, skip
 https://job-boards.greenhouse.io/chainguard/jobs/4683546006  Chainguard — Sr TPM — Remote US — $169-198K — Posted Dec 3 — needs JD verification
 
+<!-- Scan 2026-12-08 (pass 3 — Consulting+Gov + Financial+Healthcare): 20 companies scanned. 15 new URLs. Consulting segment remains most saturated (KPMG/PwC/AECOM zero yield 5th+ straight scan). Financial: Citi repost + urgent Sr PM/BA; UHG 5 new remote roles. -->
+
+https://jobs.citi.com/job/new-york/senior-project-manager-business-analyst/287/104103562032  Citi — Sr PM / Business Analyst — NYC Hybrid — URGENT closing Dec 9 — Equities Electronic Trading
+https://careers.unitedhealthgroup.com/job/boston/technical-project-manager-remote/34088/101367705200  UHG — Technical Project Manager — Remote (Boston) — Optum Insight Life Sciences & Data
+https://careers.unitedhealthgroup.com/job/22613145/sr-technical-project-manager-eastern-time-zone-remote-atlanta-ga/  UHG — Sr Technical Project Manager — Remote Eastern TZ — $89.9K-$160.6K
+https://careers.unitedhealthgroup.com/job/22468116/principal-technical-program-manager-remote-eden-prairie-mn/  UHG — Principal Technical Program Manager — Remote
+https://careers.unitedhealthgroup.com/job/22099924/technical-project-manager-remote-nationwide-nashville-tn/  UHG — Technical Project Manager — Remote Nationwide
+https://careers.unitedhealthgroup.com/job/18357851/analytics-scrum-master-remote-remote/  UHG — Analytics Scrum Master — Remote
+https://careers.leidos.com/jobs/18293487-it-project-manager  Leidos — IT Project Manager — Newark NJ (3d/wk onsite) — PMP req
+https://careers.cognizant.com/global-en/jobs/00070746661/senior-consulting-manager-business-intelligence-and-project-delivery-lead-communications-media-technology-consulting/  Cognizant — Sr Consulting Mgr BI & Project Delivery Lead — Bridgewater NJ hybrid — CS-4 potential
+
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
 
 https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote
