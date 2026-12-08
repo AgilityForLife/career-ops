@@ -2,6 +2,8 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 495 | 2026-12-08 | Citi | Sr PM/BA Equities Electronic Trading | 2.9/5 | Evaluada | ❌ | [495](reports/495-citi-sr-pm-ba-equities-electronic-trading-2026-12-08.md) | REJECTED — NYC hybrid; $129.8-194.8K; equities trading domain gap; BA hybrid role; DO NOT APPLY |
+| 496 | 2026-12-08 | Chainguard | Sr Technical Program Manager | 3.2/5 | Evaluada | ❌ | [496](reports/496-chainguard-sr-tpm-2026-12-08.md) | SECONDARY — Remote US; $153-180K; CS-1/CS-7 fit; container security; CS degree gap; APPLY w/ caveats |
 | 491 | 2026-12-08 | Anthropic | TPM SOX Compliance | 3.5/5 | Evaluada | ❌ | [487](reports/487-anthropic-tpm-sox-compliance-2026-12-08.md) | SECONDARY — NYC hybrid; $290-365K; 5/7 CS; SOX domain gap; APPLY w/ caveats |
 | 490 | 2026-12-08 | Glean | Forward Deployed PM | 1.5/5 | Evaluada | ❌ | [490](reports/490-glean-forward-deployed-pm-2026-12-08.md) | REJECTED — product role, 0/7 CS; DO NOT APPLY |
 | 484 | 2026-12-08 | Anthropic | TPM, Life Sciences | 3.7/5 | Evaluada | ❌ | [484](reports/484-anthropic-tpm-life-sciences-2026-12-08.md) | SECONDARY — Cross-org TPM, Sanofi pharma adjacency, no life sci background needed; $290-365K |

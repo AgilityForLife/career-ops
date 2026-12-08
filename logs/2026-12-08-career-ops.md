@@ -61,3 +61,15 @@
 - Pipeline cleanup: Confirmed 163+ stale URLs from Nov 13-26 all returning 404
 - Tracker entries: 8 total (#484-#491) merged via merge-tracker.mjs
 - verify-pipeline.mjs: 0 errors, 1 known warning (#108/#109 Glean duplicate)
+
+### Pass 3 Addendum (final continuation)
+
+- Report numbering cleanup: Deleted 3 duplicate re-evaluation reports, renumbered 3 unique-role reports to #492-494
+- Portal scan pass 3: 20 companies (Consulting+Gov + Financial+Healthcare), 8 new URLs added
+- Additional evaluations: 2 (Citi Sr PM/BA 2.9 REJECTED, Chainguard Sr TPM 3.2 SECONDARY)
+- Cognizant Sr Consulting Mgr BI returned 404 — marked closed
+- Deferred to next run: 5 UHG remote roles, 1 Leidos Newark, 10 Anthropic roles
+- Final tracker: 322 entries, max #496, 0 errors, 1 known warning
+- Total reports this session: 15 (#484-#496 with cleanup)
+- Total new pipeline URLs: 28
+- Applications submitted: 0 (safety rule enforced)
