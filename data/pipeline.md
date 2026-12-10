@@ -9,11 +9,11 @@ Format: one URL per line, optionally with a note after a space.
 
 https://careers.servicenow.com/jobs/jbr0003844/staff-technical-program-manager/  ServiceNow — Staff TPM — Costa Rica (location mismatch — skip)
 
-https://careers.unitedhealthgroup.com/job/22468116/principal-technical-program-manager-remote-eden-prairie-mn/  UnitedHealth — Principal Technical PM — Remote — HIGH PRIORITY (CS-1/CS-2 fit)
-https://careers.unitedhealthgroup.com/job/boston/technical-project-manager-remote/34088/101367705200  UnitedHealth — Technical Project Manager — Remote — clinical data focus
-https://careers.unitedhealthgroup.com/job/eden-prairie/senior-project-manager-technology-enablement-and-quality-transformation-remote/34088/102642021136  UnitedHealth — Sr PM Technology Enablement & Quality Transformation — Remote — HIGH PRIORITY (CS-1/CS-2/CS-4, PMP+PMI-ACP preferred)
-https://higher.gs.com/roles/187128  Goldman Sachs — VP Change Management GBM Operations — NYC — finance industry required
-https://www.careers.jnj.com/en/jobs/r-084489/manager-project-manager/  J&J DePuy Synthes — Manager Project Manager — Raritan NJ option — medical devices
+https://careers.unitedhealthgroup.com/job/22468116/principal-technical-program-manager-remote-eden-prairie-mn/  UnitedHealth — Principal Technical PM — Remote — 404 (2026-12-10)
+https://careers.unitedhealthgroup.com/job/boston/technical-project-manager-remote/34088/101367705200  UnitedHealth — Technical Project Manager — Remote — 404 (2026-12-10)
+https://careers.unitedhealthgroup.com/job/eden-prairie/senior-project-manager-technology-enablement-and-quality-transformation-remote/34088/102642021136  UnitedHealth — Sr PM Technology Enablement — Remote — 404 (2026-12-10)
+https://higher.gs.com/roles/187128  Goldman Sachs — VP Change Management GBM Operations — NYC — EVALUATED #489 (2.8/5 REJECTED — finance industry required)
+https://www.careers.jnj.com/en/jobs/r-084489/manager-project-manager/  J&J DePuy Synthes — Manager Project Manager — 404 (2026-12-10)
 
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
 

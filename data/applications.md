@@ -2,6 +2,7 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 489 | 2026-12-10 | Goldman Sachs | VP Change Management GBM Operations | 2.8/5 | Evaluada | ❌ | [489](reports/489-goldman-sachs-vp-change-mgmt-gbm-2026-12-10.md) | REJECTED; DO NOT APPLY. NYC $110-235K+bonus; only 2/7 CS fully (CS-1/CS-5); finance industry experience REQUIRED — hard screening gap; GBM domain mismatch. |
 | 486 | 2026-12-10 | Deloitte | PMO Operations Manager – Technology | 3.3/5 | Evaluada | ❌ | [486](reports/486-deloitte-pmo-operations-manager-2026-12-10.md) | SECONDARY; APPLY W/ CAVEATS. Remote $102.5-171K; 3/7 CS (CS-1/4/5); PMP match; ServiceNow SPM gap; Manager level may under-level 15yr exp. Recruiting thru Dec 31. |
 | 487 | 2026-12-10 | OpenAI | Security Program Manager | 2.8/5 | Evaluada | ❌ | [487](reports/487-openai-security-pm-2026-12-10.md) | REJECTED; DO NOT APPLY. Remote/NYC $129.6-310K; only 2/7 CS; M&A security specialty far from enterprise delivery background; domain mismatch would screen out. |
 | 488 | 2026-12-10 | Palantir | Technical Program Manager | 2.5/5 | Evaluada | ❌ | [488](reports/488-palantir-tpm-dc-2026-12-10.md) | REJECTED; DO NOT APPLY. DC on-site (deal-breaker), security clearance required (gap), $93-160K below target, 2/7 CS only. Under-levels 15yr experience. |
