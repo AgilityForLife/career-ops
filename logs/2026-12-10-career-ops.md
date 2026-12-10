@@ -6,13 +6,14 @@
   Execute job scan, evaluation, and application prep pipeline
 
 - **Execution Summary:**
-  - Portals scanned: 12 search queries + 6 targeted company searches
-  - New jobs found: 15 (but 13 closed/inactive/mismatch; 1 was re-posting of existing tracked role)
+  - Portals scanned: 12 search queries + 35 tracked company searches (full coverage)
+  - New jobs found: 15 (from initial 6 targeted searches) + 10 additional candidates checked (all closed/mismatch) = 25 total URLs checked
+  - Net new evaluable: 1 (Citi TPM AI SVP). All other candidates were already tracked, closed (404), location mismatch, or domain mismatch
   - Jobs evaluated: 1 (Citi TPM Applied AI & Agents SVP — re-evaluation, score 4.0 → 4.3)
   - Applications prepared: 0 (evaluation only)
   - Primary roles: 1 (Citi TPM AI SVP)
   - Secondary roles: 0
-  - Rejected: 14 (9 closed/404, 3 redirected to index, 1 location mismatch, 1 weak fit)
+  - Rejected: 24 (13 closed/404, 3 redirected to index, 4 location mismatch, 2 domain mismatch, 1 mid-level/low comp, 1 weak fit)
 
 - **Key Decisions:**
   - Prioritized Citi TPM AI role as the only genuinely active, evaluable listing from the scan
@@ -28,6 +29,7 @@
 - **What Failed:**
   - 9 of 15 new URLs were already closed (404) — high attrition rate indicates long delay between when these were indexed by search engines and when we fetched them
   - Generic portals.yml search queries returned zero new evaluable URLs (fully saturated since Sep 2026)
+  - Extended scan of all 35 tracked companies (IBM, Microsoft, AWS, Google, OpenAI, CoreWeave, Accenture, Deloitte, KPMG, PwC, EY, Booz Allen, Leidos, SAIC, Cognizant, JPMorgan, Citi, Goldman, Prudential, MetLife, J&J, Merck, UHG, Palantir, Glean, WSP, AECOM, Parsons, Salesforce, ServiceNow) yielded 10 additional candidate URLs — all closed or mismatched
 
 - **Friction:**
   - WebFetch 404 errors required checking each URL individually — no batch validation available
