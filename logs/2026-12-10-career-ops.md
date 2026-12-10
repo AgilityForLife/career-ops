@@ -1,54 +1,59 @@
-# Session Log: career-ops daily run
+### Session: career-ops daily run
 
-### Session: career-ops daily run — 2026-12-10
-
-- **Objective:**
+- Objective:
   Execute job scan, evaluation, and application prep pipeline
 
-- **Execution Summary:**
-  - Portals scanned: 12 search queries + 35 tracked company searches (full coverage)
-  - New jobs found: 15 (from initial 6 targeted searches) + 10 additional candidates checked (all closed/mismatch) = 25 total URLs checked
-  - Net new evaluable: 1 (Citi TPM AI SVP). All other candidates were already tracked, closed (404), location mismatch, or domain mismatch
-  - Jobs evaluated: 5 (Citi TPM AI SVP 4.3/5, Anthropic TPM Compute 3.4/5 update, Deloitte PMO Ops 3.3/5, OpenAI Security PM 2.8/5, Palantir TPM 2.5/5)
-  - Applications prepared: 0 (evaluation only)
-  - Primary roles: 1 (Citi TPM AI SVP 4.3/5)
-  - Secondary roles: 2 (Anthropic TPM Compute 3.4/5, Deloitte PMO Ops 3.3/5)
-  - Rejected: 2 (OpenAI Security PM 2.8/5, Palantir TPM 2.5/5) + 24 URLs closed/mismatch
+- Execution Summary:
+  - Portals scanned: 32 tracked companies + 12 search queries
+  - New jobs found: 7 (3 UnitedHealth Remote, 1 Goldman Sachs NYC, 1 Citi NYC, 1 J&J NJ, 1 Anthropic)
+  - Jobs evaluated: 5 (#484 Citi 4.3/5, #485 Anthropic 3.4/5, #486 Deloitte 3.3/5, #487 OpenAI 2.8/5, #488 Palantir 2.5/5)
+  - Applications prepared: 0 (evaluation only — safety rule)
+  - Primary roles: 0 (no live Agile/RTE roles found)
+  - Secondary roles: 3 (Citi, Anthropic, Deloitte)
+  - Rejected: 2 (OpenAI M&A security mismatch, Palantir DC deal-breaker)
 
-- **Key Decisions:**
-  - Prioritized Citi TPM AI role as the only genuinely active, evaluable listing from the scan
-  - Skipped ServiceNow Costa Rica posting despite title match (location dealbreaker)
-  - Did not evaluate J&J Library Services PM (clear domain mismatch)
-  - Identified Citi role as re-posting (new req ID 102161077472 vs prior 102042992832) — updated existing tracker entry rather than creating duplicate
+- Key Decisions:
+  - Prioritized evaluation of live URLs over expired ones — 50+ pending URLs confirmed closed
+  - Scored Citi TPM AI & Agents as HIGH PRIORITY (4.3/5, 6/7 CS engaged, $192-288K)
+  - Rejected OpenAI Security PM despite $310K comp ceiling — M&A security domain too far from profile
+  - Rejected Palantir DC despite Palantir prestige — location deal-breaker + clearance gap
+  - Added 7 new pipeline URLs from finance/healthcare scan
 
-- **What Worked:**
-  - Targeted company searches (Citi, ServiceNow, J&J, Anthropic) found new URLs that generic search queries missed
-  - Dedup process cleanly identified 15 genuinely new URLs from ~50+ search results
-  - Merge script correctly identified the re-posting and updated the existing entry
+- What Worked:
+  - Parallel scan forks covered all 32 companies efficiently
+  - Finance/healthcare scan found 3 new UHG remote roles (strong fit potential)
+  - Citi TPM AI & Agents evaluation identified highest-priority role of the batch
+  - Pipeline merge and verify scripts ran cleanly
 
-- **What Failed:**
-  - 9 of 15 new URLs were already closed (404) — high attrition rate indicates long delay between when these were indexed by search engines and when we fetched them
-  - Generic portals.yml search queries returned zero new evaluable URLs (fully saturated since Sep 2026)
-  - Extended scan of all 35 tracked companies (IBM, Microsoft, AWS, Google, OpenAI, CoreWeave, Accenture, Deloitte, KPMG, PwC, EY, Booz Allen, Leidos, SAIC, Cognizant, JPMorgan, Citi, Goldman, Prudential, MetLife, J&J, Merck, UHG, Palantir, Glean, WSP, AECOM, Parsons, Salesforce, ServiceNow) yielded 10 additional candidate URLs — all closed or mismatched
+- What Failed:
+  - Massive URL attrition: 50+ of ~163 pending URLs now return 404/302/410 (14-day gap since last scan)
+  - ServiceNow (403) and J&J (403) career sites blocking proxy IP — cannot evaluate those roles
+  - Goldman Sachs higher.gs.com is JS-rendered — WebFetch returns empty page title only
+  - Most Deloitte URLs (5 of 7 checked) returned 302 redirect (jobs closed)
+  - Most Greenhouse board URLs (8 of 10 checked) returned 302 redirect (jobs closed)
+  - Nesting limit reached — could not spawn evaluation forks after scan forks filled the limit
 
-- **Friction:**
-  - WebFetch 404 errors required checking each URL individually — no batch validation available
-  - Several Greenhouse URLs redirect to company job listing pages instead of returning 404, requiring extra fetch to confirm job is gone
+- Friction:
+  - Proxy/environment IP is blocked by several major career sites (ServiceNow, J&J, TheMuse, Monster)
+  - 14-day scan gap caused mass URL expiration — need more frequent scans
+  - Goldman Sachs JS-rendered pages require browser automation (Playwright) not available in batch mode
 
-- **Missing Context:**
-  - No way to determine when J&J/ServiceNow roles were actually closed
-  - Anthropic job ID 5114705008 couldn't be mapped to a specific role title
+- Missing Context:
+  - Full JDs for J&J roles (blocked by 403) — especially the RTE role (CS-6 HIGH PRIORITY)
+  - Goldman Sachs role details (JS-rendered pages)
+  - Whether Citi 102161077472 is a true repost of 102042992832 or a new req
 
-- **What To Do Differently:**
-  - Consider adding direct career page scraping for J&J, ServiceNow, Deloitte (their career sites cycle roles faster than search engines index)
-  - Add date-range filtering to search queries to reduce stale results
+- What To Do Differently:
+  - Scan every 3-5 days instead of 14 to prevent mass URL expiration
+  - Consider using Playwright for sites that block WebFetch (ServiceNow, J&J)
+  - Rotate search queries with recency operators — current queries are fully saturated
+  - Prioritize evaluating new URLs immediately rather than batching over 2 weeks
 
-- **Reusable Insight:**
-  - URL attrition rate (60%+ closed within 2 weeks) suggests scanning frequency should increase, or the pipeline should process URLs faster after discovery
-  - Citi re-posts roles with new req IDs — dedup should check by company+title, not just URL
+- Reusable Insight:
+  - Career site URLs have a ~7-10 day active window on average; scanning bi-weekly loses 60%+ of opportunities
 
-- **Top Mistake:**
-  - Duplicate TSV created for Deloitte PMO (#485 and #486) — resolved by removing duplicate during merge cleanup
+- Top Mistake:
+  - 14-day scan gap: most Nov 26 pending URLs expired before they could be evaluated
 
-- **Top Improvement Opportunity:**
-  - Direct career page scraping would catch fresh postings before they appear in search engine results, reducing the closed-URL attrition problem
+- Top Improvement Opportunity:
+  - Increase scan frequency to every 3-5 days; add Playwright fallback for 403-blocked sites
