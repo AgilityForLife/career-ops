@@ -9,11 +9,11 @@
   - Portals scanned: 12 search queries + 35 tracked company searches (full coverage)
   - New jobs found: 15 (from initial 6 targeted searches) + 10 additional candidates checked (all closed/mismatch) = 25 total URLs checked
   - Net new evaluable: 1 (Citi TPM AI SVP). All other candidates were already tracked, closed (404), location mismatch, or domain mismatch
-  - Jobs evaluated: 1 (Citi TPM Applied AI & Agents SVP — re-evaluation, score 4.0 → 4.3)
+  - Jobs evaluated: 5 (Citi TPM AI SVP 4.3/5, Anthropic TPM Compute 3.4/5 update, Deloitte PMO Ops 3.3/5, OpenAI Security PM 2.8/5, Palantir TPM 2.5/5)
   - Applications prepared: 0 (evaluation only)
-  - Primary roles: 1 (Citi TPM AI SVP)
-  - Secondary roles: 0
-  - Rejected: 24 (13 closed/404, 3 redirected to index, 4 location mismatch, 2 domain mismatch, 1 mid-level/low comp, 1 weak fit)
+  - Primary roles: 1 (Citi TPM AI SVP 4.3/5)
+  - Secondary roles: 2 (Anthropic TPM Compute 3.4/5, Deloitte PMO Ops 3.3/5)
+  - Rejected: 2 (OpenAI Security PM 2.8/5, Palantir TPM 2.5/5) + 24 URLs closed/mismatch
 
 - **Key Decisions:**
   - Prioritized Citi TPM AI role as the only genuinely active, evaluable listing from the scan
@@ -48,7 +48,7 @@
   - Citi re-posts roles with new req IDs — dedup should check by company+title, not just URL
 
 - **Top Mistake:**
-  - None — pipeline executed cleanly
+  - Duplicate TSV created for Deloitte PMO (#485 and #486) — resolved by removing duplicate during merge cleanup
 
 - **Top Improvement Opportunity:**
   - Direct career page scraping would catch fresh postings before they appear in search engine results, reducing the closed-URL attrition problem
