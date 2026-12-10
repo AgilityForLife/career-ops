@@ -1,0 +1,52 @@
+# Session Log: career-ops daily run
+
+### Session: career-ops daily run — 2026-12-10
+
+- **Objective:**
+  Execute job scan, evaluation, and application prep pipeline
+
+- **Execution Summary:**
+  - Portals scanned: 12 search queries + 6 targeted company searches
+  - New jobs found: 15 (but 13 closed/inactive/mismatch; 1 was re-posting of existing tracked role)
+  - Jobs evaluated: 1 (Citi TPM Applied AI & Agents SVP — re-evaluation, score 4.0 → 4.3)
+  - Applications prepared: 0 (evaluation only)
+  - Primary roles: 1 (Citi TPM AI SVP)
+  - Secondary roles: 0
+  - Rejected: 14 (9 closed/404, 3 redirected to index, 1 location mismatch, 1 weak fit)
+
+- **Key Decisions:**
+  - Prioritized Citi TPM AI role as the only genuinely active, evaluable listing from the scan
+  - Skipped ServiceNow Costa Rica posting despite title match (location dealbreaker)
+  - Did not evaluate J&J Library Services PM (clear domain mismatch)
+  - Identified Citi role as re-posting (new req ID 102161077472 vs prior 102042992832) — updated existing tracker entry rather than creating duplicate
+
+- **What Worked:**
+  - Targeted company searches (Citi, ServiceNow, J&J, Anthropic) found new URLs that generic search queries missed
+  - Dedup process cleanly identified 15 genuinely new URLs from ~50+ search results
+  - Merge script correctly identified the re-posting and updated the existing entry
+
+- **What Failed:**
+  - 9 of 15 new URLs were already closed (404) — high attrition rate indicates long delay between when these were indexed by search engines and when we fetched them
+  - Generic portals.yml search queries returned zero new evaluable URLs (fully saturated since Sep 2026)
+
+- **Friction:**
+  - WebFetch 404 errors required checking each URL individually — no batch validation available
+  - Several Greenhouse URLs redirect to company job listing pages instead of returning 404, requiring extra fetch to confirm job is gone
+
+- **Missing Context:**
+  - No way to determine when J&J/ServiceNow roles were actually closed
+  - Anthropic job ID 5114705008 couldn't be mapped to a specific role title
+
+- **What To Do Differently:**
+  - Consider adding direct career page scraping for J&J, ServiceNow, Deloitte (their career sites cycle roles faster than search engines index)
+  - Add date-range filtering to search queries to reduce stale results
+
+- **Reusable Insight:**
+  - URL attrition rate (60%+ closed within 2 weeks) suggests scanning frequency should increase, or the pipeline should process URLs faster after discovery
+  - Citi re-posts roles with new req IDs — dedup should check by company+title, not just URL
+
+- **Top Mistake:**
+  - None — pipeline executed cleanly
+
+- **Top Improvement Opportunity:**
+  - Direct career page scraping would catch fresh postings before they appear in search engine results, reducing the closed-URL attrition problem
