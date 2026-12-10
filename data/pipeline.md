@@ -5,6 +5,24 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
+<!-- Scan 2026-12-10: 12 search queries + 6 targeted company searches (Citi, UHG, Deloitte, ServiceNow, J&J, Anthropic). 15 new URLs found. Search queries still heavily saturated. New finds: Citi TPM Applied AI SVP, ServiceNow 2 Staff TPMs, J&J Finance RTE + Transcend POMMAKE, Anthropic new posting, Deloitte BTA, plus 5 Greenhouse board listings. -->
+
+https://jobs.citi.com/job/new-york/technical-program-manager-applied-ai-and-agents-senior-vice-president/287/102161077472  Citi — TPM Applied AI & Agents (SVP) — New York — HIGH PRIORITY (AI + enterprise delivery)
+https://careers.servicenow.com/jobs/jbr0003844/staff-technical-program-manager/  ServiceNow — Staff TPM — Likely Remote
+https://careers.servicenow.com/jobs/744000162780999/staff-technical-program-manager/  ServiceNow — Staff TPM (2nd posting) — Likely Remote
+https://www.careers.jnj.com/en/jobs/r-072301/finance-release-train-engineer-rte-manager/  J&J — Finance RTE Manager — NJ — SAFe CS-6 fit
+https://www.careers.jnj.com/en/jobs/r-084888/transcend-manager-pommake/  J&J — Transcend Manager POMMAKE — NJ — CS-1/CS-7 potential
+https://job-boards.greenhouse.io/anthropic/jobs/5114705008  Anthropic — Role TBD — check fit
+https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Management-Business-Technology-Analyst/361665  Deloitte — Delivery Mgmt Business Technology Analyst — likely junior, check
+https://www.careers.jnj.com/en/jobs/r-079882/project-manager-ad-operations/  J&J — PM Ad Operations — domain check needed
+https://www.careers.jnj.com/en/jobs/r-085737/library-services-project-manager/  J&J — Library Services PM — likely weak fit
+https://job-boards.greenhouse.io/rxsense/jobs/4533350005  RxSense — Role TBD — healthcare/pharma
+https://job-boards.greenhouse.io/onesixsolutions27/jobs/4419993006  OneSix Solutions — Role TBD
+https://job-boards.greenhouse.io/lindawernerassociates/jobs/5059447008  Linda Werner Associates — Role TBD — staffing firm
+https://boards.greenhouse.io/oddball/jobs/5812419003  Oddball — Role TBD — gov tech
+https://job-boards.greenhouse.io/greenhouse/jobs/7357465  Greenhouse — Role TBD — internal
+https://job-boards.eu.greenhouse.io/valtech/jobs/4901411101  Valtech — Role TBD — EU location likely
+
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
 
 https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote
