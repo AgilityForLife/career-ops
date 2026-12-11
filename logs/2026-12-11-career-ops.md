@@ -129,6 +129,22 @@ Extended scan agents (3 parallel forks) added 12 more new pipeline URLs:
 - `batch/tracker-additions/` — 50+ TSVs created and merged
 - `logs/2026-12-11-career-ops.md` — This file
 
+## Final Pass — New Scan Finds Evaluation (reports 518-522)
+
+After context recovery, evaluated the 5 genuinely new URLs from today's portal scan:
+
+| # | Company | Role | Score | Status |
+|---|---------|------|-------|--------|
+| 518 | Citi | Markets Transformation PM FRTB/IMA (VP) | 2.8/5 | DO NOT APPLY — capital markets domain gap |
+| 519 | J&J | Finance RTE Manager r-072301 | N/A | CLOSED (404) |
+| 520 | Deloitte | AI Technical Project Lead (SFL Scientific) | N/A | CLOSED (404) |
+| 521 | Tessera Labs | Sr TPM (Enterprise Modernization & AI) | N/A | INACCESSIBLE — title match, manual check needed |
+| 522 | Megazone Cloud US | Sr Cloud Tech PM | N/A | CLOSED (404) |
+
+**Additional batch closures verified:** Automattic (508), Janea Systems (509), Bloomreach (510), Transcarent (511), Phizenix (512), plus ServiceNow, Deloitte, and other backlog URLs — all confirmed dead.
+
+**Final tracker:** 344 entries. Pipeline health: PASS (0 errors, 2 warnings).
+
 ## Key Recommendation
 
 **Reduce scan-to-eval gap.** The 15-day gap (Nov 26 → Dec 11) resulted in 95%+ of backlog URLs being dead. Career portals remove postings within 1-2 weeks. Recommend running pipeline every 3-5 days to maintain viable evaluation pipeline. Next run has ~15 fresh URLs ready for evaluation.
