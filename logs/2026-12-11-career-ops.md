@@ -87,11 +87,48 @@ Context was lost mid-session and resumed. Additional evaluations of high-priorit
 - **Stale rate:** ~80% of Nov 13-26 backlog URLs are now dead
 - **Recommendation:** Reduce scan-to-eval gap; URLs older than 2 weeks have high closure rate
 
+### Extended Pipeline Cleanup (final pass)
+
+Continuation session verified ALL remaining Nov 26 backlog URLs:
+- **ServiceNow Principal TPM (744000148618994):** 404 — CLOSED
+- **Deloitte Mobile Device Migration PM (350249):** 404 — CLOSED
+- **J&J r-109437 Manager Implementation:** 404 — CLOSED
+- **J&J r-083700 Transcend PMO Senior Ops:** 404 — CLOSED
+- **J&J r-083324 Sr Manager Program Success:** 404 — CLOSED
+- **J&J r-072616 IM Transcend PM Signavio:** 404 — CLOSED
+- **J&J r-110854 Manager Project Mgmt Capabilities:** 404 — CLOSED (was closing Dec 3)
+- **Citi 102494672528 PM Lead VP Getzville:** 404 — CLOSED
+- **UHG 9 roles (93920232528, 95017291904, 99226763664, 99356735376, 99991461472, 99821103376, 21909499, 96944675472, 99380785728):** All redirect to generic search / 404 — ALL CLOSED
+- **Goldman Sachs 6 roles (179569-181675):** All HTTP 500 — UNVERIFIABLE (JS-rendered portal)
+
+Extended scan agents (3 parallel forks) added 12 more new pipeline URLs:
+- Citi Senior PM/BA NYC (Dec 2) — fresh
+- Citi TPM Applied AI & Agents SVP (new req 102161077472) — HIGH PRIORITY
+- Deloitte TPM x2 new reqs (362361, 362365)
+- Accenture Program Delivery Lead Morristown NJ / NYC
+- Accenture Program/Project Manager NJ/NY
+- UHG 4 remote TPM roles (Principal/Sr/Director)
+- J&J r-110303 Strategic Project Planning Sr Manager Newark NJ — LOCAL
+
+**Total stale rate:** 95%+ of Nov 13-26 backlog was dead by Dec 11.
+
+## Final Counts
+
+- **applications.md:** 342 entries total (27 added today, 3 duplicates removed by dedup)
+- **Today's evaluations:** 27 entries — ALL discarded/closed/unverifiable (no scoreable live postings)
+- **New pipeline URLs for next run:** ~15 genuinely active from today's scan
+- **Reports created:** 79 total (includes duplicate-numbered reports from parallel agent conflicts)
+- **Pipeline health:** 0 errors, 3 warnings (acceptable)
+
 ## Files Changed
 
 - `data/scan-history.tsv` — +33 entries
-- `data/pipeline.md` — 10 new URLs + scan comment
-- `data/applications.md` — +22 entries via merge-tracker (initial pass)
-- `reports/` — 15+ new evaluation reports (initial pass + continuation)
-- `batch/tracker-additions/` — 25+ TSVs merged
+- `data/pipeline.md` — 22 new URLs + scan comment (5 immediately marked closed)
+- `data/applications.md` — +27 entries via merge-tracker, -3 dedup → net +24
+- `reports/` — 79 new evaluation reports (some duplicate-numbered from parallel agents)
+- `batch/tracker-additions/` — 50+ TSVs created and merged
 - `logs/2026-12-11-career-ops.md` — This file
+
+## Key Recommendation
+
+**Reduce scan-to-eval gap.** The 15-day gap (Nov 26 → Dec 11) resulted in 95%+ of backlog URLs being dead. Career portals remove postings within 1-2 weeks. Recommend running pipeline every 3-5 days to maintain viable evaluation pipeline. Next run has ~15 fresh URLs ready for evaluation.

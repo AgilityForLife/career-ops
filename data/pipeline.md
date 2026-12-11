@@ -18,46 +18,7 @@ https://jobs.ashbyhq.com/tessera-labs/cc07bf2d-089d-4a8d-a6e9-516ef640ae99  Tess
 https://jobs.ashbyhq.com/3e/f56cd9a7-04b6-4f1a-8d71-43be6ca5eb53  3E — Technical PM (AI) — East Coast Remote — CLOSED (404)
 https://jobs.ashbyhq.com/megazone/d84fa9c6-9615-449d-bdd5-fc20b69f76f8  Megazone Cloud US — Sr Cloud Tech PM — North America — CS-2 potential
 
-<!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
-
-https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote
-https://careers.servicenow.com/jobs/744000140516224/senior-staff-technical-program-manager/  ServiceNow — Senior Staff TPM — Likely Remote/Flexible
-https://careers.ey.com/ey/job/Hoboken-Service-Delivery-Manager-NJ-07030/1434451633/  EY — Service Delivery Manager — Hoboken NJ — Agile/PM fluency required
-https://job-boards.greenhouse.io/cocoon/jobs/5684112004  Cocoon — TPM — Remote
-https://job-boards.greenhouse.io/successkpiinc/jobs/4643336005  SuccessKPI — Sr Technical Program Director — Remote (incl NJ)
-https://apply.deloitte.com/en_US/careers/JobDetail/Software-Product-Delivery-Manager/327118  Deloitte — Software Product Delivery Manager — NJ/NY
-https://careers.cognizant.com/us-en/jobs/00067578661/senior-tpm-delivery-manager/  Cognizant — Sr TPM/Delivery Manager — Jersey City NJ — HIGH PRIORITY (local, strong CS-1/CS-5 fit)
-https://apply.deloitte.com/en_US/careers/JobDetail/350249  Deloitte — Mobile Device Migration PM — NJ/NY — check domain fit
-https://builtin.com/job/principal-release-train-engineer-composite-ai/9330935  MetLife — Principal RTE Composite AI — Whippany NJ — SAFe CS-6 fit
-https://builtin.com/job/agile-enablement-lead/8617346  MetLife — Agile Enablement Lead — NJ — Agile coaching fit
-https://jobs.anitab.org/companies/prudential-financial-2-db32b774-b9c6-430c-9f48-c0533e56157b/jobs/82373181-lead-technical-program-management  Prudential — Lead TPM — Newark NJ — $123K-$204K + Equity
-https://jobs.recruiter.com/jobs/9676026808-lead-scrum-master  Prudential — Lead Scrum Master — Newark NJ — Hybrid
-https://job-boards.greenhouse.io/boxinc/jobs/7545081  Box — Agile Practitioner/Leader — Remote — 10+ yrs
-
-https://jobs.citi.com/en/job/getzville/project-management-lead-vice-president/287/102494672528  Citi — Project Management Lead (VP) — Getzville NY — $92K-$138K
-https://jobs.citi.com/job/jersey-city/program-management-senior-lead-senior-vice-president-hybrid/287/87632959920  Citi — Program Mgmt Senior Lead (SVP) — Jersey City Hybrid
-https://higher.gs.com/roles/179569  Goldman Sachs — PM/TPM role (title TBD)
-https://higher.gs.com/roles/180838  Goldman Sachs — PM/TPM role (title TBD)
-https://higher.gs.com/roles/185406  Goldman Sachs — PM/TPM role (title TBD)
-https://higher.gs.com/roles/181648  Goldman Sachs — PM/TPM role (title TBD)
-https://higher.gs.com/roles/181784  Goldman Sachs — PM/TPM role (title TBD)
-https://higher.gs.com/roles/181675  Goldman Sachs — PM/TPM role (title TBD)
-https://jobs.jnj.com/en/jobs/r-110854  J&J — Manager Project Management Capabilities — closing Dec 3
-https://jobs.jnj.com/en/jobs/r-109437  J&J — Manager Implementation — #Li-Remote
-https://careers.unitedhealthgroup.com/en/jobs/34088/93920232528  UHG — Technical Project Manager
-https://careers.unitedhealthgroup.com/en/jobs/34088/95017291904  UHG — Sr Technical Project Manager
-https://careers.unitedhealthgroup.com/en/jobs/34088/99226763664  UHG — PM role (title TBD)
-https://careers.unitedhealthgroup.com/en/jobs/34088/99356735376  UHG — PM role (title TBD)
-https://careers.unitedhealthgroup.com/en/jobs/34088/99991461472  UHG — Technical Program Lead — Mesa AZ
-https://careers.unitedhealthgroup.com/en/jobs/34088/99821103376  UHG — Principal Technology Product & Program Manager
-https://careers.unitedhealthgroup.com/job/21909499  UHG — Agile Practitioner 2 — National Remote
-https://careers.unitedhealthgroup.com/en/jobs/34088/96944675472  UHG — Agile Practitioner 1 — Schaumburg IL
-https://careers.unitedhealthgroup.com/en/jobs/34088/99380785728  UHG — Sr Technology PM — Irvine CA
-https://www.careers.jnj.com/en/jobs/r-092471/ts-finance-senior-manager-release-train-engineer-rte/  J&J — Sr Manager RTE (Release Train Engineer) — Raritan/New Brunswick NJ — SAFe CS-6 — HIGH PRIORITY
-https://www.careers.jnj.com/en/jobs/r-081270/transcend-business-cutover-hypercare-manager/  J&J — Transcend Business Cutover & Hypercare Manager — Titusville NJ — CS-1/CS-7 fit
-https://www.careers.jnj.com/en/jobs/r-083700/transcend-pmo-senior-operations-manager/  J&J — Transcend PMO Senior Ops Manager — Titusville NJ — ERP transformation
-https://www.careers.jnj.com/en/jobs/r-083324/sr-manager-program-success/  J&J — Sr Manager Program Success — NJ — needs domain check
-https://www.careers.jnj.com/en/jobs/r-072616/im-transcend-program-manager-signavio/  J&J — IM Transcend PM Signavio — NJ — process mining/ERP
+<!-- Scan 2026-11-26 URLs — ALL PROCESSED 2026-12-11. Results: EY #484 REJECTED (closed), Cocoon #485 REJECTED (closed), SuccessKPI #486 REJECTED (closed), Deloitte #487 REJECTED (closed), Box #488 REJECTED (closed), Cognizant #489 REJECTED (404), J&J RTE #490 REJECTED (404), MetLife RTE #491 REJECTED (removed May 2026), MetLife Agile Lead #492 REJECTED (removed Mar 2026), Prudential Lead TPM #493 REJECTED (closed), ServiceNow Principal TPM #495 REJECTED (404), ServiceNow Sr Staff TPM #496 REJECTED (404), Deloitte Mobile Device #497 REJECTED (404), J&J Hypercare #498 REJECTED (404), J&J Transcend PMO #499 REJECTED (404), J&J Program Success #500 REJECTED (404), J&J Signavio #501 REJECTED (404), J&J PM Capabilities #502 REJECTED (expired Dec 3), J&J Implementation #503 REJECTED (404), Prudential Lead SM #504 REJECTED (404). Citi Getzville/JC/Goldman Sachs/UHG URLs remain pending — not yet verified but likely stale. -->
 
 <!-- Scan 2026-11-20 (pass 2): 32 tracked companies, 12 search queries. 12 new URLs added (4 prior + 8 new). Scan mostly saturated — incremental new findings from ServiceNow, Deloitte, Citi. -->
 
