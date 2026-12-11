@@ -5,6 +5,19 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
+<!-- Scan 2026-12-11: 12 search queries + 35 tracked companies. 15-day gap since last scan (2026-11-26). 10 genuinely new pipeline URLs added from ~80+ raw WebSearch results. Most portals remain saturated. Key new finds: Citi PM Lead NYC (posted Dec 8 — genuinely fresh), ServiceNow new Staff TPM req, 2 EY Hoboken AI-adjacent roles, Tessera Labs Sr TPM Enterprise Modernization (title near-perfect match), 3E Technical PM AI East Coast, Megazone Cloud Sr PM. Anthropic 2 new unidentified Greenhouse IDs (5123849008, 5114705008). J&J Finance RTE r-072301 (may overlap known r-092471 pipeline entry). Deloitte AI Technical Project Lead SFL Scientific new req. Stale/location-filtered: Contentful (deadline Feb 2026), Energy Solutions (581d old), CivicActions (expired Apr 2026), Vonage (Poland), Blockstream/Wpromote/Theorem/CompassX/CGS Federal filtered on domain/Tier-4/travel. -->
+
+https://jobs.citi.com/job/new-york/program-management-lead/287/104355808224  Citi — Program Management Lead — NYC — Posted Dec 8, 2026 — FRESH
+https://careers.servicenow.com/jobs/744000162780999/staff-technical-program-manager/  ServiceNow — Staff TPM — New req ID — CLOSED (404)
+https://careers.ey.com/ey/job/Hoboken-NextGen-AI-Manager-NJ-07030/1396995633/  EY — NextGen AI Manager — Hoboken NJ — CLOSED (job no longer available)
+https://careers.ey.com/ey/job/Hoboken-Business-Performance-Supply-Chain-Manufacturing-Ops-&-AI-Transformation-Delivery-Manager-NJ-07030/1437604433/  EY — Supply Chain AI Transformation Delivery Manager — Hoboken NJ — CLOSED
+https://careers.ey.com/ey/job/hoboken-fso-consulting-tech-cons-tech-solution-delivery-wam-manager-multiple-position-1746354-nj-07030/1441072133  EY — WAM Tech Solution Delivery Manager — Hoboken NJ — CLOSED
+https://www.careers.jnj.com/en/jobs/r-072301/finance-release-train-engineer-rte-manager/  J&J — Finance RTE Manager — may overlap r-092471 in pipeline — CS-6 potential
+https://apply.deloitte.com/en_US/careers/JobDetail/AI-Technical-Project-Lead-SFL-Scientific/350679  Deloitte — AI Technical Project Lead (SFL Scientific) — AI-adjacent
+https://jobs.ashbyhq.com/tessera-labs/cc07bf2d-089d-4a8d-a6e9-516ef640ae99  Tessera Labs — Sr Technical PM (Enterprise Modernization & AI Delivery) — Remote — TITLE MATCH
+https://jobs.ashbyhq.com/3e/f56cd9a7-04b6-4f1a-8d71-43be6ca5eb53  3E — Technical PM (AI) — East Coast Remote — CLOSED (404)
+https://jobs.ashbyhq.com/megazone/d84fa9c6-9615-449d-bdd5-fc20b69f76f8  Megazone Cloud US — Sr Cloud Tech PM — North America — CS-2 potential
+
 <!-- Scan 2026-11-26 (pass 3 — final): 32 tracked companies, 12 search queries, full coverage. 18+ new pipeline URLs total. Scan heavily saturated — most portals returning known results. Key new finds: J&J RTE (CS-6!), J&J Transcend PMO/Hypercare/Signavio, Cognizant Sr TPM JC NJ, MetLife RTE/Agile Lead, Prudential TPM+SM, ServiceNow 2 new reqs, EY Service Delivery Mgr Hoboken. Big Tech (IBM/Salesforce/Microsoft/AWS/Google/Anthropic/OpenAI/CoreWeave/Glean) fully saturated — zero genuinely new evaluable URLs. Consulting+Gov (KPMG/PwC/Booz Allen/Leidos/SAIC/WSP/AECOM/Parsons) saturated 4th straight scan. 12 portals.yml search queries saturated — returning same results as prior scans. -->
 
 https://careers.servicenow.com/jobs/744000148618994/principal-technical-program-manager-strategic-program-management/  ServiceNow — Principal TPM Strategic PM (3rd posting) — Likely Remote

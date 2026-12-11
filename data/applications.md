@@ -2,6 +2,33 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 489 | 2026-12-11 | ServiceNow | Principal TPM Strategic PM | N/A | Descartado | ❌ | [489](reports/489-servicenow-principal-tpm-strategic-pm-2026-12-11.md) | CLOSED — 404 |
+| 490 | 2026-12-11 | Deloitte | Mobile Device Migration PM | N/A | Descartado | ❌ | [490](reports/490-deloitte-mobile-device-migration-pm-2026-12-11.md) | CLOSED — 404 |
+| 491 | 2026-12-11 | Johnson & Johnson | Manager Implementation | N/A | Descartado | ❌ | [491](reports/491-jnj-manager-implementation-2026-12-11.md) | CLOSED — 404 |
+| 492 | 2026-12-11 | Johnson & Johnson | Transcend PMO Senior Ops Manager | N/A | Descartado | ❌ | [492](reports/492-jnj-transcend-pmo-senior-ops-2026-12-11.md) | CLOSED — 404 |
+| 493 | 2026-12-11 | Johnson & Johnson | Sr Manager Program Success | N/A | Descartado | ❌ | [493](reports/493-jnj-sr-manager-program-success-2026-12-11.md) | CLOSED — 404 |
+| 494 | 2026-12-11 | Johnson & Johnson | IM Transcend PM Signavio | N/A | Descartado | ❌ | [494](reports/494-jnj-im-transcend-pm-signavio-2026-12-11.md) | CLOSED — 404 |
+| 495 | 2026-12-11 | Johnson & Johnson | Manager Project Mgmt Capabilities | N/A | Descartado | ❌ | [495](reports/495-jnj-manager-project-mgmt-capabilities-2026-12-11.md) | CLOSED — 404; was closing Dec 3 |
+| 496 | 2026-12-11 | Citi | Project Management Lead VP | N/A | Descartado | ❌ | [496](reports/496-citi-project-mgmt-lead-vp-getzville-2026-12-11.md) | CLOSED — 404; Getzville NY, low comp $92-138K |
+| 498 | 2026-12-11 | UnitedHealth Group | Sr Technical Project Manager | N/A | Descartado | ❌ | [498](reports/498-uhg-sr-technical-project-manager-2026-12-11.md) | CLOSED — listing removed |
+| 501 | 2026-12-11 | UnitedHealth Group | Technical Program Lead | N/A | Descartado | ❌ | [501](reports/501-uhg-technical-program-lead-mesa-2026-12-11.md) | CLOSED — listing removed; Mesa AZ (out of geo) |
+| 502 | 2026-12-11 | UnitedHealth Group | Principal Technology PM | N/A | Descartado | ❌ | [502](reports/502-uhg-principal-technology-pm-2026-12-11.md) | CLOSED — listing removed |
+| 505 | 2026-12-11 | UnitedHealth Group | Sr Technology PM | N/A | Descartado | ❌ | [505](reports/505-uhg-sr-technology-pm-irvine-2026-12-11.md) | CLOSED — listing removed; Irvine CA (out of geo) |
+| 506 | 2026-12-11 | UnitedHealth Group | Agile Practitioner 2 | N/A | Descartado | ❌ | [503](reports/503-uhg-agile-practitioner-2-2026-12-11.md) | CLOSED — 404; was National Remote |
+| 507 | 2026-12-11 | UnitedHealth Group | Agile Practitioner 1 | N/A | Descartado | ❌ | [504](reports/504-uhg-agile-practitioner-1-schaumburg-2026-12-11.md) | CLOSED — listing removed; Schaumburg IL (out of geo) |
+| 508 | 2026-12-11 | Goldman Sachs | PM/TPM Role (179569) | N/A | NO APLICAR | ❌ | [506](reports/506-goldman-sachs-role-179569-2026-12-11.md) | UNVERIFIABLE — GS site returns 500; manual check needed |
+| 509 | 2026-12-11 | Goldman Sachs | PM/TPM Role (180838) | N/A | NO APLICAR | ❌ | [507](reports/507-goldman-sachs-role-180838-2026-12-11.md) | UNVERIFIABLE — GS site returns 500; manual check needed |
+| 510 | 2026-12-11 | Goldman Sachs | PM/TPM Role (185406) | N/A | NO APLICAR | ❌ | [508](reports/508-goldman-sachs-role-185406-2026-12-11.md) | UNVERIFIABLE — GS site returns 500; manual check needed |
+| 511 | 2026-12-11 | Goldman Sachs | PM/TPM Role (181648) | N/A | NO APLICAR | ❌ | [509](reports/509-goldman-sachs-role-181648-2026-12-11.md) | UNVERIFIABLE — GS site returns 500; manual check needed |
+| 512 | 2026-12-11 | Goldman Sachs | PM/TPM Role (181784) | N/A | NO APLICAR | ❌ | [510](reports/510-goldman-sachs-role-181784-2026-12-11.md) | UNVERIFIABLE — GS site returns 500; manual check needed |
+| 513 | 2026-12-11 | Goldman Sachs | PM/TPM Role (181675) | N/A | NO APLICAR | ❌ | [511](reports/511-goldman-sachs-role-181675-2026-12-11.md) | UNVERIFIABLE — GS site returns 500; manual check needed |
+| 514 | 2026-12-11 | UnitedHealth Group | PM Role | N/A | Descartado | ❌ | [499](reports/499-uhg-pm-role-99226763664-2026-12-11.md) | CLOSED — listing removed |
+| 515 | 2026-12-11 | UnitedHealth Group | PM Role | N/A | Descartado | ❌ | [500](reports/500-uhg-pm-role-99356735376-2026-12-11.md) | CLOSED — listing removed |
+| 484 | 2026-12-11 | EY | Service Delivery Manager | N/A | Descartado | ❌ | [484](reports/484-ey-service-delivery-manager-hoboken-2026-12-11.md) | CLOSED — posting no longer available on EY careers site |
+| 485 | 2026-12-11 | Cocoon | Technical Program Manager | N/A | Descartado | ❌ | [485](reports/485-cocoon-tpm-2026-12-11.md) | CLOSED — Greenhouse 404; posting removed |
+| 486 | 2026-12-11 | SuccessKPI | Sr Technical Program Director | N/A | Descartado | ❌ | [486](reports/486-successkpi-sr-technical-program-director-2026-12-11.md) | CLOSED — no current openings at SuccessKPI |
+| 487 | 2026-12-11 | Deloitte | Software Product Delivery Manager | N/A | Descartado | ❌ | [487](reports/487-deloitte-software-product-delivery-manager-2026-12-11.md) | CLOSED — Deloitte careers 404; req 327118 removed |
+| 488 | 2026-12-11 | Box | Agile Practitioner/Leader | N/A | Descartado | ❌ | [488](reports/488-box-agile-practitioner-2026-12-11.md) | CLOSED — req 7545081 not in Box live board (132 openings, this one gone) |
 | 480 | 2026-11-26 | ServiceNow | Director TPM | 3.8/5 | Evaluada | ❌ | [480](reports/480-servicenow-director-tpm-2026-11-26.md) | SECONDARY — AI-native PM req; CS-1/CS-5; $200K+ est; verify remote |
 | 481 | 2026-11-26 | Softrams | Sr Program Manager (Federal) | 3.5/5 | Evaluada | ❌ | [481](reports/481-softrams-sr-program-mgr-federal-2026-11-26.md) | SECONDARY — remote; federal healthcare IT; CS-1/CS-5/CS-7; verify comp |
 | 482 | 2026-11-26 | Altarum | Agile PM / Portfolio Delivery Lead | 3.8/5 | Evaluada | ❌ | [482](reports/482-altarum-agile-pm-portfolio-delivery-2026-11-26.md) | PRIMARY — remote; 6.5 CS; portfolio-level Agile delivery; SAFe CS-6 req; APPLY |
