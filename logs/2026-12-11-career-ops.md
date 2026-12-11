@@ -51,11 +51,47 @@ Automated daily pipeline scan. 15-day gap since last scan (2026-11-26).
 - Ashby SPA rendering continues to block JD extraction
 - 15-day scan gap did not materially improve yield vs daily scanning — saturation plateau confirmed
 
+## Continuation Session — Pipeline Backlog Evaluations
+
+Context was lost mid-session and resumed. Additional evaluations of high-priority pending URLs from the Nov 13-26 pipeline backlog:
+
+### Citi TPM Applied AI & Agents, SVP (3.5/5) — LIVE
+- **URL:** https://jobs.citi.com/job/new-york/technical-program-manager-applied-ai-and-agents-senior-vice-president/287/102161077472
+- **Location:** NYC Hybrid | **Comp:** $192,000–$288,000
+- **CS Engaged:** CS-1, CS-4, CS-5, CS-7 (4 of 7)
+- **Verdict:** SECONDARY — APPLY w/ honest framing. Best comp in pipeline. AI/ML domain depth is gap.
+- **Report:** reports/490-citi-tpm-applied-ai-agents-svp-2026-12-11.md
+
+### J&J Sr Manager RTE Finance Technology (3.6/5) — VERIFY STATUS
+- **URL:** https://www.careers.jnj.com/en/jobs/r-092471/ (404, indexed via WebSearch)
+- **Location:** Raritan/New Brunswick NJ | **Comp:** Not disclosed
+- **CS Engaged:** CS-1, CS-5, CS-6, CS-7 (4 of 7)
+- **Verdict:** PRIMARY — Best CS-6 SAFe match in pipeline. SPC6 is premium differentiator.
+- **Report:** reports/492-jnj-sr-manager-rte-finance-2026-12-11.md
+
+### Cognizant Sr TPM/Delivery Manager (3.3/5) — VERIFY STATUS
+- **URL:** https://careers.cognizant.com/us-en/jobs/00067578661/ (404, indexed via WebSearch)
+- **Location:** Jersey City NJ (Onsite/Hybrid) | **Comp:** $113,000–$181,000
+- **CS Engaged:** CS-1, CS-5, CS-6 (3 of 7)
+- **Verdict:** SECONDARY — Perfect location, SAFe/PI Planning fits CS-6.
+- **Report:** reports/489-cognizant-sr-tpm-delivery-manager-jc-2026-12-11.md
+
+### Citi AI Digital Sr Program Lead SVP (3.4/5) — LIKELY CLOSED
+- **URL:** https://jobs.citi.com/job/.../99544988176 (404, posted Aug 2026)
+- **Location:** NYC Hybrid | **CS Engaged:** CS-1, CS-4, CS-5, CS-7 (3-4 of 7)
+- **Report:** reports/491-citi-ai-digital-sr-program-lead-svp-2026-12-11.md
+
+### Pipeline Backlog Stale Rate
+- **10 URLs attempted:** 8 returned HTTP 404
+- **Goldman Sachs higher.gs.com:** HTTP 500 on all 6 GS URLs — portal down
+- **Stale rate:** ~80% of Nov 13-26 backlog URLs are now dead
+- **Recommendation:** Reduce scan-to-eval gap; URLs older than 2 weeks have high closure rate
+
 ## Files Changed
 
 - `data/scan-history.tsv` — +33 entries
 - `data/pipeline.md` — 10 new URLs + scan comment
-- `data/applications.md` — +22 entries via merge-tracker
-- `reports/489-citi-program-management-lead-frtb-ima-2026-12-11.md` — New evaluation
-- `batch/tracker-additions/` — 1 new TSV (489), 24 merged
+- `data/applications.md` — +22 entries via merge-tracker (initial pass)
+- `reports/` — 15+ new evaluation reports (initial pass + continuation)
+- `batch/tracker-additions/` — 25+ TSVs merged
 - `logs/2026-12-11-career-ops.md` — This file
