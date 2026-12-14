@@ -52,3 +52,45 @@
 3. **ServiceNow new jbr format** — 3 new postings appeared with jbr-prefixed IDs (instead of 744000* format). All were outside NJ/NY or IT management roles.
 4. **Citi FRTB program continues hiring** — both VP and SVP levels open, but requires deep capital-markets expertise not in profile.
 5. **Cognizant Core Systems Transformation** is the only actionable new find — $140-150K in Princeton NJ, deadline Dec 25. Score of 3.2/5 is borderline.
+
+## Supplemental Scan (Session 2)
+
+A second automated session ran the full portal scan again, confirming extreme saturation. Additional new URLs found:
+
+| URL | Company | Title | Disposition |
+|-----|---------|-------|-------------|
+| J&J /r-115107 | J&J | Senior Manager Transformation PMO Execution | Evaluated #523 (updated) — 3.3/5, Raritan NJ/remote, closing Dec 27 |
+| GS /153184 | Goldman Sachs | Unknown role | Added to pipeline — verify |
+| EY /1440728933 | EY | FS Tech Consulting Product Manager NYC | Added to pipeline — title mismatch concern |
+| EY /1440729333 | EY | FS Tech Product OpModel Transformation Mgr NYC | Added to pipeline — Transformation angle interesting |
+| GS /152137 | Goldman Sachs | Engineering Associate PM NYC | SKIP — Associate level (junior) |
+
+### Additional Evaluations
+
+| # | Company | Role | Score | Recommendation |
+|---|---------|------|-------|----------------|
+| 523 | J&J | Sr Manager Transformation PMO Execution | 3.3/5 | SECONDARY; APPLY w/ caveats — QA domain gap but strong regulated delivery fit. Closing Dec 27. |
+| 524 | Anthropic | Commercialization Program Manager | 2.5/5 | DO NOT APPLY — billing/payments/commercial ops hard gap |
+| 525 | Citi | Senior Markets Transformation PM IMA SVP | 2.8/5 | DO NOT APPLY — capital markets hard gap, closing Dec 15 |
+| 526 | Cognizant | Senior PM Core Systems Transformation | 3.4/5 | SECONDARY; APPLY w/ caveats — Princeton NJ hybrid, MES domain mild gap. Closing Dec 25. |
+
+### Session 3 — Continuation (context resumed)
+
+Resumed from context break. Completed remaining work:
+
+1. **Tessera Labs #521 UPDATED to 3.6/5** — JD found via a16z aggregator board (WebSearch). $170-250K remote US. Title near-exact match. Travel concern (sibling roles show up to 70%). Report updated with full evaluation.
+2. **ServiceNow Sr Manager PM #525 evaluated at 3.1/5** — Santa Clara/Remote, $166-290K. CX design gap.
+3. **Anthropic Commercialization PM #526 evaluated at 2.5/5** — billing/payments ops domain mismatch.
+4. **J&J Transformation PMO #533 evaluated at 3.3/5** — Raritan NJ/Remote, $127-219K. QA leadership gap.
+5. **EY Product Manager & OpModel Transformation** — both CLOSED (no longer available).
+6. **Goldman Sachs #153184** — HTTP 500 error, unverifiable.
+7. **Scan history updated:** 1,135 entries (from 1,034). 101 new dedup entries logged.
+8. **Tracker:** 356 entries after merge (from 354).
+9. **Pipeline health:** 0 errors, 2 pre-existing duplicate warnings.
+
+### Action Items for Erick
+
+1. **Tessera Labs #521** (3.6/5, Remote US, $170-250K) — **highest priority new find**. Title near-exact match. Check live Ashby posting for travel requirements.
+2. **Cognizant Core Systems Transformation #527** (3.4/5, Princeton NJ, closing Dec 25) — good CS-1 match, worth applying
+3. **J&J Transformation PMO #533** (3.3/5, Raritan NJ / remote, closing Dec 27) — worth considering if QA leadership can be framed via Sanofi experience
+4. **Existing pipeline entries from Nov 2026** at 4.0+/5 still at "Evaluada" — higher-priority applications remain unacted on

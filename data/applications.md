@@ -2,16 +2,18 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 533 | 2026-12-14 | Deloitte | Delivery Mgmt Engineer III | 2.8/5 | Evaluada | ❌ | [533](reports/533-deloitte-delivery-mgmt-engineer-iii-2026-12-14.md) | REJECTED — hands-on DevOps engineering role, not TPM; 50% travel |
+| 534 | 2026-12-14 | Deloitte | Delivery Mgmt Engineer II | 2.5/5 | Evaluada | ❌ | [534](reports/534-deloitte-delivery-mgmt-engineer-ii-2026-12-14.md) | REJECTED — mid-level DevOps IC role; seniority and coding gaps |
 | 519 | 2026-12-11 | J&J | Finance RTE Manager | N/A | Descartado | ❌ | [519](reports/519-jnj-finance-rte-manager-2026-12-11.md) | CLOSED — 404 |
 | 520 | 2026-12-11 | Deloitte | AI Technical Project Lead (SFL Scientific) | N/A | Descartado | ❌ | [520](reports/520-deloitte-ai-technical-project-lead-sfl-2026-12-11.md) | CLOSED — 404 |
 | 521 | 2026-12-11 | Tessera Labs | Sr Technical PM (Enterprise Modernization & AI Delivery) | 3.6/5 | Evaluada | ❌ | [521](reports/521-tessera-labs-sr-tpm-enterprise-modernization-2026-12-11.md) | MANUAL REVIEW — title match, $170-250K remote, travel TBD |
 | 522 | 2026-12-11 | Megazone Cloud | Sr Cloud Tech PM | N/A | Descartado | ❌ | [522](reports/522-megazone-cloud-sr-pm-2026-12-11.md) | CLOSED — 404 |
-| 523 | 2026-12-14 | Citi | PM Senior Lead – FRTB/IMA (SVP) | 2.8/5 | Evaluada | ❌ | [523](reports/523-citi-pm-senior-lead-frtb-ima-2026-12-14.md) | DO NOT APPLY — capital markets domain gap; NYC hybrid $164-245K |
+| 523 | 2026-12-14 | J&J | Senior Manager Transformation PMO Execution | 3.3/5 | Evaluada | ❌ | [523](reports/523-jnj-sr-manager-transformation-pmo-2026-12-14.md) | Re-eval 2026-12-14 (2.8→3.3). SECONDARY; APPLY w/ caveats. CS-1/CS-5/CS-7 regulated pharma fit. QA leadership gap. Duration-based through Dec 2028. 27K-218.5K. Closing Dec 27. |
 | 524 | 2026-12-14 | Cognizant | Sr PM Core Systems Transformation | 3.2/5 | Evaluada | ❌ | [523](reports/523-cognizant-sr-pm-core-systems-transformation-2026-12-14.md) | Princeton NJ hybrid/remote $140-150K; CS-1+CS-5 engaged; borderline proceed |
 | 525 | 2026-12-14 | Citi | PM Senior Lead FRTB/IMA SVP | 2.9/5 | Evaluada | ❌ | [524](reports/524-citi-pm-senior-lead-frtb-ima-2026-12-14.md) | NYC $163-245K; FRTB specialization mismatch; closing Dec 15 |
 | 526 | 2026-12-14 | ServiceNow | TPM Forward Deployed Engineering Applied AI | N/A | Descartado | ❌ | [524](reports/524-servicenow-tpm-fde-applied-ai-2026-12-14.md) | SKIP — Dublin Ireland location |
 | 527 | 2026-12-14 | ServiceNow | Sr Manager Program Management (Digital Tech) | 3.1/5 | Evaluada | ❌ | [525](reports/525-servicenow-sr-mgr-program-mgmt-2026-12-14.md) | PREPARE ONLY low priority — CX design gap; $166-290K Bay Area/Remote |
-| 528 | 2026-12-14 | Anthropic | Commercialization Program Manager | 2.5/5 | Evaluada | ❌ | [526](reports/526-anthropic-commercialization-pm-2026-12-14.md) | DO NOT APPLY — billing/payments ops domain mismatch; $260-310K |
+| 528 | 2026-12-14 | Cognizant | Senior PM Core Systems Transformation MES | 3.4/5 | Evaluada | ❌ | [526](reports/526-cognizant-sr-pm-core-systems-transformation-2026-12-14.md) | Re-eval 2026-12-14 (2.5→3.4). SECONDARY; APPLY w/ caveats. Princeton NJ hybrid. CS-1/CS-5. MES domain mild gap. 40K-150K lower-end target. Closing Dec 25. |
 | 529 | 2026-12-14 | Cognizant | Sr PM Core Systems Transformation (MES) | 3.4/5 | Evaluada | ❌ | [527](reports/527-cognizant-sr-pm-core-systems-transformation-2026-12-14.md) | CONSIDER — Princeton NJ hybrid $140-150K; MES domain gap |
 | 530 | 2026-12-14 | UnitedHealth | Agile Practitioner 2 (Basking Ridge NJ) | N/A | Descartado | ❌ | [529](reports/529-uhg-agile-practitioner-basking-ridge-2026-12-14.md) | CLOSED — 404 |
 | 531 | 2026-12-14 | J&J | Sr PM Electrophysiology Neuro Transcend (NJ) | N/A | Descartado | ❌ | [530](reports/530-jnj-sr-pm-electrophysiology-2026-12-14.md) | CLOSED — 404 |

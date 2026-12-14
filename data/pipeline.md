@@ -18,10 +18,10 @@ https://careers.cognizant.com/us-en/jobs/00071473801/  Cognizant — Sr PM Core 
 https://careers.unitedhealthgroup.com/job/basking-ridge/agile-practitioner-2/34088/98919079408  UHG — Agile Practitioner 2 — Basking Ridge NJ — CLOSED (404)
 https://job-boards.greenhouse.io/anthropic/jobs/5398328008  Anthropic — Commercialization PM — NYC $260-310K — SKIP (billing/payments ops domain, not technical delivery)
 https://www.careers.jnj.com/en/jobs/r-087862/senior-program-manager-electrophysiology-neuro-transcend-and-digital-programs-new-brunswick-nj-or-irvine-ca/  J&J — Sr PM Electrophysiology Neuro — CLOSED (404)
-https://www.careers.jnj.com/en/jobs/r-115107/senior-manager-transformation-pmo-execution/  J&J — Senior Manager Transformation PMO Execution — Raritan NJ / remote considered — NEW (Dec 14 supplemental scan)
-https://higher.gs.com/roles/153184  Goldman Sachs — Unknown role — NYC — verify
-https://careers.ey.com/ey/job/New-York-Financial-Services-Technology-Consulting-Product-Manager-Manager-NYC-NY-10001-8604/1440728933/  EY — FS Technology Consulting Product Manager — NYC — NEW
-https://careers.ey.com/ey/job/new-york-financial-services-technology-consulting-product-operating-model-transformation-manager-nyc-ny-10001-8604/1440729333/  EY — FS Tech Consulting Product OpModel Transformation Manager — NYC — NEW
+https://www.careers.jnj.com/en/jobs/r-115107/senior-manager-transformation-pmo-execution/  J&J — Sr Mgr Transformation PMO — Raritan NJ/Remote $127-219K — #533 — 3.3/5 — CONSIDER; QA leadership gap; deadline Dec 27
+https://higher.gs.com/roles/153184  Goldman Sachs — Unknown role — NYC — HTTP 500 unverifiable
+https://careers.ey.com/ey/job/New-York-Financial-Services-Technology-Consulting-Product-Manager-Manager-NYC-NY-10001-8604/1440728933/  EY — FS Technology Consulting Product Manager — NYC — CLOSED (no longer available)
+https://careers.ey.com/ey/job/new-york-financial-services-technology-consulting-product-operating-model-transformation-manager-nyc-ny-10001-8604/1440729333/  EY — FS Tech Consulting Product OpModel Transformation Manager — NYC — CLOSED (no longer available)
 
 https://jobs.citi.com/job/new-york/program-management-lead/287/104355808224  Citi — Program Management Lead — NYC — Posted Dec 8, 2026 — FRESH
 https://careers.servicenow.com/jobs/744000162780999/staff-technical-program-manager/  ServiceNow — Staff TPM — New req ID — CLOSED (404)
