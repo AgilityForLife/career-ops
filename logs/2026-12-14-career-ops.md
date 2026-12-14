@@ -93,4 +93,59 @@ Resumed from context break. Completed remaining work:
 1. **Tessera Labs #521** (3.6/5, Remote US, $170-250K) — **highest priority new find**. Title near-exact match. Check live Ashby posting for travel requirements.
 2. **Cognizant Core Systems Transformation #527** (3.4/5, Princeton NJ, closing Dec 25) — good CS-1 match, worth applying
 3. **J&J Transformation PMO #533** (3.3/5, Raritan NJ / remote, closing Dec 27) — worth considering if QA leadership can be framed via Sanofi experience
-4. **Existing pipeline entries from Nov 2026** at 4.0+/5 still at "Evaluada" — higher-priority applications remain unacted on
+4. **EY CT Tech Activation PM #427** (3.8/5, Hoboken NJ, $167-301K) — RE-VERIFIED STILL ACTIVE. Rolling deadline. Already in tracker.
+5. **Existing pipeline entries from Nov 2026** at 4.0+/5 still at "Evaluada" — higher-priority applications remain unacted on
+
+### Session 4 — Old Pipeline Cleanup
+
+Verified 37 unprocessed pipeline URLs from Nov 13-20 scans:
+- **35 CLOSED** (404/removed/expired) — confirms 95%+ stale rate on 3-4 week old URLs
+- **2 ACTIVE** (Deloitte Delivery Mgmt Engineer III & II) — evaluated and rejected (hands-on DevOps engineering roles)
+- **1 RE-VERIFIED** (EY CT Tech Activation PM #427) — still active, already tracked at 3.8/5
+
+#### Additional Evaluations
+
+| # | Company | Role | Score | Recommendation |
+|---|---------|------|-------|----------------|
+| 533 | Deloitte | Delivery Mgmt Engineer III | 2.8/5 | REJECTED — hands-on DevOps engineering (Python, K8s, Terraform) with PM overlay; 50% travel |
+| 534 | Deloitte | Delivery Mgmt Engineer II | 2.5/5 | REJECTED — same as above at lower seniority; $86-171K |
+| 535 | EY | CT Tech Activation Program Manager (re-eval) | 3.4/5 | Duplicate of #427 (3.8/5) — already tracked |
+
+#### Scan History Additions
+
+Recorded 25+ additional closed URLs to scan-history.tsv covering:
+- ServiceNow (5 URLs — all 404)
+- Citi (4 URLs — all 404)
+- UnitedHealth (5 URLs — all 404)
+- J&J (5 URLs — all 404)
+- Deloitte (4 URLs — 2 active, 2 closed)
+- EY (3 URLs — 1 active [#427], 2 closed)
+- JPMorgan (3 URLs — all closed)
+- Real Chemistry, Xebia, MetLife, Bounteous (all closed)
+
+### Final State
+
+- **Total reports generated today:** 523-535 (13 reports from multiple sessions)
+- **Active evaluable finds today:** 3 (Cognizant 3.2-3.4, J&J 3.3, EY 3.4 re-verified)
+- **Re-verified still active:** EY CT Tech Activation PM #427 (3.8/5)
+- **Scan-history entries today:** ~125+ new entries (closed + pipeline tracking)
+- **Tracker entries:** 356 after merge
+- **Pipeline health:** 0 errors, 2 pre-existing duplicate warnings
+- **Confidence (1-10):** 8 — thorough scan and cleanup, pipeline deeply saturated
+
+### Key Observations
+
+1. **Pipeline saturation is now extreme** — 3-day scan gap produced only 1-2 genuinely new evaluable roles across 29+ companies and 12 search queries
+2. **Old backlog is 100% dead** — every Nov 13-20 URL checked was closed except 2 Deloitte engineering roles (rejected on fit)
+3. **Market signal:** Hiring continues at Citi (FRTB-focused), Cognizant (NJ), J&J (NJ pharma), EY (Hoboken) — but new postings are fewer and more specialized
+4. **Best actionable opportunity:** Cognizant Core Systems Transformation (closing Dec 25) and J&J Transformation PMO (closing Dec 27) have near-term deadlines
+5. **EY #427 remains open** with rolling deadline — higher priority than new finds at 3.8/5
+
+### Recommendation
+
+Prioritize applications in this order:
+1. Any Nov pipeline entries still at "Evaluada" with 4.0+/5 scores
+2. EY CT Tech Activation PM #427 (3.8/5, rolling, Hoboken NJ)
+3. Tessera Labs #521 (3.6/5, remote, $170-250K — verify Ashby posting manually)
+4. Cognizant Core Systems #527 (3.4/5, deadline Dec 25)
+5. J&J Transformation PMO #523 (3.3/5, deadline Dec 27)
