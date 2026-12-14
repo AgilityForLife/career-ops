@@ -7,13 +7,29 @@ Format: one URL per line, optionally with a note after a space.
 
 <!-- Scan 2026-12-11: 12 search queries + 35 tracked companies. 15-day gap since last scan (2026-11-26). 10 genuinely new pipeline URLs added from ~80+ raw WebSearch results. Most portals remain saturated. Key new finds: Citi PM Lead NYC (posted Dec 8 — genuinely fresh), ServiceNow new Staff TPM req, 2 EY Hoboken AI-adjacent roles, Tessera Labs Sr TPM Enterprise Modernization (title near-perfect match), 3E Technical PM AI East Coast, Megazone Cloud Sr PM. Anthropic 2 new unidentified Greenhouse IDs (5123849008, 5114705008). J&J Finance RTE r-072301 (may overlap known r-092471 pipeline entry). Deloitte AI Technical Project Lead SFL Scientific new req. Stale/location-filtered: Contentful (deadline Feb 2026), Energy Solutions (581d old), CivicActions (expired Apr 2026), Vonage (Poland), Blockstream/Wpromote/Theorem/CompassX/CGS Federal filtered on domain/Tier-4/travel. -->
 
+<!-- Scan 2026-12-14: 29 tracked companies + 12 search queries + 2 Greenhouse API fetches. 3-day gap since last scan (2026-12-11). 9 genuinely new URLs from ~100+ raw WebSearch results. Pipeline highly saturated — most results are known. Key new finds: Citi PM Senior Lead NYC (new req), ServiceNow 3 new jbr-format postings (Staff TPM, TPM FDE Applied AI), Anthropic Commercialization PM NYC, UHG Agile Practitioner 2 Basking Ridge NJ, J&J Sr PM Electrophysiology NJ, Cognizant 1 new unidentified req. Skipped: EY Product Manager roles (title mismatch), J&J Portfolio/Innovation roles (domain mismatch). -->
+
+https://jobs.citi.com/job/new-york/program-management-senior-lead/287/104355808048  Citi — PM Senior Lead FRTB/IMA SVP — NYC $163-245K — #524 — 2.9/5 — FRTB specialization mismatch — closing Dec 15
+https://careers.servicenow.com/jobs/jbr0003844/staff-technical-program-manager/  ServiceNow — Staff TPM GTM Readiness — COSTA RICA — SKIP (location)
+https://careers.servicenow.com/jobs/jbr0001632/technical-program-manager-forward-deployed-engineering-applied-ai/  ServiceNow — TPM FDE Applied AI — DUBLIN IRELAND — SKIP (location)
+https://careers.servicenow.com/jobs/jbr0004503/  ServiceNow — CLOSED (404)
+https://careers.servicenow.com/jobs/jbr0003527/  ServiceNow — Sr Mgr Project/Program (IT) Mgmt — Santa Clara/Remote — SKIP (IT mgmt, not TPM delivery)
+https://careers.cognizant.com/us-en/jobs/00071473801/  Cognizant — Sr PM Core Systems Transformation — Princeton NJ hybrid/remote $140-150K — #523 — 3.2/5 — Deadline ~12/25
+https://careers.unitedhealthgroup.com/job/basking-ridge/agile-practitioner-2/34088/98919079408  UHG — Agile Practitioner 2 — Basking Ridge NJ — CLOSED (404)
+https://job-boards.greenhouse.io/anthropic/jobs/5398328008  Anthropic — Commercialization PM — NYC $260-310K — SKIP (billing/payments ops domain, not technical delivery)
+https://www.careers.jnj.com/en/jobs/r-087862/senior-program-manager-electrophysiology-neuro-transcend-and-digital-programs-new-brunswick-nj-or-irvine-ca/  J&J — Sr PM Electrophysiology Neuro — CLOSED (404)
+https://www.careers.jnj.com/en/jobs/r-115107/senior-manager-transformation-pmo-execution/  J&J — Senior Manager Transformation PMO Execution — Raritan NJ / remote considered — NEW (Dec 14 supplemental scan)
+https://higher.gs.com/roles/153184  Goldman Sachs — Unknown role — NYC — verify
+https://careers.ey.com/ey/job/New-York-Financial-Services-Technology-Consulting-Product-Manager-Manager-NYC-NY-10001-8604/1440728933/  EY — FS Technology Consulting Product Manager — NYC — NEW
+https://careers.ey.com/ey/job/new-york-financial-services-technology-consulting-product-operating-model-transformation-manager-nyc-ny-10001-8604/1440729333/  EY — FS Tech Consulting Product OpModel Transformation Manager — NYC — NEW
+
 https://jobs.citi.com/job/new-york/program-management-lead/287/104355808224  Citi — Program Management Lead — NYC — Posted Dec 8, 2026 — FRESH
 https://careers.servicenow.com/jobs/744000162780999/staff-technical-program-manager/  ServiceNow — Staff TPM — New req ID — CLOSED (404)
 https://careers.ey.com/ey/job/Hoboken-NextGen-AI-Manager-NJ-07030/1396995633/  EY — NextGen AI Manager — Hoboken NJ — CLOSED (job no longer available)
 https://careers.ey.com/ey/job/Hoboken-Business-Performance-Supply-Chain-Manufacturing-Ops-&-AI-Transformation-Delivery-Manager-NJ-07030/1437604433/  EY — Supply Chain AI Transformation Delivery Manager — Hoboken NJ — CLOSED
 https://careers.ey.com/ey/job/hoboken-fso-consulting-tech-cons-tech-solution-delivery-wam-manager-multiple-position-1746354-nj-07030/1441072133  EY — WAM Tech Solution Delivery Manager — Hoboken NJ — CLOSED
-https://www.careers.jnj.com/en/jobs/r-072301/finance-release-train-engineer-rte-manager/  J&J — Finance RTE Manager — may overlap r-092471 in pipeline — CS-6 potential
-https://apply.deloitte.com/en_US/careers/JobDetail/AI-Technical-Project-Lead-SFL-Scientific/350679  Deloitte — AI Technical Project Lead (SFL Scientific) — AI-adjacent
+https://www.careers.jnj.com/en/jobs/r-072301/finance-release-train-engineer-rte-manager/  J&J — Finance RTE Manager — CLOSED (404)
+https://apply.deloitte.com/en_US/careers/JobDetail/AI-Technical-Project-Lead-SFL-Scientific/350679  Deloitte — AI Technical Project Lead (SFL Scientific) — CLOSED (404)
 https://jobs.ashbyhq.com/tessera-labs/cc07bf2d-089d-4a8d-a6e9-516ef640ae99  Tessera Labs — Sr Technical PM (Enterprise Modernization & AI Delivery) — Remote — TITLE MATCH
 https://jobs.ashbyhq.com/3e/f56cd9a7-04b6-4f1a-8d71-43be6ca5eb53  3E — Technical PM (AI) — East Coast Remote — CLOSED (404)
 https://jobs.ashbyhq.com/megazone/d84fa9c6-9615-449d-bdd5-fc20b69f76f8  Megazone Cloud US — Sr Cloud Tech PM — North America — CS-2 potential
