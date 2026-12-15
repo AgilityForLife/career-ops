@@ -2,6 +2,9 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 523 | 2026-12-15 | Cognizant | Senior Program Manager, Core Systems Transformation | 3.2/5 | Evaluada | ❌ | [523](reports/523-cognizant-sr-pm-core-systems-2026-12-15.md) | Secondary target. Princeton NJ/Remote $140-150K. MES domain. CS-1+CS-5 engaged. |
+| 524 | 2026-12-15 | J&J | Senior Manager, Transformation PMO Execution | 2.8/5 | Evaluada | ❌ | [524](reports/524-jnj-sr-mgr-transformation-pmo-2026-12-15.md) | Rejected. QA leadership in medical device required — not in profile. |
+| 525 | 2026-12-15 | Accenture | Utilities/Technology PM Consultant | 3.0/5 | Evaluada | ❌ | [525](reports/525-accenture-utilities-tech-pm-2026-12-15.md) | Secondary. Mid-level, comp below target. NJ/NY option. Strong methodology match. |
 | 489 | 2026-12-11 | ServiceNow | Principal TPM Strategic PM | N/A | Descartado | ❌ | [489](reports/489-servicenow-principal-tpm-strategic-pm-2026-12-11.md) | CLOSED — 404 |
 | 490 | 2026-12-11 | Deloitte | Mobile Device Migration PM | N/A | Descartado | ❌ | [490](reports/490-deloitte-mobile-device-migration-pm-2026-12-11.md) | CLOSED — 404 |
 | 491 | 2026-12-11 | Johnson & Johnson | Manager Implementation | N/A | Descartado | ❌ | [491](reports/491-jnj-manager-implementation-2026-12-11.md) | CLOSED — 404 |
