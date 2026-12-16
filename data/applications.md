@@ -2,6 +2,12 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 519 | 2026-12-11 | J&J | Finance RTE Manager | N/A | Descartado | ❌ | [519](reports/519-jnj-finance-rte-manager-2026-12-11.md) | CLOSED (404). |
+| 520 | 2026-12-11 | Deloitte | AI Technical Project Lead (SFL Scientific) | N/A | Descartado | ❌ | [520](reports/520-deloitte-ai-technical-project-lead-sfl-2026-12-11.md) | CLOSED (404). |
+| 521 | 2026-12-11 | Tessera Labs | Sr Technical PM (Enterprise Modernization & AI Delivery) | N/A | Evaluada | ❌ | [521](reports/521-tessera-labs-sr-tpm-enterprise-modernization-2026-12-11.md) | INACCESSIBLE — title match, manual check recommended. |
+| 522 | 2026-12-11 | Megazone Cloud | Sr Cloud Tech PM | N/A | Descartado | ❌ | [522](reports/522-megazone-cloud-sr-pm-2026-12-11.md) | CLOSED (404). |
+| 523 | 2026-12-16 | J&J | Sr Manager, Transformation PMO – Execution | 3.2/5 | Evaluada | ❌ | [523](reports/523-jnj-sr-manager-transformation-pmo-2026-12-16.md) | SECONDARY; PREPARE ONLY low priority. QA leadership req (2yr med device) is material gap. Raritan NJ/remote, $127-218K. |
+| 524 | 2026-12-16 | ServiceNow | Staff TPM (AI Platform GTM) | N/A | Descartado | ❌ | [524](reports/524-servicenow-staff-tpm-costa-rica-2026-12-16.md) | REJECTED — location Costa Rica (deal-breaker). GTM-focused, not delivery. |
 | 489 | 2026-12-11 | ServiceNow | Principal TPM Strategic PM | N/A | Descartado | ❌ | [489](reports/489-servicenow-principal-tpm-strategic-pm-2026-12-11.md) | CLOSED — 404 |
 | 490 | 2026-12-11 | Deloitte | Mobile Device Migration PM | N/A | Descartado | ❌ | [490](reports/490-deloitte-mobile-device-migration-pm-2026-12-11.md) | CLOSED — 404 |
 | 491 | 2026-12-11 | Johnson & Johnson | Manager Implementation | N/A | Descartado | ❌ | [491](reports/491-jnj-manager-implementation-2026-12-11.md) | CLOSED — 404 |

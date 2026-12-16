@@ -5,18 +5,25 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
+<!-- Scan 2026-12-16: 12 search queries + 35 tracked companies. 5-day gap since last scan (2026-12-11). 4 genuinely new pipeline URLs from ~80+ raw WebSearch results. Scan remains heavily saturated. New finds: J&J R-115107 Sr Manager Transformation PMO Execution (Raritan NJ, closing Dec 27 — genuinely fresh), J&J R-101320 Compliance PM (New Brunswick NJ), J&J R-071990 A&D PM, ServiceNow jbr0003844 Staff TPM (new req format). All prior portals (Greenhouse/Ashby/Lever/Anthropic/CoreWeave/Deloitte/EY/UHG/Citi/Prudential/MetLife) fully saturated — zero new URLs beyond these 4. Reports 518-522 from Dec 11 pending items backfilled into tracker. -->
+
+https://www.careers.jnj.com/en/jobs/r-115107/senior-manager-transformation-pmo-execution/  J&J — Sr Manager Transformation PMO Execution — Raritan NJ — 3.2/5 [SECONDARY] — PREPARE ONLY (QA domain gap); report #523
+https://www.careers.jnj.com/en/jobs/r-101320/compliance-project-manager/  J&J — Compliance Project Manager — CLOSED (404)
+https://www.careers.jnj.com/en/jobs/r-071990/ad-program-manager/  J&J — A&D Program Manager — CLOSED (404)
+https://careers.servicenow.com/jobs/jbr0003844/staff-technical-program-manager/  ServiceNow — Staff TPM — REJECTED (location: Costa Rica); report #524
+
 <!-- Scan 2026-12-11: 12 search queries + 35 tracked companies. 15-day gap since last scan (2026-11-26). 10 genuinely new pipeline URLs added from ~80+ raw WebSearch results. Most portals remain saturated. Key new finds: Citi PM Lead NYC (posted Dec 8 — genuinely fresh), ServiceNow new Staff TPM req, 2 EY Hoboken AI-adjacent roles, Tessera Labs Sr TPM Enterprise Modernization (title near-perfect match), 3E Technical PM AI East Coast, Megazone Cloud Sr PM. Anthropic 2 new unidentified Greenhouse IDs (5123849008, 5114705008). J&J Finance RTE r-072301 (may overlap known r-092471 pipeline entry). Deloitte AI Technical Project Lead SFL Scientific new req. Stale/location-filtered: Contentful (deadline Feb 2026), Energy Solutions (581d old), CivicActions (expired Apr 2026), Vonage (Poland), Blockstream/Wpromote/Theorem/CompassX/CGS Federal filtered on domain/Tier-4/travel. -->
 
-https://jobs.citi.com/job/new-york/program-management-lead/287/104355808224  Citi — Program Management Lead — NYC — Posted Dec 8, 2026 — FRESH
+https://jobs.citi.com/job/new-york/program-management-lead/287/104355808224  Citi — Markets Transformation PM FRTB/IMA (VP) — 2.8/5 — DO NOT APPLY (capital markets domain gap); report #518
 https://careers.servicenow.com/jobs/744000162780999/staff-technical-program-manager/  ServiceNow — Staff TPM — New req ID — CLOSED (404)
 https://careers.ey.com/ey/job/Hoboken-NextGen-AI-Manager-NJ-07030/1396995633/  EY — NextGen AI Manager — Hoboken NJ — CLOSED (job no longer available)
 https://careers.ey.com/ey/job/Hoboken-Business-Performance-Supply-Chain-Manufacturing-Ops-&-AI-Transformation-Delivery-Manager-NJ-07030/1437604433/  EY — Supply Chain AI Transformation Delivery Manager — Hoboken NJ — CLOSED
 https://careers.ey.com/ey/job/hoboken-fso-consulting-tech-cons-tech-solution-delivery-wam-manager-multiple-position-1746354-nj-07030/1441072133  EY — WAM Tech Solution Delivery Manager — Hoboken NJ — CLOSED
-https://www.careers.jnj.com/en/jobs/r-072301/finance-release-train-engineer-rte-manager/  J&J — Finance RTE Manager — may overlap r-092471 in pipeline — CS-6 potential
-https://apply.deloitte.com/en_US/careers/JobDetail/AI-Technical-Project-Lead-SFL-Scientific/350679  Deloitte — AI Technical Project Lead (SFL Scientific) — AI-adjacent
-https://jobs.ashbyhq.com/tessera-labs/cc07bf2d-089d-4a8d-a6e9-516ef640ae99  Tessera Labs — Sr Technical PM (Enterprise Modernization & AI Delivery) — Remote — TITLE MATCH
+https://www.careers.jnj.com/en/jobs/r-072301/finance-release-train-engineer-rte-manager/  J&J — Finance RTE Manager — CLOSED (404); report #519
+https://apply.deloitte.com/en_US/careers/JobDetail/AI-Technical-Project-Lead-SFL-Scientific/350679  Deloitte — AI Technical Project Lead (SFL Scientific) — CLOSED (404); report #520
+https://jobs.ashbyhq.com/tessera-labs/cc07bf2d-089d-4a8d-a6e9-516ef640ae99  Tessera Labs — Sr Technical PM (Enterprise Modernization & AI Delivery) — INACCESSIBLE (Ashby renders title only); manual check recommended; report #521
 https://jobs.ashbyhq.com/3e/f56cd9a7-04b6-4f1a-8d71-43be6ca5eb53  3E — Technical PM (AI) — East Coast Remote — CLOSED (404)
-https://jobs.ashbyhq.com/megazone/d84fa9c6-9615-449d-bdd5-fc20b69f76f8  Megazone Cloud US — Sr Cloud Tech PM — North America — CS-2 potential
+https://jobs.ashbyhq.com/megazone/d84fa9c6-9615-449d-bdd5-fc20b69f76f8  Megazone Cloud US — Sr Cloud Tech PM — CLOSED (404); report #522
 
 <!-- Scan 2026-11-26 URLs — ALL PROCESSED 2026-12-11. Results: EY #484 REJECTED (closed), Cocoon #485 REJECTED (closed), SuccessKPI #486 REJECTED (closed), Deloitte #487 REJECTED (closed), Box #488 REJECTED (closed), Cognizant #489 REJECTED (404), J&J RTE #490 REJECTED (404), MetLife RTE #491 REJECTED (removed May 2026), MetLife Agile Lead #492 REJECTED (removed Mar 2026), Prudential Lead TPM #493 REJECTED (closed), ServiceNow Principal TPM #495 REJECTED (404), ServiceNow Sr Staff TPM #496 REJECTED (404), Deloitte Mobile Device #497 REJECTED (404), J&J Hypercare #498 REJECTED (404), J&J Transcend PMO #499 REJECTED (404), J&J Program Success #500 REJECTED (404), J&J Signavio #501 REJECTED (404), J&J PM Capabilities #502 REJECTED (expired Dec 3), J&J Implementation #503 REJECTED (404), Prudential Lead SM #504 REJECTED (404). Citi Getzville/JC/Goldman Sachs/UHG URLs remain pending — not yet verified but likely stale. -->
 
