@@ -5,18 +5,13 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
+<!-- Scan 2026-12-17: 12 search queries + 35 tracked companies. 6-day gap since last scan (2026-12-11). 40 new URLs logged to scan-history (1074 total). 12 genuinely new pipeline-worthy URLs added. Anthropic was the standout source: 15 new NYC-eligible role IDs including 9 TPMs and 3 PMs. ServiceNow 2 new (1 Dublin=deal-breaker). J&J 1 fresh posting (r-115107, Dec 11). Cognizant 1 fresh (MES, Dec 8). PwC Engineering Manager TPM new find. Financial services fully saturated (Citi 0 new, GS unverifiable, JPMorgan aggregator-only). MetLife Director Agile Portfolio 404, RTE Data removed. All Accenture finds were mid-level or past-deadline. Search queries remain fully saturated. OpenAI all SF-only. CoreWeave aggregator-sourced, unverified. -->
+
+<!-- Scan 2026-12-17: 12 URLs evaluated in batch mode. All processed. -->
+
 <!-- Scan 2026-12-11: 12 search queries + 35 tracked companies. 15-day gap since last scan (2026-11-26). 10 genuinely new pipeline URLs added from ~80+ raw WebSearch results. Most portals remain saturated. Key new finds: Citi PM Lead NYC (posted Dec 8 — genuinely fresh), ServiceNow new Staff TPM req, 2 EY Hoboken AI-adjacent roles, Tessera Labs Sr TPM Enterprise Modernization (title near-perfect match), 3E Technical PM AI East Coast, Megazone Cloud Sr PM. Anthropic 2 new unidentified Greenhouse IDs (5123849008, 5114705008). J&J Finance RTE r-072301 (may overlap known r-092471 pipeline entry). Deloitte AI Technical Project Lead SFL Scientific new req. Stale/location-filtered: Contentful (deadline Feb 2026), Energy Solutions (581d old), CivicActions (expired Apr 2026), Vonage (Poland), Blockstream/Wpromote/Theorem/CompassX/CGS Federal filtered on domain/Tier-4/travel. -->
 
-https://jobs.citi.com/job/new-york/program-management-lead/287/104355808224  Citi — Program Management Lead — NYC — Posted Dec 8, 2026 — FRESH
-https://careers.servicenow.com/jobs/744000162780999/staff-technical-program-manager/  ServiceNow — Staff TPM — New req ID — CLOSED (404)
-https://careers.ey.com/ey/job/Hoboken-NextGen-AI-Manager-NJ-07030/1396995633/  EY — NextGen AI Manager — Hoboken NJ — CLOSED (job no longer available)
-https://careers.ey.com/ey/job/Hoboken-Business-Performance-Supply-Chain-Manufacturing-Ops-&-AI-Transformation-Delivery-Manager-NJ-07030/1437604433/  EY — Supply Chain AI Transformation Delivery Manager — Hoboken NJ — CLOSED
-https://careers.ey.com/ey/job/hoboken-fso-consulting-tech-cons-tech-solution-delivery-wam-manager-multiple-position-1746354-nj-07030/1441072133  EY — WAM Tech Solution Delivery Manager — Hoboken NJ — CLOSED
-https://www.careers.jnj.com/en/jobs/r-072301/finance-release-train-engineer-rte-manager/  J&J — Finance RTE Manager — may overlap r-092471 in pipeline — CS-6 potential
-https://apply.deloitte.com/en_US/careers/JobDetail/AI-Technical-Project-Lead-SFL-Scientific/350679  Deloitte — AI Technical Project Lead (SFL Scientific) — AI-adjacent
-https://jobs.ashbyhq.com/tessera-labs/cc07bf2d-089d-4a8d-a6e9-516ef640ae99  Tessera Labs — Sr Technical PM (Enterprise Modernization & AI Delivery) — Remote — TITLE MATCH
-https://jobs.ashbyhq.com/3e/f56cd9a7-04b6-4f1a-8d71-43be6ca5eb53  3E — Technical PM (AI) — East Coast Remote — CLOSED (404)
-https://jobs.ashbyhq.com/megazone/d84fa9c6-9615-449d-bdd5-fc20b69f76f8  Megazone Cloud US — Sr Cloud Tech PM — North America — CS-2 potential
+<!-- Scan 2026-12-11: ALL PROCESSED 2026-12-17. Results: Citi PM Lead NYC #518 (2.8/5 REJECTED), ServiceNow Staff TPM CLOSED 404, EY NextGen AI CLOSED, EY Supply Chain AI CLOSED, EY WAM Tech CLOSED, J&J Finance RTE #519 (3.2/5), Deloitte AI TPL #520 (3.5/5), Tessera Labs Sr TPM #521 (3.8/5 PRIMARY), 3E Technical PM CLOSED 404, Megazone Cloud #522 (2.6/5 REJECTED). -->
 
 <!-- Scan 2026-11-26 URLs — ALL PROCESSED 2026-12-11. Results: EY #484 REJECTED (closed), Cocoon #485 REJECTED (closed), SuccessKPI #486 REJECTED (closed), Deloitte #487 REJECTED (closed), Box #488 REJECTED (closed), Cognizant #489 REJECTED (404), J&J RTE #490 REJECTED (404), MetLife RTE #491 REJECTED (removed May 2026), MetLife Agile Lead #492 REJECTED (removed Mar 2026), Prudential Lead TPM #493 REJECTED (closed), ServiceNow Principal TPM #495 REJECTED (404), ServiceNow Sr Staff TPM #496 REJECTED (404), Deloitte Mobile Device #497 REJECTED (404), J&J Hypercare #498 REJECTED (404), J&J Transcend PMO #499 REJECTED (404), J&J Program Success #500 REJECTED (404), J&J Signavio #501 REJECTED (404), J&J PM Capabilities #502 REJECTED (expired Dec 3), J&J Implementation #503 REJECTED (404), Prudential Lead SM #504 REJECTED (404). Citi Getzville/JC/Goldman Sachs/UHG URLs remain pending — not yet verified but likely stale. -->
 
@@ -169,6 +164,21 @@ https://builtin.com/job/technical-program-delivery-product-management-lead/72366
 <!-- URLs currently being evaluated -->
 
 ## Done
+
+<!-- Evaluated 2026-12-17: 14 total evaluations (Tessera Labs from Dec 11 backlog + 12 new Dec 17 scan finds + Anthropic Cloud Partners re-eval). Batch mode (network-restricted). -->
+https://jobs.ashbyhq.com/tessera-labs/cc07bf2d-089d-4a8d-a6e9-516ef640ae99  Tessera Labs | Sr Technical PM Enterprise Modernization (3.8/5) [PRIMARY] - CS-1/CS-2/CS-5, $170K-$250K remote
+https://job-boards.greenhouse.io/anthropic/jobs/5439391008  Anthropic | TPM Life Sciences (3.7/5) [SECONDARY] - CS-1/CS-5/CS-7, Sanofi pharma overlap, $290K-$365K
+https://job-boards.greenhouse.io/anthropic/jobs/5460216008  Anthropic | TPM Agent Safety & Security (3.2/5) [SECONDARY] - CS-3/CS-7 partial, security domain gap, $365K-$435K
+https://job-boards.greenhouse.io/anthropic/jobs/5453550008  Anthropic | TPM SOX Compliance (3.2/5) [SECONDARY] - CS-7 compliance, SOX-specific gap, $290K-$365K
+https://job-boards.greenhouse.io/anthropic/jobs/5479135008  Anthropic | TPM Pacing (3.2/5) [SECONDARY] - cross-functional match, AI safety domain gap
+https://job-boards.greenhouse.io/anthropic/jobs/5453262008  Anthropic | TPM Inference (3.0/5) [SECONDARY] - PM match, deep infra knowledge gap, $290K-$435K
+https://www.careers.jnj.com/en/jobs/r-115107/senior-manager-transformation-pmo-execution/  J&J | Sr Manager Transformation PMO (3.1/5) [SECONDARY] - CS-5/CS-7, QA leadership gap, $127K-$218.5K
+https://jobs.us.pwc.com/job/-/-/932/93002511712  PwC | Engineering Manager TPM (3.0/5) [SECONDARY] - title match, JD inaccessible
+https://job-boards.greenhouse.io/anthropic/jobs/5481980008  Anthropic | TPM Life Sciences Research (2.5/5) [REJECTED] - hard domain gate (drug dev/molecular bio)
+https://job-boards.greenhouse.io/anthropic/jobs/5453548008  Anthropic | TPM Corporate Engineering (2.5/5) [REJECTED] - IT/corporate infra mismatch
+https://careers.servicenow.com/jobs/jbr0003844/staff-technical-program-manager/  ServiceNow | Staff TPM GTM (2.5/5) [REJECTED] - GTM focus, Costa Rica location
+https://careers.cognizant.com/us-en/jobs/00071473801/  Cognizant | Sr PM MES Transformation (2.5/5) [REJECTED] - MES domain mismatch, $140K-$150K
+https://job-boards.greenhouse.io/anthropic/jobs/5491573008  Anthropic | PM Cloud Partners (1.5/5) [REJECTED] - marketing role, not delivery
 
 <!-- Evaluated 2026-11-20: 5 pending URLs from Nov 13 + Nov 19 scans. Batch mode (network-restricted). -->
 https://careers.ey.com/ey/job/Hoboken-Program-Manager-NJ-07030/1378107933  EY | Program Manager Hoboken (3.3/5) [APPLY w/ caveats] - CS-1/CS-5; $165.8-302.3K; may be stale

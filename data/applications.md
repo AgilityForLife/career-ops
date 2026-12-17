@@ -2,6 +2,18 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 521 | 2026-12-17 | Tessera Labs | Sr Technical PM (Enterprise Modernization & AI Delivery) | 3.8/5 | Evaluada | ❌ | [521](reports/521-tessera-labs-sr-tpm-enterprise-modernization-2026-12-17.md) | PRIMARY — Remote US; $170-250K; 4+3 CS; SAP gap bridgeable via Sanofi; APPLY |
+| 523 | 2026-12-17 | Anthropic | Technical Program Manager, Life Sciences | 3.7/5 | Evaluada | ❌ | [523](reports/523-anthropic-tpm-life-sciences-2026-12-17.md) | SECONDARY — Cross-org LSVP expansion, CS-1/CS-5 strong, Sanofi pharma overlap. $290K-$365K NYC hybrid. |
+| 524 | 2026-12-17 | Anthropic | TPM, Life Sciences Research (Genetic Medicine) | 2.5/5 | Evaluada | ❌ | [524](reports/524-anthropic-tpm-life-sciences-research-2026-12-17.md) | REJECTED — Requires drug development/molecular biology expertise. Domain mismatch despite PM mechanics overlap. |
+| 525 | 2026-12-17 | Anthropic | Technical Program Manager, SOX Compliance | 3.2/5 | Evaluada | ❌ | [525](reports/525-anthropic-tpm-sox-compliance-2026-12-17.md) | SECONDARY — CS-3/CS-5/CS-7 strong but SOX-specific experience is hard gap. $290K-$365K NYC hybrid. Stretch role. |
+| 526 | 2026-12-17 | Anthropic | TPM Agent Safety & Security | 3.2/5 | Evaluada | ❌ | [526](reports/526-anthropic-tpm-agent-safety-security-2026-12-17.md) | Secondary target; strong PM transfer but security domain gap; $365K-$435K NYC hybrid |
+| 527 | 2026-12-17 | Anthropic | TPM Inference | 3.0/5 | Evaluada | ❌ | [527](reports/527-anthropic-tpm-inference-2026-12-17.md) | Secondary target; PM match but deep inference infra knowledge gap; $290K-$435K NYC/Seattle hybrid |
+| 528 | 2026-12-17 | Anthropic | TPM Corporate Engineering | 2.5/5 | Evaluada | ❌ | [528](reports/528-anthropic-tpm-corporate-engineering-2026-12-17.md) | Rejected; IT/corporate infra domain mismatch — requires endpoint mgmt, IAM, office buildouts; $290K-$365K |
+| 529 | 2026-12-17 | Anthropic | TPM Pacing | 3.2/5 | Evaluada | ❌ | [529](reports/529-anthropic-tpm-pacing-2026-12-17.md) | Secondary target; strong cross-functional alignment but AI safety domain gap; $290K-$365K NYC hybrid |
+| 531 | 2026-12-17 | ServiceNow | Staff TPM (GTM Readiness) | 2.5/5 | Evaluada | ❌ | [531](reports/531-servicenow-staff-tpm-gtm-2026-12-17.md) | REJECTED — GTM product launch ops, not technical delivery. Costa Rica primary location. |
+| 532 | 2026-12-17 | J&J | Sr Manager Transformation PMO Execution | 3.1/5 | Evaluada | ❌ | [532](reports/532-jnj-sr-mgr-transformation-pmo-2026-12-17.md) | SECONDARY — CS-5/CS-7 regulated delivery, QA leadership gap. Raritan NJ/Remote. $127K-$218.5K. |
+| 533 | 2026-12-17 | Cognizant | Sr PM Core Systems Transformation MES | 2.5/5 | Evaluada | ❌ | [533](reports/533-cognizant-sr-pm-mes-transformation-2026-12-17.md) | REJECTED — MES/manufacturing domain mismatch. Princeton NJ. $140K-$150K. |
+| 534 | 2026-12-17 | PwC | Engineering Manager TPM | 3.0/5 | Evaluada | ❌ | [534](reports/534-pwc-engineering-mgr-tpm-2026-12-17.md) | SECONDARY — TPM title match, JS-rendered JD limited evaluation. Location TBD. |
 | 489 | 2026-12-11 | ServiceNow | Principal TPM Strategic PM | N/A | Descartado | ❌ | [489](reports/489-servicenow-principal-tpm-strategic-pm-2026-12-11.md) | CLOSED — 404 |
 | 490 | 2026-12-11 | Deloitte | Mobile Device Migration PM | N/A | Descartado | ❌ | [490](reports/490-deloitte-mobile-device-migration-pm-2026-12-11.md) | CLOSED — 404 |
 | 491 | 2026-12-11 | Johnson & Johnson | Manager Implementation | N/A | Descartado | ❌ | [491](reports/491-jnj-manager-implementation-2026-12-11.md) | CLOSED — 404 |
