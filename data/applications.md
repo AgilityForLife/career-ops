@@ -2,6 +2,16 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 535 | 2026-12-18 | Anthropic | TPM Billing | 2.8/5 | Evaluada | ❌ | [535](reports/535-anthropic-tpm-billing-2026-12-18.md) | 2/7 CS; billing/payments domain gap; $290K-$365K NYC hybrid |
+| 537 | 2026-12-18 | Anthropic | PM Security GRC | 2.5/5 | Evaluada | ❌ | [537](reports/537-anthropic-pm-security-grc-2026-12-18.md) | 3/7 CS partial; GRC ops/PMO not delivery; CS-1 absent; $255K-$270K |
+| 538 | 2026-12-18 | Anthropic | TPM External Evaluators | 3.0/5 | Evaluada | ❌ | [538](reports/538-anthropic-tpm-external-evaluators-2026-12-18.md) | 3/7 CS; AI model eval fluency gap; strong CS-5 partner mgmt; $290K-$365K |
+| 539 | 2026-12-18 | Anthropic | Commercialization Program Manager | 2.5/5 | Evaluada | ❌ | [539](reports/539-anthropic-commercialization-pm-2026-12-18.md) | REJECTED — billing/payments/commercial ops domain, 1.5/7 CS, $260-310K NYC |
+| 540 | 2026-12-18 | Anthropic | Sr Data Center Capacity Delivery Manager | 1.5/5 | Evaluada | ❌ | [540](reports/540-anthropic-sr-dc-capacity-delivery-mgr-2026-12-18.md) | REJECTED — physical DC construction, 60%+ on-site, 0.5/7 CS, $365-435K |
+| 541 | 2026-12-18 | Citi | VP Technical BA / Project Manager | 3.4/5 | Evaluada | ❌ | [541](reports/541-citi-vp-tech-ba-pm-2026-12-18.md) | SECONDARY — Equities Tech infra delivery JC, 4/7 CS, $130-195K, capital markets gap |
+| 542 | 2026-12-18 | Citi | Program Sr Group Manager Markets Regulatory | 3.4/5 | Evaluada | ❌ | [542](reports/542-citi-program-sr-group-mgr-markets-2026-12-18.md) | SECONDARY — FRTB IMA regulatory, 4/7 CS, $170-300K NYC, capital markets gap |
+| 543 | 2026-12-18 | CoreWeave | TPM Engineering Excellence | 3.2/5 | Evaluada | ❌ | [543](reports/543-coreweave-tpm-eng-excellence-2026-12-18.md) | CS-3/CS-5 strong; location unconfirmed (Bellevue WA vs NJ/NYC); $165-266K |
+| 544 | 2026-12-18 | CoreWeave | Sr TPM Business Continuity Compliance ISO 22301 | 2.5/5 | Evaluada | ❌ | [544](reports/544-coreweave-sr-tpm-bcp-compliance-2026-12-18.md) | REJECTED: hard domain gate (5yr BC/DR + ISO 22301 creds required); $157-210K NJ/NYC |
+| 545 | 2026-12-18 | J&J | Sr Director IM Project Delivery | 1.5/5 | Evaluada | ❌ | [545](reports/545-jnj-sr-director-im-project-delivery-2026-12-18.md) | REJECTED: capital/construction project delivery, not IT; 404 may be closed; NJ |
 | 521 | 2026-12-17 | Tessera Labs | Sr Technical PM (Enterprise Modernization & AI Delivery) | 3.8/5 | Evaluada | ❌ | [521](reports/521-tessera-labs-sr-tpm-enterprise-modernization-2026-12-17.md) | PRIMARY — Remote US; $170-250K; 4+3 CS; SAP gap bridgeable via Sanofi; APPLY |
 | 523 | 2026-12-17 | Anthropic | Technical Program Manager, Life Sciences | 3.7/5 | Evaluada | ❌ | [523](reports/523-anthropic-tpm-life-sciences-2026-12-17.md) | SECONDARY — Cross-org LSVP expansion, CS-1/CS-5 strong, Sanofi pharma overlap. $290K-$365K NYC hybrid. |
 | 524 | 2026-12-17 | Anthropic | TPM, Life Sciences Research (Genetic Medicine) | 2.5/5 | Evaluada | ❌ | [524](reports/524-anthropic-tpm-life-sciences-research-2026-12-17.md) | REJECTED — Requires drug development/molecular biology expertise. Domain mismatch despite PM mechanics overlap. |
