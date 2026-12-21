@@ -78,6 +78,13 @@ Continued portal scan after context compaction. Ran Anthropic Greenhouse API (72
 | 556 | Anthropic | TPM, Billing | 3.4/5 | SECONDARY — $290K-$365K; billing domain gap |
 | 558 | J&J | Enterprise Coach | 2.5/5 | SKIP — requires 3yr Digital Product Manager experience |
 
+## Closed/Not Found (Pass 3)
+
+Verified 3 remaining pipeline URLs — all closed:
+- Accenture (id=14617209) — empty results page, posting removed
+- Deloitte Technical SM/PM/BA Remote (req 65324) — 404
+- Cognizant Sr Consulting Mgr Delivery Lead NJ (00070746661) — 404
+
 ## Actions for Candidate
 
 1. **Apply to NinjaOne #550** (4.2/5) — verify citizenship/LPR, generate Technical PM resume
@@ -86,3 +93,57 @@ Continued portal scan after context compaction. Ran Anthropic Greenhouse API (72
 4. **Verify PwC roles** via jobs.us.pwc.com — #549 (3.5/5)
 5. **Review OpenAI #535/#536** — strong comp but customer-facing delivery gaps
 6. **Search query refresh needed** — all 12 queries fully saturated for 3+ consecutive scans
+
+---
+
+## Session Log
+
+### Session: career-ops daily run
+
+- **Objective:** Execute job scan, evaluation, and application prep pipeline
+- **Execution Summary:**
+  - Portals scanned: 35+ tracked companies + 12 search queries (4 parallel scan agents)
+  - New jobs found: ~60 raw URLs logged to scan-history (1134 total entries)
+  - Jobs evaluated: 22 reports generated (reports 536-558)
+  - Applications prepared: 0 (all held for candidate review)
+  - Primary roles: 1 (NinjaOne #550, 4.2/5)
+  - Secondary roles: 8 (Google #545 3.7, Anthropic #557 3.7, UnitedHealth #538 3.6, Google #542 3.6, PwC #549 3.5, OpenAI #536 3.5, Citi #555 3.5, Anthropic #556 3.4)
+  - Rejected/SKIP: 13 (closed postings, low scores, or location mismatches)
+
+- **Key Decisions:**
+  - Used 4 parallel fork agents to cover all portals concurrently
+  - Marked 9+ postings as closed (404s) rather than generating reports for dead links
+  - Re-evaluated Anthropic roles against updated JDs (#556 Billing 3.4, #557 Enterprise Readiness 3.7)
+  - J&J Enterprise Coach (#558) marked SKIP due to 3yr Digital Product Manager requirement
+
+- **What Worked:**
+  - Parallel scanning significantly reduced total wall-clock time
+  - Dedup via scan-history.tsv prevented reprocessing ~1000+ previously seen URLs
+  - Greenhouse API direct fetch gave clean JD extraction for Anthropic roles
+
+- **What Failed:**
+  - 6 Google roles unverifiable without Playwright (JS-rendered pages)
+  - PwC domain (pwc.recsolu.com) blocks automated fetch
+  - Goldman Sachs careers API returning HTTP 500
+  - 7+ postings returned 404 (UnitedHealth, Deloitte, Cognizant, Citi, Amazon)
+
+- **Friction:**
+  - Context compaction mid-run required re-loading state
+  - Report numbering collisions from parallel agents needed manual renumbering
+
+- **Missing Context:**
+  - Playwright browser access would verify Google/PwC roles
+  - UnitedHealth career site consistently returns 404 for valid job IDs
+
+- **What To Do Differently:**
+  - Add Playwright verification pass for high-score unverified roles
+  - Consider WebSearch fallback specifically for Google careers JS pages
+
+- **Reusable Insight:**
+  - 4-agent parallel scan pattern works well; each agent should track its own number range to avoid collisions
+
+- **Top Mistake:**
+  - Report number collision between agents (550 assigned twice) — fixable but adds merge complexity
+
+- **Top Improvement Opportunity:**
+  - Pre-assign number ranges to each parallel agent to eliminate collision risk
