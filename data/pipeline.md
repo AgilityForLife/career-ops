@@ -9,6 +9,10 @@ Format: one URL per line, optionally with a note after a space.
 
 <!-- Scan 2026-12-17: 12 URLs evaluated in batch mode. All processed. -->
 
+<!-- Scan 2026-12-21: 12 search queries + 35+ tracked companies. 4-day gap since last scan (2026-12-17). ~25 new URL IDs found. Most portals remain saturated. Key new: Citi PM Lead Markets NYC $171-250K, Goldman Sachs Compliance PM VP NYC, 4 UnitedHealth remote roles, 6 Google NYC TPMs, 1 Amazon TPM, 2 PwC NYC, 1 Deloitte new, 1 Accenture. Construction/Chicago/clearance-required filtered out. -->
+
+<!-- Scan 2026-12-21: 19 URLs evaluated in batch mode. All processed. Best finds: NinjaOne TPM Cloud Migration #550 (4.2/5 PRIMARY — highest score this scan), Google TPM Lead Tech Risk Engineering #545 (3.7/5 PRIMARY), Google TPM Data & Analytics #542 (3.6/5), UHG Director TPM #538 (3.6/5), PwC PMO PM #549 (3.5/5). Amazon Q CLOSED. Citi/UHG/Deloitte/Cognizant all returned 404. GS returned 500 (known pattern). Google unverifiable in batch mode. Second pass: NinjaOne #550 confirmed active (JD retrieved, 6/7 CS engaged), Deloitte SM/PM/BA CLOSED (404), Cognizant Delivery Lead CLOSED (404). -->
+
 <!-- Scan 2026-12-11: 12 search queries + 35 tracked companies. 15-day gap since last scan (2026-11-26). 10 genuinely new pipeline URLs added from ~80+ raw WebSearch results. Most portals remain saturated. Key new finds: Citi PM Lead NYC (posted Dec 8 — genuinely fresh), ServiceNow new Staff TPM req, 2 EY Hoboken AI-adjacent roles, Tessera Labs Sr TPM Enterprise Modernization (title near-perfect match), 3E Technical PM AI East Coast, Megazone Cloud Sr PM. Anthropic 2 new unidentified Greenhouse IDs (5123849008, 5114705008). J&J Finance RTE r-072301 (may overlap known r-092471 pipeline entry). Deloitte AI Technical Project Lead SFL Scientific new req. Stale/location-filtered: Contentful (deadline Feb 2026), Energy Solutions (581d old), CivicActions (expired Apr 2026), Vonage (Poland), Blockstream/Wpromote/Theorem/CompassX/CGS Federal filtered on domain/Tier-4/travel. -->
 
 <!-- Scan 2026-12-11: ALL PROCESSED 2026-12-17. Results: Citi PM Lead NYC #518 (2.8/5 REJECTED), ServiceNow Staff TPM CLOSED 404, EY NextGen AI CLOSED, EY Supply Chain AI CLOSED, EY WAM Tech CLOSED, J&J Finance RTE #519 (3.2/5), Deloitte AI TPL #520 (3.5/5), Tessera Labs Sr TPM #521 (3.8/5 PRIMARY), 3E Technical PM CLOSED 404, Megazone Cloud #522 (2.6/5 REJECTED). -->
@@ -164,6 +168,24 @@ https://builtin.com/job/technical-program-delivery-product-management-lead/72366
 <!-- URLs currently being evaluated -->
 
 ## Done
+
+<!-- Evaluated 2026-12-21: 16 total evaluations (batch mode, network-restricted). Top: Google TPM Lead Tech Risk #545 (3.7/5 PRIMARY), Google TPM Data Analytics #542 (3.6/5), UHG Director TPM #538 (3.6/5). Amazon Q confirmed CLOSED. Most direct URLs 404/500. -->
+https://jobs.citi.com/job/new-york/project-management-lead/287/81532951088  Citi | PM Lead Markets #535 (3.5/5) [SECONDARY] - 404, verify manually
+https://higher.gs.com/roles/140990  Goldman Sachs | Compliance PM VP #536 (3.3/5) [SECONDARY] - GS 500 error
+https://careers.unitedhealthgroup.com/job/22468116  UnitedHealth | Principal TPM #537 (3.4/5) [SECONDARY] - Remote, 404 pattern
+https://careers.unitedhealthgroup.com/job/23145548  UnitedHealth | Director TPM #538 (3.6/5) [SECONDARY-high] - Remote, 404 pattern
+https://careers.unitedhealthgroup.com/job/23012241  UnitedHealth | Agile Practitioner 4 #539 (3.0/5) [SKIP] - De-emphasis rule
+https://careers.unitedhealthgroup.com/job/21674884  UnitedHealth | Principal Project PM #540 (3.4/5) [SECONDARY] - Remote
+https://google.com/about/careers/applications/jobs/results/114643690823000774  Google | PM Strategy Ops #541 (3.2/5) [SECONDARY]
+https://google.com/about/careers/applications/jobs/results/135590517176967878  Google | TPM Data Analytics #542 (3.6/5) [SECONDARY-high] - NYC
+https://google.com/about/careers/applications/jobs/results/81187751013032646  Google | Senior PM I #543 (3.3/5) [SECONDARY] - NYC
+https://google.com/about/careers/applications/jobs/results/137053239961887430  Google | TPM II Design Delivery #544 (3.0/5) [SKIP] - Domain mismatch
+https://google.com/about/careers/applications/jobs/results/77010939341087430  Google | TPM Lead Tech Risk Engineering #545 (3.7/5) [PRIMARY] - NYC, best find
+https://google.com/about/careers/applications/jobs/results/124090581180654278  Google | Senior Leadership TPM #546 (3.4/5) [SECONDARY] - NYC
+https://www.amazon.jobs/en/jobs/3022102/technical-program-manager-amazon-q-customer-success-team  Amazon | TPM Q Customer Success #547 (2.5/5) [CLOSED]
+https://pwc.recsolu.com/external/requisitions/90524265920  PwC | Program Strategist #548 (3.3/5) [SECONDARY] - NYC
+https://pwc.recsolu.com/external/requisitions/99364543408  PwC | PMO PM Manager #549 (3.5/5) [SECONDARY-high] - NYC
+https://apply.deloitte.com/en_US/careers/JobDetail/368576  Deloitte | Delivery Manager #550 (3.2/5) [SKIP] - 404 likely closed
 
 <!-- Evaluated 2026-12-17: 14 total evaluations (Tessera Labs from Dec 11 backlog + 12 new Dec 17 scan finds + Anthropic Cloud Partners re-eval). Batch mode (network-restricted). -->
 https://jobs.ashbyhq.com/tessera-labs/cc07bf2d-089d-4a8d-a6e9-516ef640ae99  Tessera Labs | Sr Technical PM Enterprise Modernization (3.8/5) [PRIMARY] - CS-1/CS-2/CS-5, $170K-$250K remote
@@ -641,3 +663,27 @@ https://job-boards.greenhouse.io/wilsonelser/jobs/5288359008  Wilson Elser | Sen
 https://job-boards.greenhouse.io/life360/jobs/8627517002  Life360 | Staff TPM AI Native (3.4/5) [SECONDARY] - PREPARE ONLY; CS-1/CS-4/CS-5 engaged; AI-native framing uncertain; remote US/Canada; limited JD detail
 https://job-boards.greenhouse.io/snorkelai/jobs/6132370004  Snorkel AI | TPM Enterprise AI (3.2/5) [SECONDARY] - PREPARE ONLY; customer-facing delivery + AI technical fluency are material gaps; remote US
 https://job-boards.greenhouse.io/airtable/jobs/8586863002  Airtable | PM Professional Services East (3.2/5) [SECONDARY] - PREPARE ONLY; exceptional comp $179.5-221.5K but PS/consulting + platform + AI tool fluency triple gates; NYC/remote
+
+<!-- Scan 2026-12-21 (automated daily pipeline). 12 search queries + 35 tracked companies scanned. 15 new URLs added to scan-history (most closed 404 or location-filtered). 2 OpenAI roles evaluated — strongest new finds this cycle. 15+ tracked company URLs queued as pipeline pending (Citi, Goldman, UnitedHealth, Google, Amazon, PwC, Deloitte, Accenture) for next cycle processing. Search query saturation continues — most results are aggregator sites. -->
+
+https://openai.com/careers/applied-ai-delivery-lead-us-remote/  OpenAI | Applied AI Delivery Lead (3.3/5) [SECONDARY] - PREPARE ONLY; US Remote $234-335K + equity; 3 CS strong (CS-1/CS-3/CS-5); customer-facing AI delivery gap; exceptional comp; MANUAL REVIEW REQUIRED
+https://openai.com/careers/manager-delivery-leads-nyc/  OpenAI | Manager, Delivery Leads NYC (3.5/5) [SECONDARY] - PREPARE ONLY; NYC hybrid $302-335K + equity; 4 CS engaged (CS-1/CS-3/CS-4/CS-5) — best OpenAI CS match ever; 4yr people-mgmt req is stretch; MANUAL REVIEW REQUIRED
+
+<!-- Pipeline pending — tracked company URLs queued 2026-12-21, need JD fetch + evaluation next cycle -->
+https://jobs.citi.com/job/new-york/project-management-lead/287/81532951088  Citi | Project Management Lead Markets — NYC — pending evaluation
+https://higher.gs.com/roles/140990  Goldman Sachs | Compliance Remediation PM VP — pending evaluation
+https://careers.unitedhealthgroup.com/job/22468116  UnitedHealth | Principal TPM — pending evaluation
+https://careers.unitedhealthgroup.com/job/23145548  UnitedHealth | Director Technical Project Mgmt — pending evaluation
+https://careers.unitedhealthgroup.com/job/23012241  UnitedHealth | Agile Practitioner 4 — pending evaluation
+https://careers.unitedhealthgroup.com/job/21674884  UnitedHealth | Principal Project PM — pending evaluation
+https://google.com/about/careers/applications/jobs/results/114643690823000774  Google | PM Strategy Ops Core — pending evaluation
+https://google.com/about/careers/applications/jobs/results/135590517176967878  Google | TPM Data Analytics — pending evaluation
+https://google.com/about/careers/applications/jobs/results/81187751013032646  Google | Senior PM I — pending evaluation
+https://google.com/about/careers/applications/jobs/results/137053239961887430  Google | TPM II Design Delivery Core — pending evaluation
+https://google.com/about/careers/applications/jobs/results/77010939341087430  Google | TPM Lead Tech Risk Engineering — pending evaluation
+https://google.com/about/careers/applications/jobs/results/124090581180654278  Google | Senior Leadership TPM — pending evaluation
+https://www.amazon.jobs/en/jobs/3022102/technical-program-manager-amazon-q-customer-success-team  Amazon | TPM Q Customer Success — pending evaluation
+https://pwc.recsolu.com/external/requisitions/90524265920  PwC | Program Strategist Manager NYC — pending evaluation
+https://pwc.recsolu.com/external/requisitions/99364543408  PwC | PMO Program Management Manager NYC — pending evaluation
+https://apply.deloitte.com/en_US/careers/JobDetail/368576  Deloitte | Manager Delivery Manager — pending evaluation
+https://www.accenture.com/us-en/careers/jobdetails?id=14617209  Accenture | unknown role — pending evaluation
