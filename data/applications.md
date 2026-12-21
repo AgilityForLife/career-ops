@@ -2,6 +2,7 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 558 | 2026-12-21 | J&J | Enterprise Coach | 2.5/5 | Evaluada | ❌ | [558](reports/558-jnj-enterprise-coach-2026-12-21.md) | SKIP; DO NOT APPLY; Raritan NJ hybrid $127K-$218.5K; requires 3yr Digital Product Manager experience (hard gap); Tier-4 coaching de-emphasis; closes Dec 23 |
 | 553 | 2026-12-21 | PwC | Program Strategist-Manager | 3.3/5 | Evaluada | ❌ | [553](reports/553-pwc-program-strategist-manager-2026-12-21.md) | SECONDARY — NYC; strategy lean; verify on PwC direct site |
 | 554 | 2026-12-21 | Deloitte | Manager, Delivery Manager | 3.2/5 | Descartado | ❌ | [554](reports/554-deloitte-manager-delivery-2026-12-21.md) | SKIP — URL 404 likely closed; insufficient detail |
 | 555 | 2026-12-21 | Citi | Project Management Lead, Markets | 3.5/5 | Evaluada | ❌ | [555](reports/555-citi-pm-lead-markets-2026-12-21.md) | SECONDARY — NYC hybrid $171-250K; URL 404 verify manually; CS-1/CS-5/CS-7 |
@@ -238,7 +239,7 @@
 | 154 | 2026-09-11 | Anthropic | Technical Program Manager, Security | 3.8/5 | Evaluada | ✅ | [252](reports/252-anthropic-tpm-security-2026-09-11.md) | Re-eval 2026-09-11 (3.5→3.8). APPLY — strongest CS-7 match, RSP=regulated-delivery analog to Sanofi, CS-4 bonus, $290-365K |
 | 155 | 2026-09-10 | Anthropic | Technical Program Manager, Enterprise Readiness | 4.0/5 | Evaluada | ✅ | [154](reports/154-anthropic-tpm-enterprise-readiness-2026-09-10.md) | APPLY — strong genuine fit, matches training/rollout/adoption positioning; $365K-$435K |
 | 156 | 2026-09-10 | Anthropic | Technical Program Manager, GTM Systems | 2.9/5 | Descartado | ❌ | [155](reports/155-anthropic-tpm-gtm-systems-2026-09-10.md) | DO NOT APPLY — Salesforce GTM/RevOps depth required is dated/early-career for Erick, CS-2 absent |
-| 157 | 2026-09-10 | Anthropic | Technical Program Manager, Billing | 3.1/5 | Evaluada | ✅ | [156](reports/156-anthropic-tpm-billing-2026-09-10.md) | APPLY w/ caveats — strong launch-readiness/governance fit, billing/payments domain and CS-2 unproven |
+| 157 | 2026-12-21 | Anthropic | Technical Program Manager, Billing | 3.4/5 | Evaluada | ✅ | [556](reports/556-anthropic-tpm-billing-2026-12-21.md) | Re-eval 2026-12-21 (3.1→3.4). SECONDARY; PREPARE ONLY; NYC hybrid $290K-$365K; CS-1/CS-5 strong; billing/payments domain gap; exceptional comp |
 | 158 | 2026-09-10 | Anthropic | Technical Program Manager, Revenue Operations | 3.4/5 | Evaluada | ✅ | [157](reports/157-anthropic-tpm-revenue-operations-2026-09-10.md) | APPLY w/ caveats — best location fit + highest comp, closest match to training/rollout positioning |
 | 159 | 2026-09-10 | Anthropic | Technical Program Manager, Compute | 2.8/5 | Descartado | ❌ | [158](reports/158-anthropic-tpm-compute-2026-09-10.md) | DO NOT APPLY — requires ML/GPU compute-infra depth beyond Erick's AWS delivery-level experience |
 | 160 | 2026-09-10 | Anthropic | Technical Program Manager, Infrastructure | 4.2/5 | Evaluada | ✅ | [159](reports/159-anthropic-tpm-infrastructure-2026-09-10.md) | APPLY — strongest fit in batch, 5/7 CS engaged, maps directly to Verisk AWS/DevOps/Power BI evidence |

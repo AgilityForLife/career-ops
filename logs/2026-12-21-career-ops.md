@@ -59,9 +59,30 @@
 - Renumbered Citi → 555, PwC Strategist → 553, Deloitte → 554, GS → 552
 - Pipeline verify: 0 errors, 2 pre-existing warnings (UHG #514/#515, Glean #108/#109)
 
+## Pass 2 (post-context-compaction)
+
+Continued portal scan after context compaction. Ran Anthropic Greenhouse API (724 jobs, 6 offset calls), Glean API (112 jobs), plus WebSearch for CoreWeave, ServiceNow, Citi, EY, Deloitte, J&J, JPMorgan, UnitedHealth, Google, Lever, Ashby portals.
+
+| Metric | Value |
+|--------|-------|
+| New URLs logged to scan-history | 14 (1134 total) |
+| Pipeline-worthy URLs added | 3 |
+| Reports generated | 3 (#556-558) |
+| Tracker entries | 1 updated (#157 Anthropic Billing 3.1→3.4), 1 skipped (#155 Enterprise Readiness already 4.0), 1 added (#558 J&J) |
+
+### Pass 2 Evaluations
+
+| # | Company | Role | Score | Label |
+|---|---------|------|-------|-------|
+| 557 | Anthropic | TPM, Enterprise Readiness | 3.7/5 | SECONDARY (high) — $365K-$435K; CS-7 regulated industries (FS/healthcare/public sector) |
+| 556 | Anthropic | TPM, Billing | 3.4/5 | SECONDARY — $290K-$365K; billing domain gap |
+| 558 | J&J | Enterprise Coach | 2.5/5 | SKIP — requires 3yr Digital Product Manager experience |
+
 ## Actions for Candidate
 
 1. **Apply to NinjaOne #550** (4.2/5) — verify citizenship/LPR, generate Technical PM resume
 2. **Verify Google roles** via careers.google.com — especially #545 (3.7/5)
-3. **Verify PwC roles** via jobs.us.pwc.com — #549 (3.5/5)
-4. **Review OpenAI #535/#536** — strong comp but customer-facing delivery gaps
+3. **Consider Anthropic TPM Enterprise Readiness** (#557/existing #155, 3.7-4.0/5) — $365K-$435K, strongest CS-7 regulated-industries match among all Anthropic roles
+4. **Verify PwC roles** via jobs.us.pwc.com — #549 (3.5/5)
+5. **Review OpenAI #535/#536** — strong comp but customer-facing delivery gaps
+6. **Search query refresh needed** — all 12 queries fully saturated for 3+ consecutive scans
