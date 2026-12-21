@@ -3,51 +3,65 @@
 **Run type:** Automated scheduled scan
 **Start:** 2026-12-21 ~05:06 UTC
 **Branch:** claude/magical-gauss-16r2qu
-
----
+**Gap since last scan:** 4 days (2026-12-17)
 
 ## Scan Summary
 
-### Search Queries (12 queries)
-- All 12 portals.yml search queries executed via WebSearch
-- Heavy saturation continues — most results are aggregator sites (Dice, BuiltIn, Monster, Robert Half)
-- site: operator unreliable in WebSearch; Greenhouse/Lever/Ashby direct hits are sparse
-- 2 potentially new URLs found (interface.ai PM, Nava Principal PM) — both returned 404 (closed)
+| Metric | Value |
+|--------|-------|
+| Companies scanned | 35+ tracked + 12 search queries |
+| Raw results processed | ~300+ across all portals |
+| New URLs logged to scan-history | 32 |
+| Pipeline-worthy URLs added | 19 |
+| Reports generated | 21 (reports 535-555) |
+| Tracker entries added/updated | 17 added, 2 updated, 1 skipped |
+| Pipeline health | 0 errors, 2 warnings (pre-existing) |
 
-### Tracked Companies (~35 companies)
-- Scanned: Anthropic, OpenAI, Glean, Citi, Goldman Sachs, UnitedHealth, Google, Amazon, PwC, Deloitte, Accenture, J&J, Sanofi, Cognizant, Booz Allen, Leidos, SAIC, Parsons, ServiceNow, IBM, KPMG, WSP, AECOM
-- **New URLs found:** 15 genuinely new (added to scan-history)
-- **Evaluated this cycle:** 2 (OpenAI roles)
-- **Queued for next cycle:** 17 tracked company URLs (Citi, Goldman, UnitedHealth, Google, Amazon, PwC, Deloitte, Accenture)
-- **Closed/404:** 6 (Cognizant NJ ×2, J&J NJ, Deloitte ServiceNow TPM, interface.ai, Nava)
-- **Location-filtered:** 5 (Citi Irving TX, Citi Jacksonville, J&J Boston, Sanofi Cambridge, OpenAI SF)
+## Best New Find
 
-### New Evaluations
+**#550 NinjaOne — TPM, Cloud Infrastructure & Migration — 4.2/5 PRIMARY**
+- Remote (NJ/NY eligible), $150-225K base + equity
+- 6/7 Core Strengths engaged (CS-1/2/3/4/5/7)
+- Cloud migration from AWS to multi-cloud = direct CS-2/CS-3 match
+- Gap: requires specific SaaS cloud migration ownership experience
+- Blocker: U.S. citizenship/LPR required (FedRAMP)
 
-| # | Company | Role | Score | Location | Comp | Status |
-|---|---------|------|-------|----------|------|--------|
-| 535 | OpenAI | Applied AI Delivery Lead | 3.3/5 | US Remote | $234-335K + equity | PREPARE ONLY |
-| 536 | OpenAI | Manager, Delivery Leads NYC | 3.5/5 | NYC hybrid | $302-335K + equity | PREPARE ONLY |
+## Other Notable Findings
 
-**#535 — OpenAI Applied AI Delivery Lead**
-- 3 CS strong (CS-1, CS-3, CS-5), 2 partial (CS-2, CS-4)
-- Gap: customer-facing AI delivery experience (Erick's experience is internal enterprise)
-- Exceptional comp at 2-3× anchor; US Remote is ideal
+| # | Company | Role | Score | Notes |
+|---|---------|------|-------|-------|
+| 545 | Google | TPM Lead, Tech Risk Engineering | 3.7/5 | NYC; unverified (needs Playwright) |
+| 542 | Google | TPM, Data & Analytics | 3.6/5 | NYC; unverified |
+| 538 | UnitedHealth | Director, Technical Project Management | 3.6/5 | Remote; UHG 404 pattern |
+| 549 | PwC | PMO Program Management Manager | 3.5/5 | NYC; domain blocked |
+| 555 | Citi | PM Lead, Markets | 3.5/5 | NYC $171-250K; 404 |
+| 536 | OpenAI | Manager, Delivery Leads NYC | 3.5/5 | NYC $302-335K; people-mgmt gap |
+| 552 | Goldman Sachs | Compliance Remediation PM VP | 3.3/5 | NYC; GS 500 error |
 
-**#536 — OpenAI Manager, Delivery Leads NYC**
-- 4 CS engaged (CS-1, CS-3, CS-4, CS-5) — best CS match for any OpenAI role to date
-- Gap: 4+ years direct people management requirement (Erick has program leadership, not direct team management)
-- NYC hybrid accessible from NJ; $302-335K + equity
+## Closed/Unavailable
 
-### Pipeline State
-- **scan-history.tsv:** 1114 entries (was 1074 at start → +40)
-- **pipeline.md:** 2 evaluated + 17 pending URLs added
-- **applications.md:** 354 entries (was 352 → +2)
-- **Reports:** #535, #536 created
-- **Health check:** 0 errors, 2 warnings (pre-existing UnitedHealth and Glean dupes)
+- Citi PM Lead Markets — 404
+- All 4 UnitedHealth roles — 404 (known pattern)
+- Amazon TPM Q Customer Success — closed
+- Deloitte (2 roles) — 404
+- Cognizant Delivery Lead NJ — 404
+- Accenture — empty page (closed)
 
-### Notes
-- Context was lost mid-scan due to conversation length — recovered and continued
-- Previous session work had already added 25 tracked company entries to scan-history
-- Anthropic TPM roles (Corporate Engineering, External Evaluators, SOX Compliance) already tracked from 2026-12-17 scan
-- 17 pipeline-pending URLs queued for JD fetch + evaluation in next cycle
+## Unverifiable (batch mode)
+
+- 6 Google roles — require JS rendering
+- 2 PwC roles — domain blocked (pwc.recsolu.com)
+- Goldman Sachs — HTTP 500
+
+## Data Integrity Fixes
+
+- Fixed duplicate numbering: reports 535/536 had both OpenAI and Citi/GS entries
+- Renumbered Citi → 555, PwC Strategist → 553, Deloitte → 554, GS → 552
+- Pipeline verify: 0 errors, 2 pre-existing warnings (UHG #514/#515, Glean #108/#109)
+
+## Actions for Candidate
+
+1. **Apply to NinjaOne #550** (4.2/5) — verify citizenship/LPR, generate Technical PM resume
+2. **Verify Google roles** via careers.google.com — especially #545 (3.7/5)
+3. **Verify PwC roles** via jobs.us.pwc.com — #549 (3.5/5)
+4. **Review OpenAI #535/#536** — strong comp but customer-facing delivery gaps

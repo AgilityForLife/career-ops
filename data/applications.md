@@ -2,6 +2,9 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 553 | 2026-12-21 | PwC | Program Strategist-Manager | 3.3/5 | Evaluada | ❌ | [553](reports/553-pwc-program-strategist-manager-2026-12-21.md) | SECONDARY — NYC; strategy lean; verify on PwC direct site |
+| 554 | 2026-12-21 | Deloitte | Manager, Delivery Manager | 3.2/5 | Descartado | ❌ | [554](reports/554-deloitte-manager-delivery-2026-12-21.md) | SKIP — URL 404 likely closed; insufficient detail |
+| 555 | 2026-12-21 | Citi | Project Management Lead, Markets | 3.5/5 | Evaluada | ❌ | [555](reports/555-citi-pm-lead-markets-2026-12-21.md) | SECONDARY — NYC hybrid $171-250K; URL 404 verify manually; CS-1/CS-5/CS-7 |
 | 552 | 2026-12-21 | Goldman Sachs | Compliance Remediation PM VP | 3.3/5 | Evaluada | ❌ | [552](reports/552-goldman-sachs-compliance-pm-vp-2026-12-21.md) | SECONDARY; unconfirmed (500); NYC; GS site unreachable; verify manually |
 | 551 | 2026-12-21 | OpenAI | Applied AI Delivery Lead | 3.3/5 | Evaluada | ❌ | [551](reports/551-openai-applied-ai-delivery-lead-2026-12-21.md) | SECONDARY; PREPARE ONLY; US Remote $234-335K + equity; customer-facing AI delivery gap; 3 CS strong (CS-1/CS-3/CS-5); exceptional comp |
 | 537 | 2026-12-21 | UnitedHealth | Principal Technical Program Manager | 3.4/5 | Evaluada | ❌ | [537](reports/537-unitedhealth-principal-tpm-2026-12-21.md) | SECONDARY — Remote; UHG 404 pattern; CS-1/CS-5/CS-7 healthcare |
