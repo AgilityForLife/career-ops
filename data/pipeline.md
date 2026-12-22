@@ -5,6 +5,10 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
+<!-- Scan 2026-12-22: 12 search queries + 35 tracked companies. 5-day gap since last scan (2026-12-17). 48 new URLs logged to scan-history (1122 total). 20 genuinely new pipeline-worthy URLs added. Best sources: Cognizant AI TPM (best find, 3.5/5 PRIMARY), Google TPM Lead (3.0/5), PwC PMO Manager (3.0/5), GovCIO PM (3.0/5). 8 of 20 were closed/stale on fetch. 8 rejected on fit/location. MetLife aggregator entries all stale (removed 2025-2026). High stale rate continues from aggregator-sourced leads. -->
+
+<!-- Scan 2026-12-22: 20 URLs evaluated in batch mode. All processed. Results: Interface.ai #535 CLOSED 404, Nava #536 STALE removed Aug 2025, GovCIO #537 (3.0/5) SECONDARY, Cognizant AI TPM #538 (3.5/5) PRIMARY, Cognizant Sr Agile PM #539 REJECTED location MN, Glean #540 (2.0/5) REJECTED SF onsite, Anthropic GRC #541 (2.8/5) REJECTED domain, Merck #542 CLOSED expired Jun 2026, PwC #543 (3.0/5) SECONDARY, Myriad360 #544 CLOSED removed, ServiceNow #545 CLOSED 404, ServiceNow #546 (2.8/5) REJECTED domain, ServiceNow #547 CLOSED France/removed, Google #548 (1.5/5) REJECTED closed, Google #549 (3.0/5) SECONDARY, Google #550 (2.5/5) REJECTED TX location, J&J #551 (2.5/5) REJECTED Tier-4, MetLife #552 (1.5/5) REJECTED NC/stale, MetLife #553 (2.0/5) REJECTED stale, MetLife #554 (2.5/5) REJECTED stale. -->
+
 <!-- Scan 2026-12-17: 12 search queries + 35 tracked companies. 6-day gap since last scan (2026-12-11). 40 new URLs logged to scan-history (1074 total). 12 genuinely new pipeline-worthy URLs added. Anthropic was the standout source: 15 new NYC-eligible role IDs including 9 TPMs and 3 PMs. ServiceNow 2 new (1 Dublin=deal-breaker). J&J 1 fresh posting (r-115107, Dec 11). Cognizant 1 fresh (MES, Dec 8). PwC Engineering Manager TPM new find. Financial services fully saturated (Citi 0 new, GS unverifiable, JPMorgan aggregator-only). MetLife Director Agile Portfolio 404, RTE Data removed. All Accenture finds were mid-level or past-deadline. Search queries remain fully saturated. OpenAI all SF-only. CoreWeave aggregator-sourced, unverified. -->
 
 <!-- Scan 2026-12-17: 12 URLs evaluated in batch mode. All processed. -->
@@ -164,6 +168,28 @@ https://builtin.com/job/technical-program-delivery-product-management-lead/72366
 <!-- URLs currently being evaluated -->
 
 ## Done
+
+<!-- Evaluated 2026-12-22: 20 URLs evaluated in batch mode. All processed. 4 scored 3.0+, 16 rejected. -->
+https://careers.cognizant.com/us-en/jobs/00071630323/  Cognizant | AI Technical Program Manager (3.5/5) [PRIMARY] - CS-1/CS-4/CS-5, AI program delivery, Remote $140-155K, closes Jan 31 2027
+https://careers-govcio.icims.com/jobs/7665/project-manager-%28remote%29/job  GovCIO | Project Manager Remote (3.0/5) [SECONDARY] - CS-1/CS-5/CS-7, federal digitization, $100-140K est
+https://jobs.us.pwc.com/job/new-york/pmo-program-management-manager-commercial-technology-and-innovation/932/99364543408  PwC | PMO Program Management Manager (3.0/5) [SECONDARY] - JD inaccessible, conservative score, NYC, verify active
+https://google.com/about/careers/applications/jobs/results/77010939341087430-technical-program-management-lead  Google | TPM Lead Tech Risk Engineering (3.0/5) [SECONDARY] - CS-1/CS-5/CS-7, NYC, PSS domain gap
+https://boards.greenhouse.io/interfaceai/jobs/4417393006  Interface.ai | PM AI Banking — CLOSED 404
+https://jobs.lever.co/nava/441141bf-c935-490b-a57c-0aeb8dfc9099  Nava | Principal PM — STALE removed Aug 2025
+https://careers.cognizant.com/us-en/jobs/00071400861/  Cognizant | Sr Agile PM (2.8/5) [REJECTED] - Eden Prairie MN 3d onsite deal-breaker
+https://job-boards.greenhouse.io/gleanwork/jobs/4757997005  Glean | TPM LLM Infrastructure (2.0/5) [REJECTED] - SF 4-day onsite deal-breaker
+https://job-boards.greenhouse.io/anthropic/jobs/5513317008  Anthropic | PM Security GRC (2.8/5) [REJECTED] - GRC compliance ops domain mismatch
+https://www.monster.com/job-openings/sr-specialist-technical-project-manager-scrum-master-rahway-nj--f38e4472-4c37-49d5-861f-464dcd7c3389  Merck | Sr Specialist TPM/SM — CLOSED expired Jun 2026
+https://boards.greenhouse.io/myriad360/jobs/7929961002  Myriad360 | Portfolio Manager PMO — CLOSED removed
+https://careers.servicenow.com/jobs/jbr0004503/  ServiceNow | Unknown — CLOSED 404
+https://careers.servicenow.com/jobs/jbr0003527/senior-manager-projectprogram-info-systems-management/  ServiceNow | Sr Manager Project/Program (2.8/5) [REJECTED] - CX design domain mismatch
+https://careers.servicenow.com/jobs/744000153044499/program-director/  ServiceNow | Program Director — CLOSED France/removed Jun 2026
+https://google.com/about/careers/applications/jobs/results/137053239961887430-technical-program-manager-ii  Google | TPM II Design & Delivery (1.5/5) [REJECTED] - closed, physical space domain
+https://google.com/about/careers/applications/jobs/results/124090581180654278-senior-leadership-technical-program-manager  Google | Sr Leadership TPM (2.5/5) [REJECTED] - SAP/ERP domain, TX location deal-breaker
+https://www.careers.jnj.com/en/jobs/r-115914/enterprise-coach/  J&J | Enterprise Coach (2.5/5) [REJECTED] - Tier-4 coaching cap, Digital PM experience gap
+https://builtin.com/job/sr-agile-coach-ii/9011850  MetLife | Sr Agile Coach II (1.5/5) [REJECTED] - Cary NC deal-breaker, stale May 2026
+https://builtin.com/job/director-agile-operations/6893209  MetLife | Director Agile Operations (2.0/5) [REJECTED] - stale 16+ months, Tier-4
+https://builtin.com/job/senior-project-lead-control-functions-technology/8044177  MetLife | Sr Project Lead (2.5/5) [REJECTED] - stale 11 months, underleveled
 
 <!-- Evaluated 2026-12-17: 14 total evaluations (Tessera Labs from Dec 11 backlog + 12 new Dec 17 scan finds + Anthropic Cloud Partners re-eval). Batch mode (network-restricted). -->
 https://jobs.ashbyhq.com/tessera-labs/cc07bf2d-089d-4a8d-a6e9-516ef640ae99  Tessera Labs | Sr Technical PM Enterprise Modernization (3.8/5) [PRIMARY] - CS-1/CS-2/CS-5, $170K-$250K remote
