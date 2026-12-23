@@ -7,22 +7,22 @@
 - **Portals scanned:** 47 (35 tracked companies + 12 search queries)
 - **Scan-history entries added:** 37 (total now 1,110)
 - **Pipeline URLs added:** 15 (Anthropic 3, CoreWeave 7, Citi 1, PwC 1, J&J 1, Cognizant 1)
-- **Full reports generated:** 3 (reports 535-537)
-- **Quick-scored inline:** 12
+- **Full reports generated:** 7 (reports 535-541)
+- **Quick-scored inline:** 8
 
 ## New Finds
 
 | Company | Role | Score | Action |
 |---------|------|-------|--------|
 | CoreWeave | Staff TPM, Compute & Infrastructure | 3.6/5 | PREPARE ONLY — best batch fit |
-| Cognizant | Senior Agile Program Manager | ~3.5/5 | Needs full eval (deadline Dec 25) |
+| Cognizant | AI Technical Program Manager | 3.5/5 | PREPARE ONLY (report 538) — remote, strong governance match |
 | CoreWeave | Sr TPM, Capacity Delivery | 3.5/5 | SKIP — capacity-planning domain gap |
-| Anthropic | TPM, Enterprise Readiness (re-eval) | 3.4/5 | Re-eval from 4.0→3.4 |
+| Anthropic | TPM, Enterprise Readiness (re-eval) | 3.4/5 | RE-EVAL (report 535) from 4.0→3.4 |
+| Anthropic | TPM, Billing | 3.4/5 | MONITOR (report 539) — billing domain gap |
 | CoreWeave | Staff TPM, Inference | 3.4/5 | SKIP — ML inference domain gap |
-| Citi | Senior PM C13 | 3.4/5 | SKIP — banking-tech domain partial |
-| Anthropic | TPM, Billing | 3.3/5 | SKIP — billing domain mismatch |
-| PwC | PMO PM Manager CommTech Innovation | 3.3/5 | SKIP — consulting pedigree gap |
-| Anthropic | PM Security GRC | 3.2/5 | SKIP — security GRC domain gap |
+| Citi | Senior Project Manager C13 | 3.1/5 | LOW PRIORITY (report 541) — under-leveled |
+| PwC | PMO PM Manager CommTech Innovation | 3.3/5 | SKIP — JD unavailable (domain blocked) |
+| Anthropic | PM Security GRC | 3.0/5 | SKIP (report 540) — GRC ops domain gap |
 | CoreWeave | Senior TPM, Security Program Ops | 3.1/5 | SKIP — security ops domain gap |
 | CoreWeave | Senior TPM, Business Continuity (ISO 22301) | 3.1/5 | SKIP — ISO 22301 absent |
 | CoreWeave | Senior TPM, Production IAM | 3.0/5 | SKIP — IAM domain wall |
@@ -47,5 +47,6 @@ No new roles above 4.0 apply threshold this scan.
 ## Pipeline Health
 
 - 0 errors, 2 warnings (pre-existing known duplicate pairs)
-- Tracker: 355 entries, max #537
+- Tracker: 357 entries, max #541 (2 added, 1 updated, 4 skipped)
 - Scan history: 1,110 URLs tracked
+- All TSVs merged, pipeline verified
