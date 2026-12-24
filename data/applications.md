@@ -2,6 +2,8 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 535 | 2026-12-24 | Citi | VP Technical BA / PM — Equities Tech | 3.6/5 | Evaluada | ❌ | [535](reports/535-citi-vp-technical-ba-pm-2026-12-24.md) | SECONDARY; capital markets domain gap; comp $130-195K; closing date may have passed |
+| 536 | 2026-12-24 | Google | Sr Leadership TPM, Product Dev Ecosystem | 3.3/5 | Evaluada | ❌ | [536](reports/536-google-sr-leadership-tpm-2026-12-24.md) | SECONDARY low priority; JD partial; 10yr+7yr leadership bar stretch; verify NYC location |
 | 521 | 2026-12-17 | Tessera Labs | Sr Technical PM (Enterprise Modernization & AI Delivery) | 3.8/5 | Evaluada | ❌ | [521](reports/521-tessera-labs-sr-tpm-enterprise-modernization-2026-12-17.md) | PRIMARY — Remote US; $170-250K; 4+3 CS; SAP gap bridgeable via Sanofi; APPLY |
 | 523 | 2026-12-17 | Anthropic | Technical Program Manager, Life Sciences | 3.7/5 | Evaluada | ❌ | [523](reports/523-anthropic-tpm-life-sciences-2026-12-17.md) | SECONDARY — Cross-org LSVP expansion, CS-1/CS-5 strong, Sanofi pharma overlap. $290K-$365K NYC hybrid. |
 | 524 | 2026-12-17 | Anthropic | TPM, Life Sciences Research (Genetic Medicine) | 2.5/5 | Evaluada | ❌ | [524](reports/524-anthropic-tpm-life-sciences-research-2026-12-17.md) | REJECTED — Requires drug development/molecular biology expertise. Domain mismatch despite PM mechanics overlap. |
