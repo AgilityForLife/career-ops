@@ -2,6 +2,11 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 539 | 2026-12-25 | Anthropic | TPM, Billing | 3.3/5 | Evaluada | ❌ | [539](reports/539-anthropic-tpm-billing-2026-12-25.md) | SECONDARY — CS-1/CS-5 fit, billing domain gap, $290-365K, SF/NYC hybrid |
+| 536 | 2026-12-25 | Johnson & Johnson | Sr Manager Transformation PMO Execution | 2.8/5 | Evaluada | ❌ | [536](reports/536-jnj-transformation-pmo-2026-12-25.md) | SKIP — QA leadership in med device is hard gap, deadline Dec 27, project-based |
+| 537 | 2026-12-25 | Anthropic | PM, Security GRC | 3.2/5 | Evaluada | ❌ | [537](reports/537-anthropic-pm-security-grc-2026-12-25.md) | SECONDARY — CS-5/CS-7 partial, GRC operations focus, $255-270K, NYC/SF/Seattle/DC |
+| 538 | 2026-12-25 | Cognizant | AI Technical Program Manager | 3.5/5 | Evaluada | ❌ | [538](reports/538-cognizant-ai-tpm-remote-2026-12-25.md) | SECONDARY — CS-1/CS-3/CS-5 match, AI program experience gap, remote, $140-155K at floor |
+| 535 | 2026-12-25 | Cognizant | AI Technical Program Manager | 3.7/5 | Evaluada | ❌ | [535](reports/535-cognizant-ai-tpm-2026-12-25.md) | Re-eval 2026-12-25 (3.6→3.7). APPLY — AI/automation delivery, remote, all preferred certs match, CS-1 strong |
 | 521 | 2026-12-17 | Tessera Labs | Sr Technical PM (Enterprise Modernization & AI Delivery) | 3.8/5 | Evaluada | ❌ | [521](reports/521-tessera-labs-sr-tpm-enterprise-modernization-2026-12-17.md) | PRIMARY — Remote US; $170-250K; 4+3 CS; SAP gap bridgeable via Sanofi; APPLY |
 | 523 | 2026-12-17 | Anthropic | Technical Program Manager, Life Sciences | 3.7/5 | Evaluada | ❌ | [523](reports/523-anthropic-tpm-life-sciences-2026-12-17.md) | SECONDARY — Cross-org LSVP expansion, CS-1/CS-5 strong, Sanofi pharma overlap. $290K-$365K NYC hybrid. |
 | 524 | 2026-12-17 | Anthropic | TPM, Life Sciences Research (Genetic Medicine) | 2.5/5 | Evaluada | ❌ | [524](reports/524-anthropic-tpm-life-sciences-research-2026-12-17.md) | REJECTED — Requires drug development/molecular biology expertise. Domain mismatch despite PM mechanics overlap. |

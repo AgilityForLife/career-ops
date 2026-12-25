@@ -9,9 +9,7 @@ Format: one URL per line, optionally with a note after a space.
 
 <!-- Scan 2026-12-25: 35 tracked companies + 4 broad search queries (2 passes). 8-day gap since last scan (2026-12-17). Christmas Day scan. 71 new URLs logged to scan-history (1145 total). 13 pipeline-worthy URLs added. Pass 1: Cognizant AI TPM Remote (most promising), J&J r-115107 PMO, J&J r-115914 Enterprise Coach (CLOSED 404), Myriad360 2 low-fit, Anthropic 4 new IDs. Pass 2 (extended): PwC PMO PM Manager NYC (first PwC pipeline entry), EY 2 FS Technology Consulting roles NYC, Amazon Sr PM WWO + Principal PM Rufus AI, Cprime Technical Delivery Manager remote/NYC. JPMorgan 14 aggregator-only Muse links logged (Lead/Principal TPM variants — verify on jpmorganchase.com). Booz Allen 3 VA-only skipped. Google 6 TPMs all onsite-policy. Accenture/Deloitte/KPMG fully saturated. -->
 
-https://careers.cognizant.com/us-en/jobs/00071630323/  Cognizant — AI Technical Program Manager — Remote — deadline Jan 31 2027
-https://www.careers.jnj.com/en/jobs/r-115107/senior-manager-transformation-pmo-execution/  J&J — Senior Manager Transformation PMO Execution — Remote US / Raritan NJ
-https://www.careers.jnj.com/en/jobs/r-115914/enterprise-coach/  J&J — Enterprise Coach — CLOSED 404
+<!-- Scan 2026-12-25 evaluations: Anthropic TPM Billing #535 (3.3/5 SECONDARY), Anthropic TPM Enterprise Readiness #536 (3.8/5 PRIMARY — RECOMMEND APPLICATION), Anthropic PM Security GRC #537 (3.2/5 SECONDARY), Cognizant AI TPM #538 (3.5/5 SECONDARY). J&J r-115107 already evaluated as #532 on 2026-12-17. J&J r-115914 CLOSED 404. -->
 https://boards.greenhouse.io/myriad360/jobs/7929961002  Myriad360 — Program Manager — Remote — $140K-$155K — historical low-fit (2.5-2.7/5)
 https://job-boards.greenhouse.io/myriad360/jobs/8638293002  Myriad360 — Senior Project Manager — Remote — historical low-fit
 https://jobs.us.pwc.com/job/new-york/pmo-program-management-manager-commercial-technology-and-innovation/932/99364543408  PwC — PMO/Program Management Manager, Commercial Technology & Innovation — NYC
@@ -32,9 +30,6 @@ https://jobs.lever.co/cprime/7b8f892d-2048-43d7-b5df-09e168e508c9  Cprime — Te
 
 <!-- Scan 2026-11-20 (pass 2): 32 tracked companies, 12 search queries. 12 new URLs added (4 prior + 8 new). Scan mostly saturated — incremental new findings from ServiceNow, Deloitte, Citi. -->
 
-https://job-boards.greenhouse.io/anthropic/jobs/5406817008  Anthropic — TPM, Billing — SF/NYC
-https://job-boards.greenhouse.io/anthropic/jobs/5413314008  Anthropic — TPM, Enterprise Readiness — SF/NYC
-https://job-boards.greenhouse.io/anthropic/jobs/5513317008  Anthropic — PM, Security GRC — NYC/SF/Seattle/DC
 https://job-boards.greenhouse.io/anthropic/jobs/5446607008  Anthropic — Success Programs Manager, Scaled Digital Success — SF/Seattle/NYC/DC
 https://job-boards.greenhouse.io/automatticcareers/jobs/7558661  Automattic — AI Ops Manager — NYC Onsite
 https://job-boards.greenhouse.io/janeasystems/jobs/5489579004  Janea Systems — AI Innovation Lead — Remote
