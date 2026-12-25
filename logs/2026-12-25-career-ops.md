@@ -63,11 +63,27 @@ Anthropic Greenhouse API deep scan found 4 additional NYC-eligible roles:
 
 Also scanned: JPMorgan, Citi, Deloitte, Accenture, Cognizant, Prudential, MetLife, Merck, UnitedHealth, EY, Booz Allen/Leidos/SAIC. All fully saturated.
 
+## Cleanup (Consolidation Pass)
+- Removed duplicate report files: 535-cognizant-ai-tpm-remote, 538-cognizant-ai-tpm-remote
+- Removed duplicate tracker entry #538 (same Cognizant role as #535)
+- Added missing #540 (Anthropic Enterprise Readiness) to applications.md
+- Final verify-pipeline.mjs: 0 errors, 2 warnings (pre-existing UHG/Glean duplicates)
+- Final tracker: 357 entries, last #540
+
 ## Notes
 - Christmas Day run — most portals quiet, minimal fresh postings
 - 8-day scan gap covered without missing actionable opportunities
-- **Top priority:** Anthropic TPM Enterprise Readiness (#155/#540, 3.8-4.0/5) — still open, RECOMMEND APPLICATION
+- **Top priority:** Anthropic TPM Enterprise Readiness (#540, 3.8/5) — still open, RECOMMEND APPLICATION
 - Cognizant AI TPM (#535, 3.7/5) is the second-best find — APPLY recommended, deadline 2027-01-31
 - J&J Transformation PMO (#536, 2.8/5) — SKIP, QA domain gap + near deadline
 - Remaining pending URLs: Myriad360 x2, PwC, EY x2, Amazon x2, Cprime, Cognizant Sr Agile PM
 - Next scan recommended in 3-4 days (2026-12-28 or 2026-12-29)
+
+## Session Retrospective
+
+- What Worked: Parallel 4-agent scan completed all portals in ~13 min; Anthropic deep scan surfaced 3 new roles
+- What Failed: Duplicate Cognizant evaluation across agents; #540 missed from tracker on first pass
+- Friction: Christmas holiday freeze, JPMorgan aggregator-only links
+- Top Mistake: No pre-evaluation dedup between parallel agents
+- Top Improvement: Add dedup coordination stage before distributing evaluation work
+- Reusable Insight: Anthropic Enterprise Readiness is first role with strong CS-7 (regulated compliance) alignment — prioritize over other Anthropic TPM roles
