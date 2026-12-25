@@ -7,6 +7,21 @@ Format: one URL per line, optionally with a note after a space.
 
 <!-- Scan 2026-12-17: 12 search queries + 35 tracked companies. 6-day gap since last scan (2026-12-11). 40 new URLs logged to scan-history (1074 total). 12 genuinely new pipeline-worthy URLs added. Anthropic was the standout source: 15 new NYC-eligible role IDs including 9 TPMs and 3 PMs. ServiceNow 2 new (1 Dublin=deal-breaker). J&J 1 fresh posting (r-115107, Dec 11). Cognizant 1 fresh (MES, Dec 8). PwC Engineering Manager TPM new find. Financial services fully saturated (Citi 0 new, GS unverifiable, JPMorgan aggregator-only). MetLife Director Agile Portfolio 404, RTE Data removed. All Accenture finds were mid-level or past-deadline. Search queries remain fully saturated. OpenAI all SF-only. CoreWeave aggregator-sourced, unverified. -->
 
+<!-- Scan 2026-12-25: 35 tracked companies + 4 broad search queries (2 passes). 8-day gap since last scan (2026-12-17). Christmas Day scan. 71 new URLs logged to scan-history (1145 total). 13 pipeline-worthy URLs added. Pass 1: Cognizant AI TPM Remote (most promising), J&J r-115107 PMO, J&J r-115914 Enterprise Coach (CLOSED 404), Myriad360 2 low-fit, Anthropic 4 new IDs. Pass 2 (extended): PwC PMO PM Manager NYC (first PwC pipeline entry), EY 2 FS Technology Consulting roles NYC, Amazon Sr PM WWO + Principal PM Rufus AI, Cprime Technical Delivery Manager remote/NYC. JPMorgan 14 aggregator-only Muse links logged (Lead/Principal TPM variants — verify on jpmorganchase.com). Booz Allen 3 VA-only skipped. Google 6 TPMs all onsite-policy. Accenture/Deloitte/KPMG fully saturated. -->
+
+https://careers.cognizant.com/us-en/jobs/00071630323/  Cognizant — AI Technical Program Manager — Remote — deadline Jan 31 2027
+https://www.careers.jnj.com/en/jobs/r-115107/senior-manager-transformation-pmo-execution/  J&J — Senior Manager Transformation PMO Execution — Remote US / Raritan NJ
+https://www.careers.jnj.com/en/jobs/r-115914/enterprise-coach/  J&J — Enterprise Coach — CLOSED 404
+https://boards.greenhouse.io/myriad360/jobs/7929961002  Myriad360 — Program Manager — Remote — $140K-$155K — historical low-fit (2.5-2.7/5)
+https://job-boards.greenhouse.io/myriad360/jobs/8638293002  Myriad360 — Senior Project Manager — Remote — historical low-fit
+https://jobs.us.pwc.com/job/new-york/pmo-program-management-manager-commercial-technology-and-innovation/932/99364543408  PwC — PMO/Program Management Manager, Commercial Technology & Innovation — NYC
+https://careers.ey.com/ey/job/New-York/FS-Technology-Consulting-Manager/44694/1440729333/  EY — FS Technology Consulting Manager — NYC
+https://careers.ey.com/ey/job/New-York/FS-Technology-Consulting-Product-Manager/44694/1440728933/  EY — FS Technology Consulting Product Manager — NYC
+https://amazon.jobs/jobs/2845919  Amazon — Sr Program Manager, World Wide Operations — NYC
+https://amazon.jobs/en/jobs/2624832/principal-program-manager-rufus-amazon  Amazon — Principal Program Manager, Rufus (AI) — NYC/Seattle
+https://careers.cognizant.com/us-en/jobs/00071400861/  Cognizant — Senior Agile Program Manager — TBD location
+https://jobs.lever.co/cprime/7b8f892d-2048-43d7-b5df-09e168e508c9  Cprime — Technical Delivery Manager — Remote/NYC
+
 <!-- Scan 2026-12-17: 12 URLs evaluated in batch mode. All processed. -->
 
 <!-- Scan 2026-12-11: 12 search queries + 35 tracked companies. 15-day gap since last scan (2026-11-26). 10 genuinely new pipeline URLs added from ~80+ raw WebSearch results. Most portals remain saturated. Key new finds: Citi PM Lead NYC (posted Dec 8 — genuinely fresh), ServiceNow new Staff TPM req, 2 EY Hoboken AI-adjacent roles, Tessera Labs Sr TPM Enterprise Modernization (title near-perfect match), 3E Technical PM AI East Coast, Megazone Cloud Sr PM. Anthropic 2 new unidentified Greenhouse IDs (5123849008, 5114705008). J&J Finance RTE r-072301 (may overlap known r-092471 pipeline entry). Deloitte AI Technical Project Lead SFL Scientific new req. Stale/location-filtered: Contentful (deadline Feb 2026), Energy Solutions (581d old), CivicActions (expired Apr 2026), Vonage (Poland), Blockstream/Wpromote/Theorem/CompassX/CGS Federal filtered on domain/Tier-4/travel. -->
@@ -17,6 +32,10 @@ Format: one URL per line, optionally with a note after a space.
 
 <!-- Scan 2026-11-20 (pass 2): 32 tracked companies, 12 search queries. 12 new URLs added (4 prior + 8 new). Scan mostly saturated — incremental new findings from ServiceNow, Deloitte, Citi. -->
 
+https://job-boards.greenhouse.io/anthropic/jobs/5406817008  Anthropic — TPM, Billing — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5413314008  Anthropic — TPM, Enterprise Readiness — SF/NYC
+https://job-boards.greenhouse.io/anthropic/jobs/5513317008  Anthropic — PM, Security GRC — NYC/SF/Seattle/DC
+https://job-boards.greenhouse.io/anthropic/jobs/5446607008  Anthropic — Success Programs Manager, Scaled Digital Success — SF/Seattle/NYC/DC
 https://job-boards.greenhouse.io/automatticcareers/jobs/7558661  Automattic — AI Ops Manager — NYC Onsite
 https://job-boards.greenhouse.io/janeasystems/jobs/5489579004  Janea Systems — AI Innovation Lead — Remote
 https://jobs.lever.co/softrams/46ad45c0-ea94-4eb8-8358-a1abf587f2d4  Softrams — Sr. Program Manager — Federal/Remote
@@ -641,3 +660,10 @@ https://job-boards.greenhouse.io/wilsonelser/jobs/5288359008  Wilson Elser | Sen
 https://job-boards.greenhouse.io/life360/jobs/8627517002  Life360 | Staff TPM AI Native (3.4/5) [SECONDARY] - PREPARE ONLY; CS-1/CS-4/CS-5 engaged; AI-native framing uncertain; remote US/Canada; limited JD detail
 https://job-boards.greenhouse.io/snorkelai/jobs/6132370004  Snorkel AI | TPM Enterprise AI (3.2/5) [SECONDARY] - PREPARE ONLY; customer-facing delivery + AI technical fluency are material gaps; remote US
 https://job-boards.greenhouse.io/airtable/jobs/8586863002  Airtable | PM Professional Services East (3.2/5) [SECONDARY] - PREPARE ONLY; exceptional comp $179.5-221.5K but PS/consulting + platform + AI tool fluency triple gates; NYC/remote
+
+<!-- Scan 2026-12-25: 12 search queries + 35 tracked companies. 8-day gap since last scan (2026-12-17). Christmas Day automated run. -->
+https://jobs.jnj.com/en/jobs/r-115914/  J&J | Enterprise Coach, NJ — CLOSED (404 on 2026-12-25)
+https://jobs.jnj.com/en/jobs/r-072329/  J&J | Transcend Process Manager, Titusville NJ — CLOSED (404 on 2026-12-25)
+https://job-boards.greenhouse.io/anthropic/jobs/5042159008  Anthropic | FALSE POSITIVE — URL is a listings index page, not a specific role
+https://careers.cognizant.com/us-en/jobs/00071400861/  Cognizant | Sr Agile Program Manager, Eden Prairie MN — SKIP (out of geo, closed 2026-12-25)
+https://careers.cognizant.com/us-en/jobs/00071630323/  Cognizant | AI Technical Program Manager Remote (3.6/5) [SECONDARY] - PREPARE ONLY; CS-1/CS-5/CS-6; $140-155K remote; SAFe+PMP+PMI-ACP certs match; AI delivery gap at BTII; fixed-fee model gap; apply before 2027-01-31
