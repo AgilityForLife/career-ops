@@ -51,9 +51,23 @@ CoreWeave, OpenAI, Palantir, Goldman Sachs, Prudential, UnitedHealth, Merck, Met
 - Verify: 🟡 0 errors, 3 warnings (known duplicate pairs)
 - Total tracker entries: 356
 
+## Extended Evaluation (Pass 2)
+
+Anthropic Greenhouse API deep scan found 4 additional NYC-eligible roles:
+
+| # | Company | Role | Score | Location | Comp | Status |
+|---|---------|------|-------|----------|------|--------|
+| 539 | Anthropic | TPM, Billing | 3.3/5 | SF/NYC | $290-365K | SECONDARY — billing domain gap |
+| 540 | Anthropic | TPM, Enterprise Readiness | 3.8/5 | SF/NYC | $365-435K | PRIMARY — re-eval of #155 (4.0/5), still top target |
+| 537 | Anthropic | PM, Security GRC | 3.2/5 | NYC/SF/SEA/DC | $255-270K | SECONDARY — GRC ops focus |
+
+Also scanned: JPMorgan, Citi, Deloitte, Accenture, Cognizant, Prudential, MetLife, Merck, UnitedHealth, EY, Booz Allen/Leidos/SAIC. All fully saturated.
+
 ## Notes
 - Christmas Day run — most portals quiet, minimal fresh postings
 - 8-day scan gap covered without missing actionable opportunities
-- Cognizant AI TPM (#535, 3.7/5) is the top find — APPLY recommended, deadline 2027-01-31
+- **Top priority:** Anthropic TPM Enterprise Readiness (#155/#540, 3.8-4.0/5) — still open, RECOMMEND APPLICATION
+- Cognizant AI TPM (#535, 3.7/5) is the second-best find — APPLY recommended, deadline 2027-01-31
 - J&J Transformation PMO (#536, 2.8/5) — SKIP, QA domain gap + near deadline
+- Remaining pending URLs: Myriad360 x2, PwC, EY x2, Amazon x2, Cprime, Cognizant Sr Agile PM
 - Next scan recommended in 3-4 days (2026-12-28 or 2026-12-29)
