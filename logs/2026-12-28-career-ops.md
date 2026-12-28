@@ -10,8 +10,8 @@
 - **Portals scanned:** 12 search queries + ~35 tracked companies (Consulting/Gov, Enterprise Tech, Financial, Healthcare, AI/Tech)
 - **Total URLs checked:** ~200+ across WebSearch results
 - **Already in scan-history:** ~95% (heavy saturation — most roles seen in prior scans)
-- **New URLs found:** 11 genuinely new entries added to scan-history.tsv
-- **New pipeline entries:** 8 high/medium priority added to pipeline.md
+- **New URLs found:** 30+ new entries added to scan-history.tsv (including aggregator links)
+- **New pipeline entries:** 23 total added to pipeline.md (11 first pass + 12 second pass)
 
 ## New Finds
 
@@ -58,15 +58,44 @@
 - Updated `normalize-statuses.mjs` canonical array from Spanish to English; added Spanish→English alias mappings
 - Final pipeline health: **0 errors, 2 warnings** (pre-existing known dups: #514/#515 UnitedHealth, #108/#109 Glean)
 
+## Second Pass — Finance/Healthcare/Aggregator Deep Scan
+
+After context compaction, completed full scan of Finance/Healthcare companies and aggregator links:
+
+| Company | Role | Location | Status |
+|---------|------|----------|--------|
+| Citi | Head of PM, Governance & Agile Transformation (Director) | NYC | **Closed** (404) |
+| Citi | Project Management Lead | NYC | **Closed** (404) |
+| Goldman Sachs | Implementation & Execution PM, Compliance Remediation (VP) | NYC | Unverified (server 500) |
+| UnitedHealth | Principal Technical PM | Remote | **Closed** (404) |
+| UnitedHealth | Director Technical PM | Remote | **Closed** (404) |
+| UnitedHealth | Principal Project PM | — | **Closed** (404) |
+| UnitedHealth | Agile Practitioner 4 | Remote | **Closed** (404) |
+| Prudential | Director PM | — | Unverified (TheMuse 403) |
+| MetLife | Principal Technology PM | Cary NC | **Closed** (removed Jan 2026) |
+| MetLife | Director Enterprise Program Leader | Bridgewater NJ | **Closed** (removed Aug 2025) |
+| JPMorgan | Lead TPM | — | Unverified (TheMuse 403) |
+| JPMorgan | Stocks & Bonds Lead TPM | — | Unverified (TheMuse 403) |
+
+**Outcome:** 8 of 12 confirmed closed, 1 server error, 3 unverifiable (aggregator 403). No new evaluations from this batch.
+
 ## Actions Taken
-1. Scanned all configured portals and tracked companies
+1. Scanned all configured portals and tracked companies (12 queries + 35 companies)
 2. Deduped against scan-history.tsv (1095+ entries)
-3. Added 11 new entries to scan-history.tsv
-4. Added 11 new entries to pipeline.md (8 from scan, 3 verified closed)
-5. Verified 11 URLs — 3 closed (Myriad360, RIVA Solutions, J&J, EY, MetLife), 4 unverifiable (network), 1 evaluated
+3. Added 30+ new entries to scan-history.tsv (including aggregator links and skipped entries)
+4. Added 23 new entries to pipeline.md across two passes
+5. Verified all 23 URLs — 14 confirmed closed, 4 unverifiable (network/403), 4 unverifiable (JD extraction), 1 evaluated
 6. Evaluated Cognizant AI TPM → Report #535 (3.8/5, APPLY w/ caveats, deadline Jan 31 2027)
 7. Created tracker TSV and merged via merge-tracker.mjs
-8. Normalized all statuses to English canonical labels (353 entries total)
+8. Normalized all statuses to English canonical labels (352 entries after dedup)
 9. Fixed verify-pipeline.mjs and normalize-statuses.mjs for English canonical consistency
-10. Ran verify-pipeline.mjs — 0 errors, 2 pre-existing warnings
-11. Committed and pushed changes
+10. Deduped scan-history.tsv (removed 18 duplicate entries from context compaction)
+11. Deduped applications.md (removed 1 dup: #524 Anthropic TPM Life Sciences)
+12. Ran verify-pipeline.mjs — 0 errors, 2 pre-existing warnings
+13. Committed and pushed changes
+
+## Final State
+- **Applications:** 352 entries (was 353, -1 from dedup)
+- **Scan history:** 1112 entries (was 1130, -18 from dedup)
+- **Last report:** #535
+- **Pipeline health:** 0 errors, 2 warnings (pre-existing known dups)
