@@ -94,8 +94,49 @@ After context compaction, completed full scan of Finance/Healthcare companies an
 12. Ran verify-pipeline.mjs — 0 errors, 2 pre-existing warnings
 13. Committed and pushed changes
 
+## Third Pass — Big Tech + AI Deep Scan
+
+After context compaction, completed full scan of Big Tech + AI companies:
+
+| Company | Role | Location | Status |
+|---------|------|----------|--------|
+| ServiceNow | Sr Staff IT Project/Program Mgr | Remote | **Closed** (404) |
+| ServiceNow | Senior Manager Project/Program Mgmt | Remote | **Evaluated 3.5/5** |
+| ServiceNow | Program Director | Remote | **Closed** (404) |
+| ServiceNow | Program Lead Transformation Enablement | Remote | **Closed** (404) |
+| ServiceNow | Program Manager | Remote | **Closed** (404) |
+| Anthropic | Program Manager, Security GRC | NYC/SF/Seattle/DC | **Evaluated 3.4/5** |
+| Anthropic | Legal PM, AI Model Development | SF/NYC | SKIP (legal domain) |
+| Google | TPM Lead | Unknown | Unverified (JS-rendered) |
+| Google | Senior Leadership TPM | Unknown | Unverified (JS-rendered) |
+| Google | TPM, Digital Delivery & BIM Strategy | Unknown | SKIP (BIM/construction domain) |
+
+**Outcome:** 4 of 10 confirmed closed, 2 evaluated, 2 skipped, 2 unverifiable (JS-rendered). Reports #536 (Anthropic 3.4/5) and #537 (ServiceNow 3.5/5) generated.
+
+### #536 — Anthropic Program Manager, Security GRC (NYC Hybrid)
+- **Score:** 3.4/5
+- **Comp:** $255,000–$270,000 USD (exceptional)
+- **CS Engagement:** 3 fully (CS-4, CS-5, CS-7) + 2 partial (CS-1, CS-3)
+- **Recommendation:** PREPARE ONLY — strong CS-7 compliance match, LLM automation alignment
+- **Key gap:** Security GRC domain experience (candidate's regulated delivery is insurance/pharma, not infosec)
+- **Report:** reports/536-anthropic-security-grc-pm-2026-12-28.md
+
+### #537 — ServiceNow Sr Manager, Project/Program Management (Remote)
+- **Score:** 3.5/5
+- **Comp:** $165,500–$289,600 base + equity
+- **CS Engagement:** 4 fully (CS-1, CS-3, CS-4, CS-5) + 2 partial (CS-2, CS-6)
+- **Recommendation:** APPLY w/ caveats — CSM/CRM/HCM platform gap, people management gap
+- **Key gap:** ServiceNow platform experience, customer experience design in CSM/CRM/HCM
+- **Report:** reports/537-servicenow-sr-mgr-pm-2026-12-28.md
+
 ## Final State
-- **Applications:** 352 entries (was 353, -1 from dedup)
-- **Scan history:** 1112 entries (was 1130, -18 from dedup)
-- **Last report:** #535
-- **Pipeline health:** 0 errors, 2 warnings (pre-existing known dups)
+- **Applications:** 354 entries (+2 from new evaluations)
+- **Scan history:** 1125 entries
+- **Last report:** #537
+- **Pipeline health:** 0 errors, 2 warnings (pre-existing known dups: #514/#515, #108/#109)
+- **Reports this run:** #535 (Cognizant 3.8/5), #536 (Anthropic 3.4/5), #537 (ServiceNow 3.5/5)
+- **Total new URLs found:** 21 unique across all scans
+- **Closed/404:** 22 URLs confirmed closed
+- **Unverified:** 7 URLs (network, JS-rendered, aggregator 403)
+- **Skipped:** 3 (domain mismatch, downlevel)
+- **Confidence:** 7/10

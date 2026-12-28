@@ -2,6 +2,8 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 536 | 2026-12-28 | Anthropic | Program Manager, Security GRC | 3.4/5 | Evaluada | ❌ | [536](reports/536-anthropic-security-grc-pm-2026-12-28.md) | SECONDARY; CS-7 strong, GRC domain gap; $255-270K; NYC hybrid 25% |
+| 537 | 2026-12-28 | ServiceNow | Sr Manager Project/Program Management | 3.5/5 | Evaluada | ❌ | [537](reports/537-servicenow-sr-mgr-pm-2026-12-28.md) | SECONDARY; CS-1/CS-3/CS-4 strong; CSM/CRM/HCM gap; $165-290K Remote |
 | 535 | 2026-12-28 | Cognizant | AI Technical Program Manager (Remote) | 3.9/5 | Evaluated | ❌ | [535](reports/535-cognizant-ai-tpm-2026-12-28.md) | Remote FTE $140-155K; strong CS-1/CS-4/CS-5 fit; deadline Jan 31 2027; APPLY priority HIGH |
 | 521 | 2026-12-17 | Tessera Labs | Sr Technical PM (Enterprise Modernization & AI Delivery) | 3.8/5 | Evaluated | ❌ | [521](reports/521-tessera-labs-sr-tpm-enterprise-modernization-2026-12-17.md) | PRIMARY — Remote US; $170-250K; 4+3 CS; SAP gap bridgeable via Sanofi; APPLY |
 | 523 | 2026-12-17 | Anthropic | Technical Program Manager, Life Sciences | 3.7/5 | Evaluated | ❌ | [523](reports/523-anthropic-tpm-life-sciences-2026-12-17.md) | SECONDARY — Cross-org LSVP expansion, CS-1/CS-5 strong, Sanofi pharma overlap. $290K-$365K NYC hybrid. |

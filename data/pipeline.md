@@ -666,3 +666,15 @@ https://builtin.com/job/principal-technology-program-manager/7779392  MetLife | 
 https://builtin.com/job/director-enterprise-program-leader/6958067  MetLife | Director Enterprise Program Leader — CLOSED (removed Aug 2025; Bridgewater NJ $160-175K)
 https://themuse.com/jobs/jpmorganchase/lead-technical-program-manager-423cd7  JPMorgan | Lead TPM — UNVERIFIED (TheMuse 403; aggregator)
 https://themuse.com/jobs/jpmorganchase/stocks-and-bonds-lead-technical-program-manager  JPMorgan | Stocks & Bonds Lead TPM — UNVERIFIED (TheMuse 403; aggregator)
+
+<!-- Big Tech + AI scan 2026-12-28. 11 new URLs across ServiceNow (5), Anthropic (2), Google (3 new + 1 dup). 4 additional filtered to scan-history only (location). -->
+https://careers.servicenow.com/jobs/jbr0004503/  ServiceNow | Sr Staff IT Project/Program Mgr — CLOSED (404)
+https://careers.servicenow.com/jobs/jbr0003527/  ServiceNow | Senior Manager Project/Program Info Systems Management (3.5/5) [SECONDARY] — APPLY w/ caveats; Remote $165-290K + equity; CS-1/CS-3/CS-4 strong; CSM/CRM/HCM & ServiceNow platform gaps. Report [537](reports/537-servicenow-sr-mgr-pm-2026-12-28.md)
+https://careers.servicenow.com/jobs/744000153044499/program-director/  ServiceNow | Program Director — CLOSED (404)
+https://careers.servicenow.com/jobs/744000152486749/program-lead-transformation-enablement/  ServiceNow | Program Lead Transformation Enablement — CLOSED (404)
+https://careers.servicenow.com/jobs/744000123921999/program-manager/  ServiceNow | Program Manager — CLOSED (404)
+https://job-boards.greenhouse.io/anthropic/jobs/5513317008  Anthropic | Program Manager, Security GRC (3.4/5) [SECONDARY] — PREPARE ONLY; NYC hybrid 25%; $255-270K; CS-7 strong, GRC domain gap; LLM automation match. Report [536](reports/536-anthropic-security-grc-pm-2026-12-28.md)
+https://job-boards.greenhouse.io/anthropic/jobs/5516474008  Anthropic | Legal Program Manager, AI Model Development (SF/NYC) — SKIP (legal domain mismatch, no CS engagement)
+https://www.google.com/about/careers/applications/jobs/results/77010939341087430-technical-program-management-lead  Google | TPM Lead — UNVERIFIED (JD not extractable, JS-rendered)
+https://www.google.com/about/careers/applications/jobs/results/137963413325128390-senior-leadership-technical-program-manager  Google | Senior Leadership TPM, Scaled Software Enablement — UNVERIFIED (JD not extractable, JS-rendered)
+https://www.google.com/about/careers/applications/jobs/results/79342323825025734-technical-program-manager  Google | TPM, Digital Delivery and BIM Strategy — SKIP (BIM/construction domain mismatch)
