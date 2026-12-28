@@ -642,7 +642,7 @@ https://job-boards.greenhouse.io/life360/jobs/8627517002  Life360 | Staff TPM AI
 https://job-boards.greenhouse.io/snorkelai/jobs/6132370004  Snorkel AI | TPM Enterprise AI (3.2/5) [SECONDARY] - PREPARE ONLY; customer-facing delivery + AI technical fluency are material gaps; remote US
 https://job-boards.greenhouse.io/airtable/jobs/8586863002  Airtable | PM Professional Services East (3.2/5) [SECONDARY] - PREPARE ONLY; exceptional comp $179.5-221.5K but PS/consulting + platform + AI tool fluency triple gates; NYC/remote
 
-<!-- Scan 2026-12-28 (Saturday automated daily pipeline). 12 search queries + 35 tracked companies scanned. Heavy saturation — most URLs already in scan-history. 11 candidate URLs; 3 verified closed, 1 evaluated, 4 unverifiable (network/JD extraction), 3 not fetched (closed/stale). -->
+<!-- Scan 2026-12-28 (Saturday automated daily pipeline). 12 search queries + 35 tracked companies scanned. Heavy saturation — most URLs already in scan-history. 23 candidate URLs total; 1 evaluated (Cognizant AI TPM 3.8/5 → report 535); 14 confirmed CLOSED (404/removed); 4 UNVERIFIED (network/403); 4 UNVERIFIED (JD not extractable/network). -->
 https://boards.greenhouse.io/myriad360/jobs/7929961002  Myriad360 | Program Manager — CLOSED (redirects to careers page)
 https://jobs.jobvite.com/rivasolutions/job/oyGmAfwU  RIVA Solutions | Agile Program Manager — CLOSED (redirects to invalid Jobvite URL)
 https://careers-govcio.icims.com/jobs/6739/project-manager-%28remote%29/job  GovCIO | Project Manager (Remote) — UNVERIFIED (network restriction; req 2025-6739 likely stale; comp $81-130K marginal)
@@ -654,15 +654,15 @@ https://careers.ey.com/ey/job/new-york-financial-services-technology-consulting-
 https://jobs.parsons.com/jobs/senior-it-project-manager-strategy-and-roadmap-new-york-r-185078-jobs--information-technology--  Parsons | Senior IT Project Manager, Strategy & Roadmap (NYC) — UNVERIFIED (JD not extractable)
 https://builtin.com/job/sr-agile-coach-ii/9011850  MetLife | Sr Agile Coach II — CLOSED (removed May 2026; Cary NC not NJ/NY)
 https://google.com/about/careers/applications/jobs/results/137053239961887430-technical-program-manager-ii-design-and-delivery-core  Google | TPM II, Design & Delivery Core (NYC) — UNVERIFIED (JD not extractable)
-https://jobs.citi.com/job/new-york/citi-wealth-head-of-program-management-governance-and-agile-transformation-director/287/78206315104  Citi | Head of PM, Governance & Agile Transformation, Director (NYC) — HIGH PRIORITY: Agile transformation + governance + PM at Director level
-https://jobs.citi.com/job/new-york/project-management-lead/287/81532951088  Citi | Project Management Lead (NYC)
-https://higher.gs.com/roles/140990  Goldman Sachs | Implementation & Execution PM, Compliance Remediation, VP (NYC)
-https://careers.unitedhealthgroup.com/job/22468116  UnitedHealth | Principal Technical PM (Remote)
-https://careers.unitedhealthgroup.com/job/23145548  UnitedHealth | Director Technical PM (Remote)
-https://careers.unitedhealthgroup.com/job/21674884  UnitedHealth | Principal Project PM
-https://careers.unitedhealthgroup.com/job/23012241  UnitedHealth | Agile Practitioner 4 (Remote)
-https://themuse.com/jobs/prudentialfinancial/director-program-management  Prudential | Director PM (aggregator, verify on jobs.prudential.com)
-https://builtin.com/job/principal-technology-program-manager/7779392  MetLife | Principal Technology PM (aggregator, verify on jobs.metlife.com)
-https://builtin.com/job/director-enterprise-program-leader/6958067  MetLife | Director Enterprise Program Leader (aggregator)
-https://themuse.com/jobs/jpmorganchase/lead-technical-program-manager-423cd7  JPMorgan | Lead TPM (aggregator, verify on careers.jpmorgan.com)
-https://themuse.com/jobs/jpmorganchase/stocks-and-bonds-lead-technical-program-manager  JPMorgan | Stocks & Bonds Lead TPM (aggregator)
+https://jobs.citi.com/job/new-york/citi-wealth-head-of-program-management-governance-and-agile-transformation-director/287/78206315104  Citi | Head of PM, Governance & Agile Transformation, Director (NYC) — CLOSED (404)
+https://jobs.citi.com/job/new-york/project-management-lead/287/81532951088  Citi | Project Management Lead (NYC) — CLOSED (404)
+https://higher.gs.com/roles/140990  Goldman Sachs | Implementation & Execution PM, Compliance Remediation, VP (NYC) — UNVERIFIED (server 500)
+https://careers.unitedhealthgroup.com/job/22468116  UnitedHealth | Principal Technical PM (Remote) — CLOSED (404)
+https://careers.unitedhealthgroup.com/job/23145548  UnitedHealth | Director Technical PM (Remote) — CLOSED (404)
+https://careers.unitedhealthgroup.com/job/21674884  UnitedHealth | Principal Project PM — CLOSED (404)
+https://careers.unitedhealthgroup.com/job/23012241  UnitedHealth | Agile Practitioner 4 (Remote) — CLOSED (404)
+https://themuse.com/jobs/prudentialfinancial/director-program-management  Prudential | Director PM — UNVERIFIED (TheMuse 403; aggregator)
+https://builtin.com/job/principal-technology-program-manager/7779392  MetLife | Principal Technology PM — CLOSED (removed Jan 2026; Cary NC)
+https://builtin.com/job/director-enterprise-program-leader/6958067  MetLife | Director Enterprise Program Leader — CLOSED (removed Aug 2025; Bridgewater NJ $160-175K)
+https://themuse.com/jobs/jpmorganchase/lead-technical-program-manager-423cd7  JPMorgan | Lead TPM — UNVERIFIED (TheMuse 403; aggregator)
+https://themuse.com/jobs/jpmorganchase/stocks-and-bonds-lead-technical-program-manager  JPMorgan | Stocks & Bonds Lead TPM — UNVERIFIED (TheMuse 403; aggregator)

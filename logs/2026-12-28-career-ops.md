@@ -50,12 +50,23 @@
 - Google careers: JS-rendered, couldn't extract JD via WebFetch
 - Several company career sites returned only aggregator results via WebSearch
 
+## Status Normalization (codebase cleanup)
+- Converted all remaining Spanish statuses in applications.md to English canonical labels
+  - 231 "Evaluada" → "Evaluated" (earlier pass)
+  - 122 additional: Descartado→Discarded, NO APLICAR→SKIP, Rechazado→Rejected, Aplicado→Applied
+- Updated `verify-pipeline.mjs` CANONICAL_STATUSES from Spanish to English; moved Spanish to ALIASES
+- Updated `normalize-statuses.mjs` canonical array from Spanish to English; added Spanish→English alias mappings
+- Final pipeline health: **0 errors, 2 warnings** (pre-existing known dups: #514/#515 UnitedHealth, #108/#109 Glean)
+
 ## Actions Taken
 1. Scanned all configured portals and tracked companies
-2. Deduped against scan-history.tsv (1075+ entries)
+2. Deduped against scan-history.tsv (1095+ entries)
 3. Added 11 new entries to scan-history.tsv
-4. Added 8 new entries to pipeline.md
-5. Evaluated Cognizant AI TPM → Report #535 (3.9/5, APPLY)
-6. Created tracker TSV and merged via merge-tracker.mjs
-7. Ran verify-pipeline.mjs (0 errors)
-8. Committed and pushed changes
+4. Added 11 new entries to pipeline.md (8 from scan, 3 verified closed)
+5. Verified 11 URLs — 3 closed (Myriad360, RIVA Solutions, J&J, EY, MetLife), 4 unverifiable (network), 1 evaluated
+6. Evaluated Cognizant AI TPM → Report #535 (3.8/5, APPLY w/ caveats, deadline Jan 31 2027)
+7. Created tracker TSV and merged via merge-tracker.mjs
+8. Normalized all statuses to English canonical labels (353 entries total)
+9. Fixed verify-pipeline.mjs and normalize-statuses.mjs for English canonical consistency
+10. Ran verify-pipeline.mjs — 0 errors, 2 pre-existing warnings
+11. Committed and pushed changes
