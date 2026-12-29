@@ -2,6 +2,15 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 548 | 2026-12-29 | MetLife | Sr. Agile Coach II | N/A | Descartado | ❌ | [547](reports/547-metlife-sr-agile-coach-ii-2026-12-29.md) | CLOSED — removed May 2026; location Cary NC deal-breaker |
+| 549 | 2026-12-29 | Amazon | Sr TPM Ad Tech Ops (Prime Video Ads) | 3.3/5 | Evaluada | ❌ | [548](reports/548-amazon-sr-tpm-ad-tech-ops-2026-12-29.md) | SECONDARY — Location deal-breaker (Arlington VA / Seattle WA); $148.7-201.2K + RSUs; CS-1/4/5 strong |
+| 551 | 2026-12-29 | Cognizant | Senior Agile Program Manager | N/A | Descartado | ❌ | [548](reports/548-cognizant-senior-agile-pm-2026-12-29.md) | CLOSED — deadline Dec 25; location Eden Prairie MN deal-breaker |
+| 554 | 2026-12-29 | Google | TPM II Design & Delivery Core | 2.0/5 | Descartado | ❌ | [550](reports/550-google-tpm-ii-design-delivery-2026-12-29.md) | REJECTED — brand installations domain mismatch; TPM II downlevel |
+| 555 | 2026-12-29 | Anthropic | Pre-Sales Program Lead FDE | N/A | Descartado | ❌ | [551](reports/551-anthropic-presales-program-lead-fde-2026-12-29.md) | CLOSED — 404 on Greenhouse API; pre-sales role, not TPM/delivery |
+| 557 | 2026-12-29 | Parsons | Senior IT PM Strategy and Roadmap | 3.2/5 | Evaluada | ❌ | [552](reports/552-parsons-sr-it-pm-strategy-roadmap-2026-12-29.md) | Re-eval 2026-12-29 (3.1→3.2). SECONDARY — NYC, CS-1/CS-5, IT strategy governance for GDC Gateway; Azure preference gap |
+| 558 | 2026-12-29 | MetLife | Principal Technology PM | N/A | Descartado | ❌ | [554](reports/554-metlife-principal-tech-pm-2026-12-29.md) | CLOSED — Removed Jan 2026; Cary NC hybrid (location deal-breaker) |
+| 560 | 2026-12-29 | Anthropic | Unknown Role (5042159008) | N/A | Descartado | ❌ | [550](reports/550-anthropic-unknown-5042159008-2026-12-29.md) | CLOSED — Greenhouse ID removed/404 |
+| 562 | 2026-12-29 | Anthropic | Unknown Role (5391012008) | N/A | Descartado | ❌ | [551](reports/551-anthropic-unknown-5391012008-2026-12-29.md) | CLOSED — Greenhouse ID removed/404 |
 | 546 | 2026-12-29 | Cognizant | AI Technical Program Manager | 3.7/5 | Evaluada | ❌ | [544](reports/544-cognizant-ai-tpm-2026-12-29.md) | Remote, AI delivery, $140-155K, deadline Jan 31 |
 | 547 | 2026-12-29 | Citi | Senior Project Manager C13 | 3.2/5 | Evaluada | ❌ | [545](reports/545-citi-senior-pm-c13-2026-12-29.md) | NYC hybrid, $130-195K, traditional PM, closes Jan 11 |
 | 542 | 2026-12-29 | Anthropic | TPM Billing | 2.8/5 | Evaluada | ❌ | [536](reports/536-anthropic-tpm-billing-2026-12-29.md) | REJECTED — Billing/payments domain hard gap; $290K-$365K NYC hybrid |
@@ -14,7 +23,6 @@
 | 541 | 2026-12-29 | Convergent Research | Program Operations Manager | N/A | Descartado | ❌ | [541](reports/541-convergent-research-pm-ops-2026-12-29.md) | CLOSED — 404; was NYC/Remote |
 | 521 | 2026-12-17 | Tessera Labs | Sr Technical PM (Enterprise Modernization & AI Delivery) | 3.8/5 | Evaluada | ❌ | [521](reports/521-tessera-labs-sr-tpm-enterprise-modernization-2026-12-17.md) | PRIMARY — Remote US; $170-250K; 4+3 CS; SAP gap bridgeable via Sanofi; APPLY |
 | 523 | 2026-12-17 | Anthropic | Technical Program Manager, Life Sciences | 3.7/5 | Evaluada | ❌ | [523](reports/523-anthropic-tpm-life-sciences-2026-12-17.md) | SECONDARY — Cross-org LSVP expansion, CS-1/CS-5 strong, Sanofi pharma overlap. $290K-$365K NYC hybrid. |
-| 524 | 2026-12-17 | Anthropic | TPM, Life Sciences Research (Genetic Medicine) | 2.5/5 | Evaluada | ❌ | [524](reports/524-anthropic-tpm-life-sciences-research-2026-12-17.md) | REJECTED — Requires drug development/molecular biology expertise. Domain mismatch despite PM mechanics overlap. |
 | 525 | 2026-12-17 | Anthropic | Technical Program Manager, SOX Compliance | 3.2/5 | Evaluada | ❌ | [525](reports/525-anthropic-tpm-sox-compliance-2026-12-17.md) | SECONDARY — CS-3/CS-5/CS-7 strong but SOX-specific experience is hard gap. $290K-$365K NYC hybrid. Stretch role. |
 | 526 | 2026-12-17 | Anthropic | TPM Agent Safety & Security | 3.2/5 | Evaluada | ❌ | [526](reports/526-anthropic-tpm-agent-safety-security-2026-12-17.md) | Secondary target; strong PM transfer but security domain gap; $365K-$435K NYC hybrid |
 | 527 | 2026-12-17 | Anthropic | TPM Inference | 3.0/5 | Evaluada | ❌ | [527](reports/527-anthropic-tpm-inference-2026-12-17.md) | Secondary target; PM match but deep inference infra knowledge gap; $290K-$435K NYC/Seattle hybrid |

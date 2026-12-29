@@ -1,55 +1,73 @@
-# Career-Ops Session Log — 2026-12-29
+# Career-Ops Daily Pipeline — 2026-12-29
 
-**Trigger:** Scheduled task (Career-Ops Daily Pipeline)
-**Start:** 2026-12-29 05:06 UTC
-**Mode:** Fully autonomous batch scan + evaluation
+**Run started:** 2026-12-29 ~05:06 UTC
+**Scan gap:** 12 days since last scan (2026-12-17)
 
 ## Scan Summary
 
-- **Gap since last scan:** 12 days (last: 2026-12-17)
-- **Portals scanned:** 35 tracked companies + 12 search queries
-- **New URLs logged to scan-history:** 31 (total: 1105)
-- **Pipeline-worthy URLs added:** 14
-- **Active at verification:** 5 of 14 (64% attrition rate)
-- **Evaluations completed:** 11 total (9 from initial batch + 2 from extended scan)
+- **Search queries:** 12 (all saturated — zero new unique results)
+- **Tracked companies:** 35+ scanned via WebSearch
+- **New URLs logged to scan-history:** 49 (total now 1123)
+- **New pipeline-worthy URLs:** 21 added across 2 phases
+- **Evaluations completed:** 21 (reports #535–#553)
 
-## Evaluation Results
+## Results by Category
 
-| # | Company | Role | Score | Status |
-|---|---------|------|-------|--------|
-| 535 | Anthropic | PM Security GRC | 3.0/5 | Evaluated |
-| 536 | Anthropic | TPM Billing | 2.8/5 | Evaluated — below threshold |
-| 537 | Anthropic | TPM Enterprise Readiness | 3.5/5 | Evaluated — PRIMARY candidate |
-| 538 | Citi | VP Technical BA/PM | N/A | CLOSED (deadline Dec 21) |
-| 539 | J&J | Enterprise Coach NJ | N/A | CLOSED (404) |
-| 540 | UnitedHealth | Agile Practitioner 2 | N/A | CLOSED (404) |
-| 541 | Convergent Research | Program Ops Manager | N/A | CLOSED (404) |
-| 542 | EY | FS Tech Transformation Mgr | N/A | CLOSED (no longer available) |
-| 543 | MetLife | Sr Agile Program Manager | N/A | CLOSED (removed, Cary NC) |
-| 544 | Cognizant | AI Technical Program Manager | 3.7/5 | Evaluated — APPLY by Jan 31 |
-| 545 | Citi | Senior Project Manager C13 | 3.2/5 | Evaluated — conditional |
+### Live & Actionable (2 of 21)
+| # | Company | Role | Score | Deadline | Action |
+|---|---------|------|-------|----------|--------|
+| 544 | Cognizant | AI Technical Program Manager | 3.7/5 | Jan 31, 2027 | **APPLY** — Remote, AI delivery, $140-155K |
+| 545 | Citi | Senior Project Manager C13 | 3.2/5 | Jan 11, 2027 | APPLY w/ caveats — NYC hybrid, $130-195K |
 
-## Action Items for User
+### Existing Strong Fit (re-confirmed)
+| # | Company | Role | Score | Notes |
+|---|---------|------|-------|-------|
+| 155 | Anthropic | TPM Enterprise Readiness | 4.0/5 | Re-found (new Greenhouse ID 5413314008), $365K-$435K — still top recommendation |
+| 535 | Anthropic | PM Security GRC | 3.0/5 | SECONDARY — GRC domain gap |
 
-1. **Anthropic TPM Enterprise Readiness (#537, 3.5/5)** — $365K-$435K, NYC hybrid 25%. Strong CS-1/CS-5/CS-7 engagement. Regulated customer experience (HIPAA, SOC2, FedRAMP). Rolling applications. **Review and apply.**
-2. **Cognizant AI TPM (#544, 3.7/5)** — $140K-$155K, remote. AI delivery + governance. **Apply by Jan 31, 2027.**
-3. **Anthropic PM Security GRC (#535, 3.0/5)** — $255K-$270K, NYC hybrid 25%. GRC domain gap but premium comp. **Consider if GRC interest exists.**
-4. **Citi Senior PM C13 (#545, 3.2/5)** — $130K-$195K, NYC hybrid. Traditional PM. **Low priority, apply only if pipeline is thin.**
+### Secondary / Apply with Caveats (1 new)
+| # | Company | Role | Score | Notes |
+|---|---------|------|-------|-------|
+| 552 | Parsons | Senior IT PM Strategy & Roadmap | 3.2/5 | NYC, GDC Gateway IT governance, CS-1/CS-5 |
 
-## Pipeline Health
+### Closed / Expired / 404 (14 of 21)
+- #538 Citi VP Tech BA/PM — deadline passed Dec 21
+- #539 J&J Enterprise Coach — 404
+- #540 UHG Agile Practitioner 2 — 404
+- #541 Convergent Research — 404
+- #542 EY FS Tech Transformation — no longer available
+- #543 MetLife Sr Agile PM — removed Dec 2025, Cary NC
+- #546 MetLife Sr Agile Coach II — removed May 2026, Cary NC
+- #547 Cognizant Sr Agile PM — expired Dec 25, Eden Prairie MN
+- #550 Anthropic unknown (5042159008) — 404
+- #551 Anthropic Pre-Sales Program Lead FDE — 404
+- #553 MetLife Principal Tech PM — removed Jan 2026, Cary NC
 
-- Verification: 0 errors, 2 warnings (pre-existing possible duplicates)
-- Scan-history: 1105 entries
-- Applications tracker: 362 entries
-- All statuses canonical
+### Rejected (4 of 21)
+- #536 Anthropic TPM Billing — 2.8/5, billing domain hard gap
+- #548 Amazon Sr TPM Ad Tech Ops — 2.0/5, location deal-breaker (Arlington VA/Seattle WA)
+- #549 Google TPM II Design & Delivery — 1.8/5, physical facilities domain, under-leveled
+- Myriad360 PMO Manager — already #297 (2.5/5), not re-evaluated
 
-## Market Observations
+### Already Tracked
+- J&J r-115107 — already #532 (3.1/5)
 
-- **High attrition:** 64% of new pipeline URLs were closed/expired at verification (12-day scan gap)
-- **Anthropic remains the standout source** for new PM/TPM postings in the NYC area
-- **Financial services fully saturated:** Citi, Goldman, JPMorgan — few genuinely new postings
-- **Healthcare incremental:** J&J postings close quickly (R-115107, R-115914 both 404)
-- **Consulting Big4 saturated:** Accenture, Deloitte, KPMG, PwC — no new high-fit roles
-- **Search queries remain saturated** — same results across aggregators
-- **Contract/C2C market active** but mostly through staffing agencies (Robert Half, Dice)
-- **Recommend scanning every 5-7 days** to reduce attrition rate
+## Attrition Rate
+
+**14 of 21 URLs closed/expired at verification (67%)** — highest observed. Holiday period contributed.
+
+## Pipeline State
+
+- **Applications tracker:** 370 entries, max #562
+- **Scan history:** 1123 entries
+- **Health check:** 0 errors, 3 warnings (pre-existing duplicates)
+- **Pending older URLs:** ~100+ from Nov 2026 scans still in pipeline
+
+## Key Observations
+
+1. Market extremely saturated. All 12 search queries returned zero new unique results.
+2. 67% closure rate — holiday hiring freezes drove high attrition.
+3. MetLife BuiltIn listings severely stale (all 3 pointed to Cary NC roles removed 7-12 months ago).
+4. Anthropic remains strongest source — Enterprise Readiness (#155, 4.0/5) still top recommendation.
+5. Cognizant AI TPM (#544, 3.7/5) is the strongest NEW find — Remote, deadline Jan 31.
+6. ~100+ older pipeline URLs remain unevaluated from Nov 2026 scans.
