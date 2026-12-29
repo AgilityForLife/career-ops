@@ -5,6 +5,32 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
+<!-- Scan 2026-12-29: 12 search queries + 35 tracked companies (full scan). 12-day gap since last scan (2026-12-17). 49 new URLs logged to scan-history (1123 total). 21 genuinely new pipeline-worthy URLs added across 2 phases. Phase 1 (Finance+Healthcare): Anthropic API 3 new (PM Security GRC, TPM Billing, TPM Enterprise Readiness). Citi 2 fresh (VP Technical BA/PM, Senior PM C13). J&J 3 (Enterprise Coach NJ, Sr Manager Transformation PMO, Manager PM Capabilities). Cognizant 2 (AI TPM Remote, Senior Agile PM). UnitedHealth 1 (Agile Practitioner 2 Basking Ridge). Convergent Research 1. EY 1 (FS Tech Transformation Manager NYC). MetLife 3 aggregator. Phase 2 (BigTech/AI + Consulting/Gov + Search Queries): Amazon 1 (Sr TPM Ad Tech Ops Prime Video NYC $163-221K). Google 2 pipeline + 5 unconfirmed-location (TPM II Design & Delivery Core NYC confirmed). Anthropic 2 new unverified Greenhouse IDs. Parsons 1 IT PM (Senior IT PM Strategy & Roadmap NYC). Myriad360 1 (PMO Manager Remote $140-160K). MetLife 1 (Principal Technology PM aggregator). Saturated: ServiceNow, Palantir, CoreWeave, Glean, OpenAI (all SF), IBM (no specific URLs), Microsoft (never tracked). Consulting Big 4 fully saturated (Deloitte, EY, KPMG, PwC, Accenture all known). Gov contractors (Booz Allen, Leidos, SAIC) mostly VA/clearance-required. Construction (WSP, AECOM, Parsons) domain mismatch except IT PM roles. -->
+
+https://job-boards.greenhouse.io/anthropic/jobs/5513317008  Anthropic — PM Security GRC — NYC/SF/Seattle/DC
+https://job-boards.greenhouse.io/anthropic/jobs/5406817008  Anthropic — TPM Billing — TBD location
+https://job-boards.greenhouse.io/anthropic/jobs/5413314008  Anthropic — TPM Enterprise Readiness — TBD location
+https://jobs.citi.com/job/jersey-city/vp-technical-business-analyst-project-manager/287/104609907136  Citi — VP Technical BA/PM — Jersey City — Dec 14 2026
+https://www.careers.jnj.com/en/jobs/r-115914/enterprise-coach/  J&J — Enterprise Coach — NJ (New Brunswick/Raritan/Titusville)
+https://careers.unitedhealthgroup.com/job/basking-ridge/agile-practitioner-2/34088/98919079408  UnitedHealth — Agile Practitioner 2 — Basking Ridge NJ
+https://jobs.lever.co/convergentresearch/8a3d2854-de97-4f64-93a1-c8d27276edb6  Convergent Research — Program Ops Manager — NYC/Remote
+https://careers.ey.com/ey/job/new-york-financial-services-technology-consulting-product-operating-model-transformation-manager-nyc-ny-10001-8604/1440729333/  EY — FS Tech Product Operating Model Transformation Manager — NYC
+https://builtin.com/job/sr-agile-program-manager/7351733  MetLife — Sr Agile Program Manager — NYC Hybrid $110K-$165K (aggregator URL)
+https://careers.cognizant.com/global-en/jobs/00071630323/  Cognizant — AI Technical Program Manager — Remote — deadline Jan 31 2027
+https://careers.cognizant.com/global-en/jobs/00071400861/  Cognizant — Senior Agile Program Manager — TBD location
+https://www.careers.jnj.com/en/jobs/r-115107/senior-manager-transformation-pmo-execution/  J&J — Sr Manager Transformation PMO Execution — Raritan NJ / Remote
+https://jobs.citi.com/job/new-york/senior-project-manager-c13-new-york/287/104735293552  Citi — Senior Project Manager C13 — NYC — Dec 17 2026
+https://builtin.com/job/sr-agile-coach-ii/9011850  MetLife — Sr Agile Coach II — TBD location (aggregator)
+
+<!-- Scan 2026-12-29 BATCH RESULTS: #535 Anthropic PM Security GRC 3.0/5, #536 Anthropic TPM Billing 2.8/5, #537 Anthropic TPM Enterprise Readiness 3.5/5 PRIMARY, #538 Citi VP Tech BA/PM CLOSED, #539 J&J Enterprise Coach CLOSED 404, #540 UHG Agile Practitioner CLOSED 404, #541 Convergent Research CLOSED 404, #542 EY FS Tech Transformation CLOSED, #543 MetLife Sr Agile PM CLOSED. Extended scan: #544 Cognizant AI TPM 3.7/5 APPLY BY JAN 31, #545 Citi Senior PM C13 3.2/5 CLOSES JAN 11. J&J R-115107 CLOSED 404. Cognizant 00071400861 EXPIRED DEC 25. Attrition: 9 of 14 URLs closed/expired at verification. -->
+https://www.amazon.jobs/en/jobs/10513550/sr-technical-program-manager-ad-tech-ops-prime-video-prime-video-ads  Amazon — Sr TPM Ad Tech Ops Prime Video — NYC ($163-221K)
+https://google.com/about/careers/applications/jobs/results/137053239961887430-technical-program-manager-ii-design-and-delivery-core  Google — TPM II Design & Delivery Core — NYC/LA
+https://job-boards.greenhouse.io/anthropic/jobs/5042159008  Anthropic — Unknown Role — TBD (needs verification)
+https://job-boards.greenhouse.io/anthropic/jobs/5391012008  Anthropic — Unknown Role — TBD (needs verification)
+https://jobs.parsons.com/jobs/senior-it-project-manager-strategy-and-roadmap-new-york-r-185078-jobs--information-technology--  Parsons — Senior IT PM Strategy & Roadmap — NYC
+https://boards.greenhouse.io/myriad360/jobs/7929961002  Myriad360 — PMO Manager — Remote ($140-160K)
+https://builtin.com/job/principal-technology-program-manager/7779392  MetLife — Principal Technology Program Manager — TBD (aggregator)
+
 <!-- Scan 2026-12-17: 12 search queries + 35 tracked companies. 6-day gap since last scan (2026-12-11). 40 new URLs logged to scan-history (1074 total). 12 genuinely new pipeline-worthy URLs added. Anthropic was the standout source: 15 new NYC-eligible role IDs including 9 TPMs and 3 PMs. ServiceNow 2 new (1 Dublin=deal-breaker). J&J 1 fresh posting (r-115107, Dec 11). Cognizant 1 fresh (MES, Dec 8). PwC Engineering Manager TPM new find. Financial services fully saturated (Citi 0 new, GS unverifiable, JPMorgan aggregator-only). MetLife Director Agile Portfolio 404, RTE Data removed. All Accenture finds were mid-level or past-deadline. Search queries remain fully saturated. OpenAI all SF-only. CoreWeave aggregator-sourced, unverified. -->
 
 <!-- Scan 2026-12-17: 12 URLs evaluated in batch mode. All processed. -->

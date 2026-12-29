@@ -2,6 +2,16 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 546 | 2026-12-29 | Cognizant | AI Technical Program Manager | 3.7/5 | Evaluada | ❌ | [544](reports/544-cognizant-ai-tpm-2026-12-29.md) | Remote, AI delivery, $140-155K, deadline Jan 31 |
+| 547 | 2026-12-29 | Citi | Senior Project Manager C13 | 3.2/5 | Evaluada | ❌ | [545](reports/545-citi-senior-pm-c13-2026-12-29.md) | NYC hybrid, $130-195K, traditional PM, closes Jan 11 |
+| 542 | 2026-12-29 | Anthropic | TPM Billing | 2.8/5 | Evaluada | ❌ | [536](reports/536-anthropic-tpm-billing-2026-12-29.md) | REJECTED — Billing/payments domain hard gap; $290K-$365K NYC hybrid |
+| 543 | 2026-12-29 | UnitedHealth | Agile Practitioner 2 | N/A | Descartado | ❌ | [540](reports/540-uhg-agile-practitioner-2-basking-ridge-2026-12-29.md) | CLOSED — 404 |
+| 544 | 2026-12-29 | EY | FS Tech Product Operating Model Transformation Manager | N/A | Descartado | ❌ | [542](reports/542-ey-fs-tech-transformation-mgr-2026-12-29.md) | CLOSED — no longer available on EY careers |
+| 545 | 2026-12-29 | MetLife | Sr Agile Program Manager | N/A | Descartado | ❌ | [543](reports/543-metlife-sr-agile-pm-2026-12-29.md) | CLOSED — Removed Dec 2025; actual location Cary NC not NYC |
+| 535 | 2026-12-29 | Anthropic | Program Manager, Security GRC | 3.0/5 | Evaluada | ❌ | [535](reports/535-anthropic-pm-security-grc-2026-12-29.md) | SECONDARY — GRC domain gap; $255K-$270K NYC hybrid; CS-5/CS-7 match |
+| 538 | 2026-12-29 | Citi | VP Technical BA/Project Manager | N/A | Descartado | ❌ | [538](reports/538-citi-vp-tech-ba-pm-2026-12-29.md) | CLOSED — Application deadline Dec 21 passed; Equities Technology JC/NYC |
+| 539 | 2026-12-29 | Johnson & Johnson | Enterprise Coach | N/A | Descartado | ❌ | [539](reports/539-jnj-enterprise-coach-2026-12-29.md) | CLOSED — 404; NJ locations |
+| 541 | 2026-12-29 | Convergent Research | Program Operations Manager | N/A | Descartado | ❌ | [541](reports/541-convergent-research-pm-ops-2026-12-29.md) | CLOSED — 404; was NYC/Remote |
 | 521 | 2026-12-17 | Tessera Labs | Sr Technical PM (Enterprise Modernization & AI Delivery) | 3.8/5 | Evaluada | ❌ | [521](reports/521-tessera-labs-sr-tpm-enterprise-modernization-2026-12-17.md) | PRIMARY — Remote US; $170-250K; 4+3 CS; SAP gap bridgeable via Sanofi; APPLY |
 | 523 | 2026-12-17 | Anthropic | Technical Program Manager, Life Sciences | 3.7/5 | Evaluada | ❌ | [523](reports/523-anthropic-tpm-life-sciences-2026-12-17.md) | SECONDARY — Cross-org LSVP expansion, CS-1/CS-5 strong, Sanofi pharma overlap. $290K-$365K NYC hybrid. |
 | 524 | 2026-12-17 | Anthropic | TPM, Life Sciences Research (Genetic Medicine) | 2.5/5 | Evaluada | ❌ | [524](reports/524-anthropic-tpm-life-sciences-research-2026-12-17.md) | REJECTED — Requires drug development/molecular biology expertise. Domain mismatch despite PM mechanics overlap. |
