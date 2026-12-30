@@ -5,6 +5,13 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
+<!-- Scan 2026-12-30: 12 search queries + 35 tracked companies (subset scanned due to holiday period saturation). 13-day gap since last scan (2026-12-17). 18 new URLs logged to scan-history (1093 total). 3 genuinely new pipeline-worthy URLs added and evaluated. Anthropic was again the standout: 2 new NYC-eligible TPMs (Billing, Enterprise Readiness) not in prior scans. Citi 1 genuinely new posting (Senior PM C13, posted Dec 28, closing Jan 11). All other tracked companies fully saturated or returning known/closed postings. Goldman Sachs roles likely stale (mid-2026 dates). Cognizant 2 new URLs but 404. CoreWeave TPM postings confirmed closed/removed. MetLife/EY results stale or aggregator-only. JPMorgan no new direct postings. Palantir no new IDs. ServiceNow no new finds beyond Dec 17. -->
+
+<!-- Scan 2026-12-30: 3 URLs evaluated in batch mode. All processed. -->
+https://job-boards.greenhouse.io/anthropic/jobs/5406817008  Anthropic | TPM Billing (3.3/5) [SECONDARY] - PREPARE ONLY. CS-1/5/7 engaged; billing domain gap material. NYC hybrid 25%; $290-365K.
+https://job-boards.greenhouse.io/anthropic/jobs/5413314008  Anthropic | TPM Enterprise Readiness (3.5/5) [SECONDARY] - PREPARE ONLY — strongest Anthropic fit this batch. CS-7 compliance bullseye (SOC2/ISO/HIPAA/FedRAMP). NYC hybrid 25%; $365-435K.
+https://jobs.citi.com/job/-/senior-project-manager-c13-hybrid/287/104735293552  Citi | Senior PM C13 NYC (3.1/5) [SECONDARY] - PREPARE ONLY low priority. CS-1/5/7 governance fit; CS-2 absent. NYC hybrid; $129-194K. Closes Jan 11 2027.
+
 <!-- Scan 2026-12-17: 12 search queries + 35 tracked companies. 6-day gap since last scan (2026-12-11). 40 new URLs logged to scan-history (1074 total). 12 genuinely new pipeline-worthy URLs added. Anthropic was the standout source: 15 new NYC-eligible role IDs including 9 TPMs and 3 PMs. ServiceNow 2 new (1 Dublin=deal-breaker). J&J 1 fresh posting (r-115107, Dec 11). Cognizant 1 fresh (MES, Dec 8). PwC Engineering Manager TPM new find. Financial services fully saturated (Citi 0 new, GS unverifiable, JPMorgan aggregator-only). MetLife Director Agile Portfolio 404, RTE Data removed. All Accenture finds were mid-level or past-deadline. Search queries remain fully saturated. OpenAI all SF-only. CoreWeave aggregator-sourced, unverified. -->
 
 <!-- Scan 2026-12-17: 12 URLs evaluated in batch mode. All processed. -->
