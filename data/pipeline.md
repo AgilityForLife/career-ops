@@ -9,6 +9,15 @@ Format: one URL per line, optionally with a note after a space.
 
 <!-- Scan 2026-12-17: 12 URLs evaluated in batch mode. All processed. -->
 
+<!-- Scan 2026-12-31: 12 search queries + 35 tracked companies. 14-day gap since last scan (2026-12-17). Most portals remain saturated. ServiceNow/UHG/J&J prior finds all closed or already tracked. 5 genuinely new pipeline URLs from Citi (3 fresh postings Dec 14-17), J&J (1 Newark), Accenture (1 NYC). Dice contract listings also new but aggregator-sourced. IBM/Microsoft/Google/Amazon/OpenAI/Palantir/Booz Allen/Leidos/SAIC all returned aggregator-only or out-of-geo results. EY/Cognizant/AECOM prior finds already in scan-history. -->
+
+<!-- Scan 2026-12-31: 5 URLs evaluated in batch mode. 3 closed (404), 2 active but rejected (Citi 2.8/5 waterfall PM, Accenture 1.8/5 procurement domain). 0 strong fits this scan. -->
+<!-- CLOSED: Citi VP Tech BA/PM JC 104609907136 — 404 -->
+<!-- CLOSED: Citi Program Sr Group Mgr NYC 104651828640 — 404 -->
+<!-- CLOSED: J&J Strategic Project Planning Sr Mgr r-110303 — 404 -->
+<!-- EVALUATED: Citi Sr PM C13 NYC 104735293552 → #535 (2.8/5 REJECTED) -->
+<!-- EVALUATED: Accenture Digital Experience Lead R00380687 → #536 (1.8/5 REJECTED) -->
+
 <!-- Scan 2026-12-11: 12 search queries + 35 tracked companies. 15-day gap since last scan (2026-11-26). 10 genuinely new pipeline URLs added from ~80+ raw WebSearch results. Most portals remain saturated. Key new finds: Citi PM Lead NYC (posted Dec 8 — genuinely fresh), ServiceNow new Staff TPM req, 2 EY Hoboken AI-adjacent roles, Tessera Labs Sr TPM Enterprise Modernization (title near-perfect match), 3E Technical PM AI East Coast, Megazone Cloud Sr PM. Anthropic 2 new unidentified Greenhouse IDs (5123849008, 5114705008). J&J Finance RTE r-072301 (may overlap known r-092471 pipeline entry). Deloitte AI Technical Project Lead SFL Scientific new req. Stale/location-filtered: Contentful (deadline Feb 2026), Energy Solutions (581d old), CivicActions (expired Apr 2026), Vonage (Poland), Blockstream/Wpromote/Theorem/CompassX/CGS Federal filtered on domain/Tier-4/travel. -->
 
 <!-- Scan 2026-12-11: ALL PROCESSED 2026-12-17. Results: Citi PM Lead NYC #518 (2.8/5 REJECTED), ServiceNow Staff TPM CLOSED 404, EY NextGen AI CLOSED, EY Supply Chain AI CLOSED, EY WAM Tech CLOSED, J&J Finance RTE #519 (3.2/5), Deloitte AI TPL #520 (3.5/5), Tessera Labs Sr TPM #521 (3.8/5 PRIMARY), 3E Technical PM CLOSED 404, Megazone Cloud #522 (2.6/5 REJECTED). -->

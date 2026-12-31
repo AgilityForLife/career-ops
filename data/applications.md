@@ -2,6 +2,8 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 536 | 2026-12-31 | Accenture | Digital Experience Lead NYC | 1.8/5 | Evaluada | ❌ | [536](reports/536-accenture-digital-experience-lead-2026-12-31.md) | REJECTED — Procurement domain expert role, requires 10yr Source-to-Pay exp. Fatal domain mismatch. |
+| 537 | 2026-12-31 | Citi | Senior Project Manager C13 NYC | 2.8/5 | Evaluada | ❌ | [535](reports/535-citi-senior-pm-c13-nyc-2026-12-31.md) | REJECTED — Traditional waterfall PM, no Agile/cloud, requires FS domain exp. $129-194K NYC hybrid. |
 | 521 | 2026-12-17 | Tessera Labs | Sr Technical PM (Enterprise Modernization & AI Delivery) | 3.8/5 | Evaluada | ❌ | [521](reports/521-tessera-labs-sr-tpm-enterprise-modernization-2026-12-17.md) | PRIMARY — Remote US; $170-250K; 4+3 CS; SAP gap bridgeable via Sanofi; APPLY |
 | 523 | 2026-12-17 | Anthropic | Technical Program Manager, Life Sciences | 3.7/5 | Evaluada | ❌ | [523](reports/523-anthropic-tpm-life-sciences-2026-12-17.md) | SECONDARY — Cross-org LSVP expansion, CS-1/CS-5 strong, Sanofi pharma overlap. $290K-$365K NYC hybrid. |
 | 524 | 2026-12-17 | Anthropic | TPM, Life Sciences Research (Genetic Medicine) | 2.5/5 | Evaluada | ❌ | [524](reports/524-anthropic-tpm-life-sciences-research-2026-12-17.md) | REJECTED — Requires drug development/molecular biology expertise. Domain mismatch despite PM mechanics overlap. |
