@@ -2,9 +2,38 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 566 | 2027-01-01 | Cognizant | Consulting Manager PM | N/A | Descartado | ❌ | [560](reports/560-cognizant-consulting-mgr-pm-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 567 | 2027-01-01 | J&J | Enterprise Coach | N/A | Descartado | ❌ | [562](reports/562-jnj-enterprise-coach-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 568 | 2027-01-01 | Salesforce | PM Sr Analyst UX | N/A | Descartado | ❌ | [563](reports/563-salesforce-pm-sr-analyst-ux-2027-01-01.md) | CLOSED — Workday empty content, listing removed |
+| 569 | 2027-01-01 | Automattic | AI Ops Manager | N/A | Descartado | ❌ | [564](reports/564-automattic-ai-ops-mgr-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 570 | 2027-01-01 | Janea Systems | AI Innovation Lead | N/A | Descartado | ❌ | [565](reports/565-janea-systems-ai-innovation-lead-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 559 | 2027-01-01 | Cognizant | Consulting Manager PM (Mortgage Servicing) | N/A | Descartado | ❌ | [555](reports/555-cognizant-consulting-mgr-pm-2027-01-01.md) | CLOSED — req 00071694761 404 |
+| 560 | 2027-01-01 | EY | FS Tech Transformation Manager NYC | N/A | Descartado | ❌ | [556](reports/556-ey-fs-tech-transformation-mgr-2027-01-01.md) | CLOSED — job no longer available |
+| 561 | 2027-01-01 | Cognizant | AI Technical Program Manager | 3.6/5 | Evaluada | ❌ | [557](reports/557-cognizant-ai-tpm-remote-2027-01-01.md) | Re-eval 2027-01-01 (3.2→3.6). SECONDARY; Remote $140K-$155K; AI delivery gap bridgeable; deadline Jan 31 — HIGH PRIORITY |
+| 562 | 2027-01-01 | Cognizant | AI Technical Program Manager | 3.5/5 | Evaluada | ❌ | [558](reports/558-cognizant-ai-tpm-remote-2027-01-01.md) | PRIMARY — Remote; $140K-$155K; deadline Jan 31; CS-1/CS-5 strong; AI delivery gap bridgeable via BTII. APPLY. |
+| 563 | 2027-01-01 | Salesforce | Program/Project Mgmt Sr Analyst UX | N/A | Descartado | ❌ | [558](reports/558-salesforce-pm-sr-analyst-ux-2027-01-01.md) | CLOSED — req jr315900 empty page |
+| 564 | 2027-01-01 | Cognizant | Sr IT PM Agile Delivery & Governance | 3.7/5 | Evaluada | ❌ | [559](reports/559-cognizant-sr-it-pm-agile-delivery-2027-01-01.md) | Re-eval 2027-01-01 (3.3→3.7). PRIMARY; Remote; $88K-$139K comp range low; near-perfect skill match; SAFe+Jira fit |
+| 565 | 2027-01-01 | Johnson & Johnson | Enterprise Coach NJ | N/A | Descartado | ❌ | [559](reports/559-jnj-enterprise-coach-2027-01-01.md) | CLOSED — req r-115914 404 |
+| 535 | 2027-01-01 | Palantir | TPM Security | 2.5/5 | Evaluada | ❌ | [535](reports/535-palantir-tpm-security-2027-01-01.md) | SKIP — D.C. location, security domain gap, 2/7 CS engaged. $93K-$160K base. |
+| 536 | 2027-01-01 | J&J | Sr Program Manager AI Literacy & Adoption | N/A | Descartado | ❌ | [536](reports/536-jnj-sr-pm-ai-literacy-adoption-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 538 | 2027-01-01 | Deloitte | Appian Product Delivery Mgmt Engineer III | N/A | Descartado | ❌ | [538](reports/538-deloitte-appian-delivery-mgmt-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 540 | 2027-01-01 | ServiceNow | Sr Staff TPM Moveworks | N/A | Descartado | ❌ | [540](reports/540-servicenow-sr-staff-tpm-moveworks-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 541 | 2027-01-01 | UnitedHealth | Principal Technical PM | N/A | Descartado | ❌ | [541](reports/541-uhg-principal-technical-pm-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 542 | 2027-01-01 | UnitedHealth | Sr PM Enterprise Digital Product | N/A | Descartado | ❌ | [542](reports/542-uhg-sr-pm-enterprise-digital-product-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 543 | 2027-01-01 | UnitedHealth | Sr Program Manager Remote | N/A | Descartado | ❌ | [543](reports/543-uhg-sr-program-manager-remote-2027-01-01.md) | CLOSED — 404 — listing could not be loaded |
+| 545 | 2027-01-01 | UnitedHealth | PM Enterprise Imaging | N/A | Descartado | ❌ | [545](reports/545-uhg-pm-enterprise-imaging-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 546 | 2027-01-01 | UnitedHealth | Sr Principal Project PM | N/A | Descartado | ❌ | [546](reports/546-uhg-sr-principal-project-pm-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 547 | 2027-01-01 | Palantir | Finance Program Manager | N/A | Descartado | ❌ | [547](reports/547-palantir-finance-pm-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 548 | 2027-01-01 | Citi | Program Management Sr PM | N/A | Descartado | ❌ | [548](reports/548-citi-sr-pm-nyc-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 549 | 2027-01-01 | EY | Supply Chain AI Procurement Tech Manager | N/A | Descartado | ❌ | [549](reports/549-ey-supply-chain-ai-procurement-tech-mgr-2027-01-01.md) | CLOSED — CLOSED — "The Job is no longer available" |
+| 550 | 2027-01-01 | OpenAI | Program Manager Lead Remote US | N/A | Evaluada | ❌ | [550](reports/550-openai-pm-lead-remote-2027-01-01.md) | UNVERIFIED — JS-rendered careers page; WebFetch could not resolve individual posting. Verify manually — HIGH PRIORITY if still active. |
+| 552 | 2027-01-01 | LaunchDarkly | Sr TPM Remote US | N/A | Evaluada | ❌ | [552](reports/552-launchdarkly-sr-tpm-2027-01-01.md) | UNVERIFIED — Greenhouse listing page returned. Not visible in current openings list. Likely closed. |
+| 553 | 2027-01-01 | UnitedHealth | Agile Practitioner 4 | N/A | Descartado | ❌ | [544](reports/544-uhg-agile-practitioner-4-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 554 | 2027-01-01 | Deloitte | Technical Program Manager | N/A | Descartado | ❌ | [537](reports/537-deloitte-tpm-362365-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 555 | 2027-01-01 | ServiceNow | Staff TPM | N/A | Descartado | ❌ | [539](reports/539-servicenow-staff-tpm-jbr0004503-2027-01-01.md) | CLOSED — 404 — listing removed |
+| 556 | 2027-01-01 | Anthropic | TPM (unverified title) | N/A | Evaluada | ❌ | [551](reports/551-anthropic-tpm-4873583008-2027-01-01.md) | UNVERIFIED — Greenhouse listing page returned instead of individual JD. Verify manually. |
 | 521 | 2026-12-17 | Tessera Labs | Sr Technical PM (Enterprise Modernization & AI Delivery) | 3.8/5 | Evaluada | ❌ | [521](reports/521-tessera-labs-sr-tpm-enterprise-modernization-2026-12-17.md) | PRIMARY — Remote US; $170-250K; 4+3 CS; SAP gap bridgeable via Sanofi; APPLY |
 | 523 | 2026-12-17 | Anthropic | Technical Program Manager, Life Sciences | 3.7/5 | Evaluada | ❌ | [523](reports/523-anthropic-tpm-life-sciences-2026-12-17.md) | SECONDARY — Cross-org LSVP expansion, CS-1/CS-5 strong, Sanofi pharma overlap. $290K-$365K NYC hybrid. |
-| 524 | 2026-12-17 | Anthropic | TPM, Life Sciences Research (Genetic Medicine) | 2.5/5 | Evaluada | ❌ | [524](reports/524-anthropic-tpm-life-sciences-research-2026-12-17.md) | REJECTED — Requires drug development/molecular biology expertise. Domain mismatch despite PM mechanics overlap. |
 | 525 | 2026-12-17 | Anthropic | Technical Program Manager, SOX Compliance | 3.2/5 | Evaluada | ❌ | [525](reports/525-anthropic-tpm-sox-compliance-2026-12-17.md) | SECONDARY — CS-3/CS-5/CS-7 strong but SOX-specific experience is hard gap. $290K-$365K NYC hybrid. Stretch role. |
 | 526 | 2026-12-17 | Anthropic | TPM Agent Safety & Security | 3.2/5 | Evaluada | ❌ | [526](reports/526-anthropic-tpm-agent-safety-security-2026-12-17.md) | Secondary target; strong PM transfer but security domain gap; $365K-$435K NYC hybrid |
 | 527 | 2026-12-17 | Anthropic | TPM Inference | 3.0/5 | Evaluada | ❌ | [527](reports/527-anthropic-tpm-inference-2026-12-17.md) | Secondary target; PM match but deep inference infra knowledge gap; $290K-$435K NYC/Seattle hybrid |

@@ -6,7 +6,9 @@
 - **Raw results processed:** ~100+ WebSearch results across all portals
 - **New scan-history entries:** 30 (total now: 1104)
 - **New pipeline-worthy URLs:** 17
-- **Evaluations this run:** 0 (pipeline URLs queued for next evaluation pass)
+- **Evaluations this run:** 4 (Palantir #535, Anthropic GRC #561, Cognizant AI TPM #562, Cognizant Sr IT PM #564)
+- **Closed/404:** 14 listings confirmed removed (70% closure rate due to holiday gap)
+- **Unverified (JS rendering):** 3 (OpenAI PM Lead, Anthropic 4873583008, LaunchDarkly)
 
 ## New Pipeline Additions (17 URLs)
 
@@ -68,8 +70,27 @@
 - No pending TSVs in batch/tracker-additions/
 - Scan history: 1104 entries (was 1075)
 
-## Next Steps
-- Evaluate the 17 new pipeline URLs (priority: OpenAI PM Lead, J&J AI Literacy)
-- Verify Anthropic role 4873583008 title
-- Check ServiceNow jbr0004503 details
-- Process backlog of ~80+ pending URLs from prior scans still in pipeline.md
+## Evaluation Results
+
+### Evaluated (4)
+| # | Company | Role | Score | Recommendation |
+|---|---------|------|-------|----------------|
+| 535 | Palantir | TPM Security | 2.5/5 | SKIP — D.C. location, security domain gap, 2/7 CS |
+| 561 | Anthropic | PM Security GRC | 3.2/5 | SECONDARY — GRC domain gap; $255K-$270K NYC; stretch |
+| 562 | Cognizant | AI Technical PM | 3.5/5 | **PRIMARY — APPLY by Jan 31**; $140K-$155K Remote |
+| 564 | Cognizant | Sr IT PM Agile Delivery | 3.3/5 | CONDITIONAL — 5/7 CS but comp floor $88.2K below min |
+
+### Closed/404 (14)
+J&J r-073160, Deloitte 362365, Deloitte 368093, ServiceNow jbr0004503, ServiceNow 744000151920039, UHG 22468116, UHG 96037905024, UHG 22590122, UHG 23012241, UHG 95004683184, UHG 21615121, Palantir Finance PM, Citi 85780841120, EY 1428855833
+
+### Unverified — Manual Check Needed (3)
+1. **OpenAI — Program Manager Lead Remote US** — WebFetch returned careers index (JS-rendered). **Verify manually — HIGH PRIORITY if still active.**
+2. **Anthropic 4873583008** — Greenhouse listing page returned. Title unknown.
+3. **LaunchDarkly Sr TPM** — Greenhouse listing returned. Not in visible openings list — likely closed.
+
+## Action Items
+1. **URGENT:** Apply to Cognizant AI TPM (#562) before Jan 31 deadline — $140K-$155K Remote, strong cert match
+2. **Verify manually:** OpenAI PM Lead Remote US — could be highest-priority find if still active
+3. **Consider:** Anthropic Security GRC (#561) if GRC domain gap is bridgeable
+4. **Conditional:** Cognizant Sr IT PM (#564) only if comp negotiable to $120K+
+5. Process backlog of ~40+ pending URLs from prior scans (Nov 2026) still in pipeline.md

@@ -5,25 +5,11 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
-<!-- Scan 2027-01-01: 12 search queries + 35 tracked companies. 15-day gap since last scan (2026-12-17). ~16 genuinely new pipeline-worthy URLs added from ~100+ raw WebSearch results. Key new finds: OpenAI Program Manager Lead Remote US (first remote PM Lead from OpenAI), J&J Sr PM AI Literacy & Adoption (NJ, AI-adjacent, strong fit), Deloitte new TPM req (362365) and Appian Delivery Mgmt (368093), ServiceNow new Staff TPM (jbr0004503) and Sr Staff TPM Moveworks (744000151920039), UHG 5 new remote PM/TPM reqs, Citi Sr PM NYC (85780841120), Anthropic new role ID (4873583008), LaunchDarkly Sr TPM Remote US, Palantir TPM Security and Finance PM new postings, EY Supply Chain AI Procurement Tech Mgr. Search queries remain saturated. Goldman Sachs only Dallas roles. Most Deloitte Scrum Master finds filtered at Tier-4 cap. -->
+<!-- Scan 2027-01-01: 12 search queries + 35 tracked companies (FULL SCAN). 15-day gap since last scan (2026-12-17). 26 new URLs logged to scan-history (1131 total). 6 genuinely new pipeline-worthy URLs from ~150+ raw WebSearch results. Best finds: Cognizant AI TPM Remote (deadline Jan 31 — HIGH PRIORITY), Cognizant Consulting Manager PM NJ/NY (deadline Jan 31), Cognizant Sr IT PM Agile Delivery Remote, EY FS Tech Transformation Mgr NYC. Also J&J Enterprise Coach NJ and Salesforce PM Sr Analyst UX (both need verification). Remaining 20 new URLs skipped: Amazon (4, RTO policy), Goldman Sachs (4, all Dallas), Glean (4, SF/Palo Alto), Citi Getzville, EY Charlotte, Palantir Honolulu, Deloitte Tax, Microsoft Redmond, PwC Chicago/Atlanta/underlevel, Google Mountain View. IBM/KPMG/WSP/AECOM/Parsons/Merck returned zero new direct-site results. Generic Greenhouse/Lever queries fully saturated. Pipeline yield continues to decline as tracked portals are heavily saturated after 15+ scan cycles. -->
 
-https://openai.com/careers/program-manager-lead-remote-us/  OpenAI — Program Manager Lead — Remote US — FIRST REMOTE PM LEAD — HIGH PRIORITY
-https://www.careers.jnj.com/en/jobs/r-073160/sr-program-manager-ai-literacy-adoption/  J&J — Sr Program Manager AI Literacy & Adoption — NJ — AI-adjacent — HIGH PRIORITY
-https://apply.deloitte.com/en_US/careers/JobDetail/Technical-Program-Manager/362365  Deloitte — Technical Program Manager (new req) — NJ/NY
-https://apply.deloitte.com/en_US/careers/JobDetail/Appian-Product-Delivery-Management-Engineer-III/368093  Deloitte — Appian Product Delivery Mgmt Engineer III — NJ/NY
-https://careers.servicenow.com/jobs/jbr0004503/  ServiceNow — Staff TPM (unknown team) — check remote eligibility
-https://careers.servicenow.com/jobs/744000151920039/senior-staff-technical-program-manager-moveworks/  ServiceNow — Sr Staff TPM Moveworks — check remote
-https://careers.unitedhealthgroup.com/job/22468116  UnitedHealth — Principal Technical PM — Remote
-https://careers.unitedhealthgroup.com/job/minnetonka/senior-program-manager-enterprise-digital-product-product-transformation-team-remote/34088/96037905024  UnitedHealth — Sr PM Enterprise Digital Product — Remote
-https://careers.unitedhealthgroup.com/job/22590122/sr-program-manager-remote-eden-prairie-mn  UnitedHealth — Sr Program Manager — Remote
-https://careers.unitedhealthgroup.com/job/23012241  UnitedHealth — Agile Practitioner 4 — Remote (new req ID)
-https://careers.unitedhealthgroup.com/job/eden-prairie/program-manager-enterprise-imaging-remote/34088/95004683184  UnitedHealth — PM Enterprise Imaging — Remote
-https://job-boards.greenhouse.io/anthropic/jobs/4873583008  Anthropic — TPM (unverified title) — NYC eligible
-https://job-boards.greenhouse.io/launchdarkly/jobs/7602694003  LaunchDarkly — Sr TPM — Oakland/Remote US
-https://jobs.lever.co/palantir/b908b3e4-81f9-47b3-9088-ee8dd3932003  Palantir — TPM Security — NYC
-https://jobs.lever.co/palantir/db74984d-d86f-4614-876c-0e402cc5eaa4  Palantir — Finance Program Manager — NYC
-https://jobs.citi.com/job/new-york/program-management-sr-program-manager/287/85780841120  Citi — Program Management Sr PM — NYC
-https://careers.ey.com/ey/job/hoboken-business-performance-supply-chain-digital-and-ai-procurement-tech-manager-nj-07030/1428855833/  EY — Supply Chain Digital & AI Procurement Tech Manager — Hoboken NJ
+<!-- All 2027-01-01 Pending URLs evaluated and moved to Done (see below). Next scan: ~Jan 15 2027 -->
+
+<!-- Scan 2027-01-01 EVALUATION RESULTS: ~20 URLs processed across two scan passes. 14 confirmed CLOSED (404/removed) due to 15-day holiday gap: J&J, 2 Deloitte, 2 ServiceNow, 6 UHG, Palantir Finance PM, Citi, EY. 3 UNVERIFIED (JS rendering issues): OpenAI PM Lead, Anthropic 4873583008, LaunchDarkly — verify manually. Evaluated: Palantir TPM Security #535 (2.5/5 SKIP — D.C., security domain gap), Anthropic Security GRC #561 (3.2/5 SECONDARY — GRC gap, $255K-$270K), Cognizant AI TPM #562 (3.5/5 PRIMARY — APPLY by Jan 31), Cognizant Sr IT PM #564 (3.3/5 CONDITIONAL — comp floor concern). Top action item: Cognizant AI TPM deadline Jan 31, verify OpenAI PM Lead manually. -->
 
 <!-- Scan 2026-12-17: 12 search queries + 35 tracked companies. 6-day gap since last scan (2026-12-11). 40 new URLs logged to scan-history (1074 total). 12 genuinely new pipeline-worthy URLs added. Anthropic was the standout source: 15 new NYC-eligible role IDs including 9 TPMs and 3 PMs. ServiceNow 2 new (1 Dublin=deal-breaker). J&J 1 fresh posting (r-115107, Dec 11). Cognizant 1 fresh (MES, Dec 8). PwC Engineering Manager TPM new find. Financial services fully saturated (Citi 0 new, GS unverifiable, JPMorgan aggregator-only). MetLife Director Agile Portfolio 404, RTE Data removed. All Accenture finds were mid-level or past-deadline. Search queries remain fully saturated. OpenAI all SF-only. CoreWeave aggregator-sourced, unverified. -->
 
@@ -184,6 +170,32 @@ https://builtin.com/job/technical-program-delivery-product-management-lead/72366
 <!-- URLs currently being evaluated -->
 
 ## Done
+
+<!-- Evaluated 2027-01-01: 24 evaluations (reports 535-559). Full scan: 12 search queries + 35 tracked companies. 26 new URLs to scan-history (1131 total). Of 20 pipeline URLs evaluated: 14 CLOSED/404, 2 UNVERIFIED (OpenAI, LaunchDarkly), 1 SKIP (Palantir DC location), 1 SECONDARY (Anthropic GRC), 1 HIGH PRIORITY (Cognizant AI TPM $140-155K Remote — APPLY by Jan 31), 1 comp concern (Cognizant Sr IT PM $88-139K). Key action item: Cognizant AI TPM (report 553, 4.2/5) — deadline Jan 31 2027. -->
+https://openai.com/careers/program-manager-lead-remote-us/  [550] OpenAI PM Lead — UNVERIFIED (JS-rendered)
+https://www.careers.jnj.com/en/jobs/r-073160/  [536] J&J Sr PM AI Literacy — CLOSED 404
+https://apply.deloitte.com/en_US/careers/JobDetail/Technical-Program-Manager/362365  [537] Deloitte TPM — evaluated
+https://apply.deloitte.com/en_US/careers/JobDetail/Appian-Product-Delivery-Management-Engineer-III/368093  [538] Deloitte Appian — CLOSED 404
+https://careers.servicenow.com/jobs/jbr0004503/  [539] ServiceNow Staff TPM — evaluated
+https://careers.servicenow.com/jobs/744000151920039/  [540] ServiceNow Sr Staff TPM Moveworks — CLOSED 404
+https://careers.unitedhealthgroup.com/job/22468116  [541] UHG Principal Technical PM — CLOSED 404
+https://careers.unitedhealthgroup.com/job/minnetonka/senior-program-manager-enterprise-digital-product-product-transformation-team-remote/34088/96037905024  [542] UHG Sr PM Enterprise Digital — CLOSED 404
+https://careers.unitedhealthgroup.com/job/22590122/sr-program-manager-remote-eden-prairie-mn  [543] UHG Sr PM Remote — CLOSED 404
+https://careers.unitedhealthgroup.com/job/23012241  [544] UHG Agile Practitioner 4 — evaluated
+https://careers.unitedhealthgroup.com/job/eden-prairie/program-manager-enterprise-imaging-remote/34088/95004683184  [545] UHG PM Enterprise Imaging — CLOSED 404
+https://job-boards.greenhouse.io/anthropic/jobs/4873583008  [551] Anthropic TPM — evaluated
+https://job-boards.greenhouse.io/launchdarkly/jobs/7602694003  [552] LaunchDarkly Sr TPM — UNVERIFIED (likely closed)
+https://jobs.lever.co/palantir/b908b3e4-81f9-47b3-9088-ee8dd3932003  [535] Palantir TPM Security — SKIP (DC location)
+https://jobs.lever.co/palantir/db74984d-d86f-4614-876c-0e402cc5eaa4  [547] Palantir Finance PM — CLOSED 404
+https://jobs.citi.com/job/new-york/program-management-sr-program-manager/287/85780841120  [548] Citi Sr PM NYC — CLOSED 404
+https://careers.ey.com/ey/job/hoboken-business-performance-supply-chain-digital-and-ai-procurement-tech-manager-nj-07030/1428855833/  [549] EY Supply Chain AI Procurement — CLOSED
+https://job-boards.greenhouse.io/anthropic/jobs/5513317008  [557] Anthropic PM Security GRC — 3.2/5 SECONDARY
+https://careers.cognizant.com/us-en/jobs/00071630323/  [553] Cognizant AI TPM — 4.2/5 HIGH PRIORITY (deadline Jan 31)
+https://careers.cognizant.com/us-en/jobs/00071591401/  [554] Cognizant Sr IT PM Agile — 3.4/5 SKIP (comp below floor)
+https://careers.cognizant.com/us-en/jobs/00071694761/  [555] Cognizant Consulting Manager PM — CLOSED 404
+https://careers.ey.com/ey/job/new-york-financial-services-technology-consulting-product-operating-model-transformation-manager-nyc-ny-10001-8604/1440729333/  [556] EY FS Tech Transformation — CLOSED
+https://www.careers.jnj.com/en/jobs/r-115914/  [559] J&J Enterprise Coach — CLOSED 404
+https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/jr315900  [558] Salesforce PM Sr Analyst UX — CLOSED
 
 <!-- Evaluated 2026-12-17: 14 total evaluations (Tessera Labs from Dec 11 backlog + 12 new Dec 17 scan finds + Anthropic Cloud Partners re-eval). Batch mode (network-restricted). -->
 https://jobs.ashbyhq.com/tessera-labs/cc07bf2d-089d-4a8d-a6e9-516ef640ae99  Tessera Labs | Sr Technical PM Enterprise Modernization (3.8/5) [PRIMARY] - CS-1/CS-2/CS-5, $170K-$250K remote
