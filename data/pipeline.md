@@ -9,7 +9,9 @@ Format: one URL per line, optionally with a note after a space.
 
 <!-- All 2027-01-01 Pending URLs evaluated and moved to Done (see below). Next scan: ~Jan 15 2027 -->
 
-<!-- Scan 2027-01-01 EVALUATION RESULTS: ~20 URLs processed across two scan passes. 14 confirmed CLOSED (404/removed) due to 15-day holiday gap: J&J, 2 Deloitte, 2 ServiceNow, 6 UHG, Palantir Finance PM, Citi, EY. 3 UNVERIFIED (JS rendering issues): OpenAI PM Lead, Anthropic 4873583008, LaunchDarkly — verify manually. Evaluated: Palantir TPM Security #535 (2.5/5 SKIP — D.C., security domain gap), Anthropic Security GRC #561 (3.2/5 SECONDARY — GRC gap, $255K-$270K), Cognizant AI TPM #562 (3.5/5 PRIMARY — APPLY by Jan 31), Cognizant Sr IT PM #564 (3.3/5 CONDITIONAL — comp floor concern). Top action item: Cognizant AI TPM deadline Jan 31, verify OpenAI PM Lead manually. -->
+<!-- Scan 2027-01-01 EVALUATION RESULTS (PASS 1): ~20 URLs processed. 14 confirmed CLOSED (404/removed) due to 15-day holiday gap: J&J, 2 Deloitte, 2 ServiceNow, 6 UHG, Palantir Finance PM, Citi, EY. 3 UNVERIFIED (JS rendering issues): OpenAI PM Lead, Anthropic 4873583008, LaunchDarkly — verify manually. Evaluated: Palantir TPM Security #535 (2.5/5 SKIP — D.C., security domain gap). -->
+
+<!-- Scan 2027-01-01 EVALUATION RESULTS (PASS 2): Remaining pipeline entries. Cognizant AI TPM #557 (3.6/5 SECONDARY — APPLY by Jan 31, Remote $140K-$155K), Anthropic PM Security GRC #558 (2.8/5 SKIP — $255K-$270K but GRC domain gap), Cognizant Sr IT PM #559 (3.7/5 PRIMARY — Remote, comp floor concern $88K-$139K). CLOSED: Cognizant Consulting Manager PM #560 (404), EY FS Tech Transformation #561 (closed), J&J Enterprise Coach #562 (404), Salesforce PM Sr Analyst #563 (empty), Automattic AI Ops #564 (404), Janea Systems #565 (404), Softrams #566 (404), Altarum #567 (404). Top action: Cognizant AI TPM deadline Jan 31, Cognizant Sr IT PM strong match but negotiate comp. -->
 
 <!-- Scan 2026-12-17: 12 search queries + 35 tracked companies. 6-day gap since last scan (2026-12-11). 40 new URLs logged to scan-history (1074 total). 12 genuinely new pipeline-worthy URLs added. Anthropic was the standout source: 15 new NYC-eligible role IDs including 9 TPMs and 3 PMs. ServiceNow 2 new (1 Dublin=deal-breaker). J&J 1 fresh posting (r-115107, Dec 11). Cognizant 1 fresh (MES, Dec 8). PwC Engineering Manager TPM new find. Financial services fully saturated (Citi 0 new, GS unverifiable, JPMorgan aggregator-only). MetLife Director Agile Portfolio 404, RTE Data removed. All Accenture finds were mid-level or past-deadline. Search queries remain fully saturated. OpenAI all SF-only. CoreWeave aggregator-sourced, unverified. -->
 
@@ -23,10 +25,7 @@ Format: one URL per line, optionally with a note after a space.
 
 <!-- Scan 2026-11-20 (pass 2): 32 tracked companies, 12 search queries. 12 new URLs added (4 prior + 8 new). Scan mostly saturated — incremental new findings from ServiceNow, Deloitte, Citi. -->
 
-https://job-boards.greenhouse.io/automatticcareers/jobs/7558661  Automattic — AI Ops Manager — NYC Onsite
-https://job-boards.greenhouse.io/janeasystems/jobs/5489579004  Janea Systems — AI Innovation Lead — Remote
-https://jobs.lever.co/softrams/46ad45c0-ea94-4eb8-8358-a1abf587f2d4  Softrams — Sr. Program Manager — Federal/Remote
-https://jobs.lever.co/altarum/278b0ddc-67ab-4d94-8114-415c6f68bb18  Altarum — Agile PM / Portfolio Delivery Lead — Remote
+<!-- Processed 2027-01-01: Automattic AI Ops #564 (404), Janea Systems AI Innovation Lead #565 (404), Softrams Sr PM Federal #566 (404), Altarum Agile PM #567 (404) — all confirmed closed -->
 https://careers.servicenow.com/jobs/744000138884916/staff-technical-program-manager/  ServiceNow — Staff TPM — Remote/Flexible
 https://careers.servicenow.com/jobs/744000130081989/senior-staff-technical-program-manager/  ServiceNow — Sr Staff TPM (2nd req) — Remote/Flexible
 https://careers.servicenow.com/jobs/744000137206440/director-technical-program-management/  ServiceNow — Director TPM — Remote/Flexible

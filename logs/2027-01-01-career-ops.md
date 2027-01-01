@@ -1,96 +1,98 @@
 # Career-Ops Daily Pipeline — 2027-01-01
 
-## Summary
-- **Scan type:** Full portal scan (12 search queries + 35 tracked companies)
-- **Gap since last scan:** 15 days (last: 2026-12-17)
-- **Raw results processed:** ~100+ WebSearch results across all portals
-- **New scan-history entries:** 30 (total now: 1104)
-- **New pipeline-worthy URLs:** 17
-- **Evaluations this run:** 4 (Palantir #535, Anthropic GRC #561, Cognizant AI TPM #562, Cognizant Sr IT PM #564)
-- **Closed/404:** 14 listings confirmed removed (70% closure rate due to holiday gap)
-- **Unverified (JS rendering):** 3 (OpenAI PM Lead, Anthropic 4873583008, LaunchDarkly)
+**Routine:** Career-Ops Daily Pipeline
+**Started:** 2027-01-01 ~05:06 UTC
+**Branch:** claude/magical-gauss-mr6bzi
 
-## New Pipeline Additions (17 URLs)
+---
 
-### HIGH PRIORITY
-1. **OpenAI — Program Manager Lead — Remote US** — First remote PM Lead posting from OpenAI. Strong CS-1/CS-5 fit.
-2. **J&J — Sr Program Manager AI Literacy & Adoption — NJ** — AI-adjacent, adoption framing maps directly to CS-6 positioning lock. Near-perfect archetype match.
+## Scan Summary
 
-### STANDARD PRIORITY
-3. **Deloitte — Technical Program Manager (req 362365)** — New req, NJ/NY eligible
-4. **Deloitte — Appian Product Delivery Mgmt Engineer III (req 368093)** — NJ/NY eligible
-5. **ServiceNow — Staff TPM (jbr0004503)** — Unknown team, check remote eligibility
-6. **ServiceNow — Sr Staff TPM Moveworks (744000151920039)** — Moveworks infrastructure portfolio
-7. **UnitedHealth — Principal Technical PM — Remote** (22468116)
-8. **UnitedHealth — Sr PM Enterprise Digital Product — Remote** (96037905024)
-9. **UnitedHealth — Sr Program Manager — Remote** (22590122)
-10. **UnitedHealth — Agile Practitioner 4 — Remote** (23012241) — New req ID
-11. **UnitedHealth — PM Enterprise Imaging — Remote** (95004683184)
-12. **UnitedHealth — Sr Principal Project PM — Remote** (21615121)
-13. **Anthropic — TPM (unverified title, 4873583008)** — NYC eligible
-14. **LaunchDarkly — Sr TPM — Oakland/Remote US**
-15. **Palantir — TPM Security — NYC** (new posting, different from prior b5362bc1)
-16. **Palantir — Finance Program Manager — NYC**
-17. **Citi — Program Management Sr PM — NYC** (85780841120)
+- **Portals scanned:** 35 tracked companies + 12 search queries (FULL SCAN)
+- **Gap since last scan:** 15 days (2026-12-17)
+- **New URLs logged to scan-history:** 27 (total now ~1132)
+- **New pipeline-worthy URLs:** 7 (from ~150+ raw WebSearch results)
+- **Pipeline saturation:** High — most portals heavily saturated after 15+ scan cycles
 
-### LOGGED BUT FILTERED
-- EY Supply Chain AI Procurement Tech Mgr — Hoboken (added to pipeline)
-- Deloitte Sr Scrum Master roles — skipped (Tier-4 coaching cap)
-- Deloitte Delivery Mgmt Engineer II — skipped (downlevel)
-- UHG generic Sr PM roles — skipped (probable duplicates)
-- UHG People Leader PM — skipped (management role, not IC)
-- UHG Program Ops Lead Irvine — skipped (location)
-- Citi Head of PM Wealth — skipped (overlevel)
-- Citi IT Business Lead Analyst — skipped (title mismatch)
-- EY Technology Deployment Analyst — skipped (title mismatch)
-- Goldman Sachs Dallas roles — skipped (location)
+### Key Scan Findings
+- **Cognizant:** 3 new roles — AI TPM Remote (HIGH PRIORITY, deadline Jan 31), Consulting Manager PM NJ/NY (deadline Jan 31, later 404), Sr IT PM Agile Delivery Remote
+- **EY:** FS Tech Transformation Manager NYC (later confirmed closed)
+- **J&J:** Enterprise Coach NJ (later confirmed 404)
+- **Salesforce:** PM Sr Analyst UX (later confirmed empty/closed)
+- **Anthropic:** PM Security GRC (5513317008) found on second scan pass — $255K-$270K NYC
 
-## Portal Status
-| Portal | Status | Notes |
-|--------|--------|-------|
-| Anthropic | Active | 1 new unverified role ID |
-| ServiceNow | Active | 2 new roles |
-| OpenAI | **NEW REMOTE** | First Remote US PM Lead posting |
-| Deloitte | Active | 2 new pipeline-worthy reqs |
-| EY | Active | 1 new Hoboken find |
-| J&J | Active | 1 strong AI-adjacent find |
-| UnitedHealth | Active | 5+ new remote PM/TPM reqs |
-| Citi | Active | 1 new NYC Sr PM |
-| Palantir | Active | 2 new NYC postings |
-| LaunchDarkly | New | First appearance in scan |
-| Goldman Sachs | Saturated | Only Dallas roles found |
-| Cognizant | Saturated | Known roles only |
-| Accenture | Saturated | Mid-level/past-deadline only |
-| MetLife | Closed | Prior finds all 404/removed |
-| Prudential | Closed | Prior finds all 404/closed |
-| CoreWeave | Saturated | No new verified postings |
+### Anthropic TPM Closures (Notable)
+Previously tracked Anthropic TPM roles no longer appearing in Greenhouse API:
+- 5256303008 (API Platform), 5251609008 (Apps Platform), 5251612008 (Databases), 4989788008 (Security), 5108695008 (Safeguards), 5416059008 (TPM Manager Infrastructure)
+- Likely filled or closed during holiday period.
 
-## Pipeline Integrity
-- `verify-pipeline.mjs`: 0 errors, 2 pre-existing warnings (known duplicate entries #514/#515, #108/#109)
-- No pending TSVs in batch/tracker-additions/
-- Scan history: 1104 entries (was 1075)
+---
 
-## Evaluation Results
+## Evaluation Summary
 
-### Evaluated (4)
-| # | Company | Role | Score | Recommendation |
-|---|---------|------|-------|----------------|
-| 535 | Palantir | TPM Security | 2.5/5 | SKIP — D.C. location, security domain gap, 2/7 CS |
-| 561 | Anthropic | PM Security GRC | 3.2/5 | SECONDARY — GRC domain gap; $255K-$270K NYC; stretch |
-| 562 | Cognizant | AI Technical PM | 3.5/5 | **PRIMARY — APPLY by Jan 31**; $140K-$155K Remote |
-| 564 | Cognizant | Sr IT PM Agile Delivery | 3.3/5 | CONDITIONAL — 5/7 CS but comp floor $88.2K below min |
+### Pass 1 (earlier session context)
+| # | Company | Role | Score | Status |
+|---|---------|------|-------|--------|
+| 535 | Palantir | TPM Security | 2.5/5 | SKIP — D.C., security domain gap |
+| 536 | J&J | Sr PM AI Literacy | N/A | CLOSED — 404 |
+| 537 | Deloitte | TPM | N/A | CLOSED — 404 |
+| 538 | Deloitte | Appian Delivery Mgmt | N/A | CLOSED — 404 |
+| 539 | ServiceNow | Staff TPM | N/A | CLOSED — 404 |
+| 540 | ServiceNow | Sr Staff TPM Moveworks | N/A | CLOSED — 404 |
+| 541 | UHG | Principal Technical PM | N/A | CLOSED — 404 |
+| 542 | UHG | Sr PM Enterprise Digital | N/A | CLOSED — 404 |
+| 543 | UHG | Sr PM Remote | N/A | CLOSED — 404 |
+| 544 | UHG | Agile Practitioner 4 | N/A | CLOSED — 404 |
+| 545 | UHG | PM Enterprise Imaging | N/A | CLOSED — 404 |
+| 546 | UHG | Sr Principal Project PM | N/A | CLOSED — 404 |
+| 547 | Palantir | Finance PM | N/A | CLOSED — 404 |
+| 548 | Citi | Sr PM NYC | N/A | CLOSED — 404 |
+| 549 | EY | Supply Chain AI Tech Mgr | N/A | CLOSED |
+| 550 | OpenAI | PM Lead Remote US | N/A | UNVERIFIED — JS-rendered |
+| 551 | Anthropic | TPM 4873583008 | N/A | UNVERIFIED |
+| 552 | LaunchDarkly | Sr TPM | N/A | UNVERIFIED |
 
-### Closed/404 (14)
-J&J r-073160, Deloitte 362365, Deloitte 368093, ServiceNow jbr0004503, ServiceNow 744000151920039, UHG 22468116, UHG 96037905024, UHG 22590122, UHG 23012241, UHG 95004683184, UHG 21615121, Palantir Finance PM, Citi 85780841120, EY 1428855833
+### Pass 2 (this context)
+| # | Company | Role | Score | Status |
+|---|---------|------|-------|--------|
+| 557 | Cognizant | AI Technical PM Remote | 3.6/5 | SECONDARY — APPLY by Jan 31 |
+| 558 | Anthropic | PM Security GRC | 2.8/5 | SKIP — GRC domain gap |
+| 559 | Cognizant | Sr IT PM Agile Delivery | 3.7/5 | PRIMARY — comp concern |
+| 560 | Cognizant | Consulting Manager PM | N/A | CLOSED — 404 |
+| 561 | EY | FS Tech Transformation Mgr | N/A | CLOSED |
+| 562 | J&J | Enterprise Coach | N/A | CLOSED — 404 |
+| 563 | Salesforce | PM Sr Analyst UX | N/A | CLOSED — empty |
+| 564 | Automattic | AI Ops Manager | N/A | CLOSED — 404 |
+| 565 | Janea Systems | AI Innovation Lead | N/A | CLOSED — 404 |
+| 566 | Softrams | Sr PM Federal | N/A | CLOSED — 404 |
+| 567 | Altarum | Agile PM | N/A | CLOSED — 404 |
 
-### Unverified — Manual Check Needed (3)
-1. **OpenAI — Program Manager Lead Remote US** — WebFetch returned careers index (JS-rendered). **Verify manually — HIGH PRIORITY if still active.**
-2. **Anthropic 4873583008** — Greenhouse listing page returned. Title unknown.
-3. **LaunchDarkly Sr TPM** — Greenhouse listing returned. Not in visible openings list — likely closed.
+---
 
-## Action Items
-1. **URGENT:** Apply to Cognizant AI TPM (#562) before Jan 31 deadline — $140K-$155K Remote, strong cert match
-2. **Verify manually:** OpenAI PM Lead Remote US — could be highest-priority find if still active
-3. **Consider:** Anthropic Security GRC (#561) if GRC domain gap is bridgeable
-4. **Conditional:** Cognizant Sr IT PM (#564) only if comp negotiable to $120K+
-5. Process backlog of ~40+ pending URLs from prior scans (Nov 2026) still in pipeline.md
+## Results Totals
+
+- **Total evaluations:** 29 (18 pass 1 + 11 pass 2)
+- **Active roles scored:** 4 (Palantir TPM 2.5, Cognizant AI TPM 3.6, Anthropic GRC 2.8, Cognizant Sr IT PM 3.7)
+- **Closed/404:** 22
+- **Unverified (JS issues):** 3 (OpenAI, Anthropic 4873583008, LaunchDarkly)
+
+## Action Items for Erick
+
+1. **Cognizant AI TPM (#557)** — $140K-$155K Remote, deadline **Jan 31**. Score 3.6/5. Strong programmatic match, AI delivery gap bridgeable. APPLY SOON.
+2. **Cognizant Sr IT PM (#559)** — $88K-$139K Remote. Score 3.7/5. Near-perfect skill match but negotiate comp aggressively (anchor $135K+).
+3. **Verify manually:** OpenAI PM Lead Remote US (#550), Anthropic TPM 4873583008 (#551), LaunchDarkly Sr TPM (#552) — WebFetch couldn't resolve JS-rendered pages.
+4. **Anthropic TPM closures** — All 6 previously tracked TPM roles appear removed from Greenhouse. May be filled.
+
+## Re-evaluation Note (context compaction recovery)
+
+Session context was compacted mid-run. The Cognizant AI TPM and Sr IT PM roles were re-evaluated with full skills-model framework:
+- **Cognizant AI TPM:** Re-scored 4.2/5 (report 553) vs initial 3.6/5 (report 558). Higher score reflects full CS engagement test (5.5/7 CS engaged). Both reports retained.
+- **Cognizant Sr IT PM Agile:** Re-scored 3.4/5 (report 554) vs initial 3.3/5 (report 559). Scores consistent.
+- **Anthropic PM Security GRC:** Confirmed 3.2/5 (report 557). Earlier pass scored 2.8.
+
+## Pipeline Health
+- 0 errors, 3 warnings (duplicate detection for existing entries)
+- Scan-history total: 1,131 URLs
+- Applications tracker: 381 entries
+- All pending pipeline URLs moved to Done
+- All tracker TSVs merged
