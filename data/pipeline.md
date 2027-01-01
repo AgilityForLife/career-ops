@@ -5,6 +5,26 @@ Format: one URL per line, optionally with a note after a space.
 
 ## Pending
 
+<!-- Scan 2027-01-01: 12 search queries + 35 tracked companies. 15-day gap since last scan (2026-12-17). ~16 genuinely new pipeline-worthy URLs added from ~100+ raw WebSearch results. Key new finds: OpenAI Program Manager Lead Remote US (first remote PM Lead from OpenAI), J&J Sr PM AI Literacy & Adoption (NJ, AI-adjacent, strong fit), Deloitte new TPM req (362365) and Appian Delivery Mgmt (368093), ServiceNow new Staff TPM (jbr0004503) and Sr Staff TPM Moveworks (744000151920039), UHG 5 new remote PM/TPM reqs, Citi Sr PM NYC (85780841120), Anthropic new role ID (4873583008), LaunchDarkly Sr TPM Remote US, Palantir TPM Security and Finance PM new postings, EY Supply Chain AI Procurement Tech Mgr. Search queries remain saturated. Goldman Sachs only Dallas roles. Most Deloitte Scrum Master finds filtered at Tier-4 cap. -->
+
+https://openai.com/careers/program-manager-lead-remote-us/  OpenAI — Program Manager Lead — Remote US — FIRST REMOTE PM LEAD — HIGH PRIORITY
+https://www.careers.jnj.com/en/jobs/r-073160/sr-program-manager-ai-literacy-adoption/  J&J — Sr Program Manager AI Literacy & Adoption — NJ — AI-adjacent — HIGH PRIORITY
+https://apply.deloitte.com/en_US/careers/JobDetail/Technical-Program-Manager/362365  Deloitte — Technical Program Manager (new req) — NJ/NY
+https://apply.deloitte.com/en_US/careers/JobDetail/Appian-Product-Delivery-Management-Engineer-III/368093  Deloitte — Appian Product Delivery Mgmt Engineer III — NJ/NY
+https://careers.servicenow.com/jobs/jbr0004503/  ServiceNow — Staff TPM (unknown team) — check remote eligibility
+https://careers.servicenow.com/jobs/744000151920039/senior-staff-technical-program-manager-moveworks/  ServiceNow — Sr Staff TPM Moveworks — check remote
+https://careers.unitedhealthgroup.com/job/22468116  UnitedHealth — Principal Technical PM — Remote
+https://careers.unitedhealthgroup.com/job/minnetonka/senior-program-manager-enterprise-digital-product-product-transformation-team-remote/34088/96037905024  UnitedHealth — Sr PM Enterprise Digital Product — Remote
+https://careers.unitedhealthgroup.com/job/22590122/sr-program-manager-remote-eden-prairie-mn  UnitedHealth — Sr Program Manager — Remote
+https://careers.unitedhealthgroup.com/job/23012241  UnitedHealth — Agile Practitioner 4 — Remote (new req ID)
+https://careers.unitedhealthgroup.com/job/eden-prairie/program-manager-enterprise-imaging-remote/34088/95004683184  UnitedHealth — PM Enterprise Imaging — Remote
+https://job-boards.greenhouse.io/anthropic/jobs/4873583008  Anthropic — TPM (unverified title) — NYC eligible
+https://job-boards.greenhouse.io/launchdarkly/jobs/7602694003  LaunchDarkly — Sr TPM — Oakland/Remote US
+https://jobs.lever.co/palantir/b908b3e4-81f9-47b3-9088-ee8dd3932003  Palantir — TPM Security — NYC
+https://jobs.lever.co/palantir/db74984d-d86f-4614-876c-0e402cc5eaa4  Palantir — Finance Program Manager — NYC
+https://jobs.citi.com/job/new-york/program-management-sr-program-manager/287/85780841120  Citi — Program Management Sr PM — NYC
+https://careers.ey.com/ey/job/hoboken-business-performance-supply-chain-digital-and-ai-procurement-tech-manager-nj-07030/1428855833/  EY — Supply Chain Digital & AI Procurement Tech Manager — Hoboken NJ
+
 <!-- Scan 2026-12-17: 12 search queries + 35 tracked companies. 6-day gap since last scan (2026-12-11). 40 new URLs logged to scan-history (1074 total). 12 genuinely new pipeline-worthy URLs added. Anthropic was the standout source: 15 new NYC-eligible role IDs including 9 TPMs and 3 PMs. ServiceNow 2 new (1 Dublin=deal-breaker). J&J 1 fresh posting (r-115107, Dec 11). Cognizant 1 fresh (MES, Dec 8). PwC Engineering Manager TPM new find. Financial services fully saturated (Citi 0 new, GS unverifiable, JPMorgan aggregator-only). MetLife Director Agile Portfolio 404, RTE Data removed. All Accenture finds were mid-level or past-deadline. Search queries remain fully saturated. OpenAI all SF-only. CoreWeave aggregator-sourced, unverified. -->
 
 <!-- Scan 2026-12-17: 12 URLs evaluated in batch mode. All processed. -->
