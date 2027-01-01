@@ -9,6 +9,8 @@ Format: one URL per line, optionally with a note after a space.
 
 <!-- All 2027-01-01 Pending URLs evaluated and moved to Done (see below). Next scan: ~Jan 15 2027 -->
 
+<!-- Scan 2027-01-01 (PASS 3 — consulting/gov agent): 7 additional URLs found from KPMG, PwC, Deloitte, Accenture direct-site scans. RESULTS: KPMG Manager Program Delivery (Short Hills NJ) #568 3.2/5 SECONDARY — 80-100% travel concern. KPMG Sr IT PM (Montvale NJ) #569 3.3/5 SECONDARY — APPLY. Deloitte 359665 + 357203 both 404 CLOSED. PwC PMO Manager NYC unverifiable (network policy). PwC Sr Assoc Delivery PM removed Jun 2026. Accenture R00382994 = Boston + 80% travel + Java specialization, SKIP. -->
+
 <!-- Scan 2027-01-01 EVALUATION RESULTS (PASS 1): ~20 URLs processed. 14 confirmed CLOSED (404/removed) due to 15-day holiday gap: J&J, 2 Deloitte, 2 ServiceNow, 6 UHG, Palantir Finance PM, Citi, EY. 3 UNVERIFIED (JS rendering issues): OpenAI PM Lead, Anthropic 4873583008, LaunchDarkly — verify manually. Evaluated: Palantir TPM Security #535 (2.5/5 SKIP — D.C., security domain gap). -->
 
 <!-- Scan 2027-01-01 EVALUATION RESULTS (PASS 2): Remaining pipeline entries. Cognizant AI TPM #557 (3.6/5 SECONDARY — APPLY by Jan 31, Remote $140K-$155K), Anthropic PM Security GRC #558 (2.8/5 SKIP — $255K-$270K but GRC domain gap), Cognizant Sr IT PM #559 (3.7/5 PRIMARY — Remote, comp floor concern $88K-$139K). CLOSED: Cognizant Consulting Manager PM #560 (404), EY FS Tech Transformation #561 (closed), J&J Enterprise Coach #562 (404), Salesforce PM Sr Analyst #563 (empty), Automattic AI Ops #564 (404), Janea Systems #565 (404), Softrams #566 (404), Altarum #567 (404). Top action: Cognizant AI TPM deadline Jan 31, Cognizant Sr IT PM strong match but negotiate comp. -->

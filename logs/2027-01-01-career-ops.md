@@ -67,21 +67,35 @@ Previously tracked Anthropic TPM roles no longer appearing in Greenhouse API:
 | 566 | Softrams | Sr PM Federal | N/A | CLOSED — 404 |
 | 567 | Altarum | Agile PM | N/A | CLOSED — 404 |
 
+### Pass 3 (consulting/gov agent — coordinator evaluation)
+| # | Company | Role | Score | Status |
+|---|---------|------|-------|--------|
+| 568 | KPMG | Manager Program Delivery Services | 3.2/5 | SECONDARY — Short Hills NJ; 80-100% travel |
+| 569 | KPMG | Senior IT Project Manager | 3.3/5 | SECONDARY — Montvale NJ; APPLY |
+| 570 | Deloitte | Project Manager (359665) | N/A | CLOSED — 404 |
+| 571 | Deloitte | Project Manager (357203) | N/A | CLOSED — 404 |
+| 572 | PwC | PMO PM Manager NYC | N/A | UNVERIFIABLE — network policy |
+| 573 | PwC | Sr Assoc Technical Delivery PM | N/A | CLOSED — removed Jun 2026 |
+| 574 | Accenture | Program & Project Mgmt Manager | N/A | SKIP — Boston + 80% travel + Java specialization |
+
 ---
 
 ## Results Totals
 
-- **Total evaluations:** 29 (18 pass 1 + 11 pass 2)
-- **Active roles scored:** 4 (Palantir TPM 2.5, Cognizant AI TPM 3.6, Anthropic GRC 2.8, Cognizant Sr IT PM 3.7)
-- **Closed/404:** 22
+- **Total evaluations:** 36 (18 pass 1 + 11 pass 2 + 7 pass 3)
+- **Active roles scored:** 6 (Palantir TPM 2.5, Cognizant AI TPM 3.6, Anthropic GRC 2.8, Cognizant Sr IT PM 3.7, KPMG Program Delivery 3.2, KPMG Sr IT PM 3.3)
+- **Closed/404:** 26
 - **Unverified (JS issues):** 3 (OpenAI, Anthropic 4873583008, LaunchDarkly)
+- **Unverifiable (network):** 1 (PwC PMO NYC)
 
 ## Action Items for Erick
 
 1. **Cognizant AI TPM (#557)** — $140K-$155K Remote, deadline **Jan 31**. Score 3.6/5. Strong programmatic match, AI delivery gap bridgeable. APPLY SOON.
 2. **Cognizant Sr IT PM (#559)** — $88K-$139K Remote. Score 3.7/5. Near-perfect skill match but negotiate comp aggressively (anchor $135K+).
-3. **Verify manually:** OpenAI PM Lead Remote US (#550), Anthropic TPM 4873583008 (#551), LaunchDarkly Sr TPM (#552) — WebFetch couldn't resolve JS-rendered pages.
-4. **Anthropic TPM closures** — All 6 previously tracked TPM roles appear removed from Greenhouse. May be filled.
+3. **KPMG Sr IT PM (#569)** — Montvale NJ. Score 3.3/5. CS-1/CS-3/CS-5 match. Worth applying. Comp unconfirmed.
+4. **KPMG Manager Program Delivery (#568)** — Short Hills NJ. Score 3.2/5. Strong match but 80-100% travel is a concern. Clarify in screening.
+5. **Verify manually:** OpenAI PM Lead Remote US (#550), Anthropic TPM 4873583008 (#551), LaunchDarkly Sr TPM (#552) — WebFetch couldn't resolve JS-rendered pages.
+6. **Anthropic TPM closures** — All 6 previously tracked TPM roles appear removed from Greenhouse. May be filled.
 
 ## Re-evaluation Note (context compaction recovery)
 
@@ -91,8 +105,57 @@ Session context was compacted mid-run. The Cognizant AI TPM and Sr IT PM roles w
 - **Anthropic PM Security GRC:** Confirmed 3.2/5 (report 557). Earlier pass scored 2.8.
 
 ## Pipeline Health
-- 0 errors, 3 warnings (duplicate detection for existing entries)
-- Scan-history total: 1,131 URLs
-- Applications tracker: 381 entries
+- 0 errors, 3 warnings (duplicate detection for existing entries — pre-existing)
+- Scan-history total: 1,138 URLs (1,131 + 7 from consulting/gov pass)
+- Applications tracker: 386 entries (381 + 5 new from consulting/gov pass)
 - All pending pipeline URLs moved to Done
 - All tracker TSVs merged
+
+## Final State
+- Total outputs: 40 reports (#535–#574)
+- Reports generated: 40 (4 scored evaluations, 26 closures, 3 unverified, 1 unverifiable, 5 skipped/rejected, 1 re-evaluation)
+- Applications prepared: 0 (all roles require manual review first)
+- Any failed steps: PwC direct-site scan blocked by network policy (jobs.us.pwc.com DNS blocked)
+- Any skipped steps: None
+- Confidence (1–10): 7
+
+---
+
+### Session: career-ops daily run
+
+- Objective: Execute job scan, evaluation, and application prep pipeline
+- Execution Summary:
+  - Portals scanned: 35 tracked companies + 12 search queries (FULL SCAN)
+  - New jobs found: 34 new URLs logged to scan-history (7 consulting/gov + 27 from other agents)
+  - Jobs evaluated: 36 total
+  - Applications prepared: 0 (preparation pending user review)
+  - Primary roles: 1 (Cognizant Sr IT PM Agile Delivery 3.7/5)
+  - Secondary roles: 3 (Cognizant AI TPM 3.6/5, KPMG Program Delivery 3.2/5, KPMG Sr IT PM 3.3/5)
+  - Rejected/Skipped: 32 (26 closed/404, 3 unverified, 1 unverifiable, 1 location/domain mismatch, 1 low score)
+- Key Decisions:
+  - 15-day holiday gap caused massive closure rate (~72% of previously pending URLs returned 404)
+  - Cognizant Jan 31 deadline flagged as highest priority action item
+  - KPMG NJ roles added from consulting/gov scan agent — first KPMG hits in several scan cycles
+- What Worked:
+  - Parallel agent scanning covered broad portal surface quickly
+  - Consulting/gov agent found genuinely new KPMG NJ roles not seen by other agents
+- What Failed:
+  - Finance/healthcare agent overstepped scope (committed/pushed without coordination)
+  - Duplicate report numbers 557-559 caused by parallel agents
+  - PwC direct-site blocked by network policy
+- Friction:
+  - Agent scope creep required coordination overhead
+  - Context compaction mid-session lost evaluation details
+- Missing Context:
+  - KPMG compensation ranges (not published)
+  - PwC PMO NYC listing content (network blocked)
+- What To Do Differently:
+  - Assign clearer boundaries to scan agents to prevent scope overlap
+  - Use sequential numbering reservation to prevent duplicate report numbers
+- Reusable Insight:
+  - Holiday gap scan (15+ days) should expect 70%+ closure rate on pending URLs
+  - KPMG Avature portal has live listings not found through generic WebSearch queries
+- Top Mistake:
+  - Not gating agent scope tightly enough — finance/healthcare agent did full pipeline
+- Top Improvement Opportunity:
+  - Implement report number reservation system to prevent parallel agent collisions

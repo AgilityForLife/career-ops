@@ -2,6 +2,11 @@
 
 | # | Date | Company | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|------|-------|--------|-----|--------|-------|
+| 571 | 2027-01-01 | KPMG | Manager Program Delivery Services | 3.2/5 | Evaluada | ❌ | [568](reports/568-kpmg-mgr-program-delivery-services-2027-01-01.md) | SECONDARY; Short Hills NJ; 80-100% travel concern; CS-1/CS-5 match; PMP preferred |
+| 572 | 2027-01-01 | KPMG | Senior IT Project Manager | 3.3/5 | Evaluada | ❌ | [569](reports/569-kpmg-sr-it-pm-montvale-2027-01-01.md) | SECONDARY; Montvale NJ; CS-1/CS-3/CS-5 match; potential underlevel; APPLY |
+| 573 | 2027-01-01 | PwC | PMO Program Management Manager | N/A | Descartado | ❌ | [572](reports/572-pwc-pmo-pm-manager-nyc-2027-01-01.md) | UNVERIFIABLE — jobs.us.pwc.com blocked by network policy; posted Aug 2026, likely closed |
+| 574 | 2027-01-01 | PwC | Sr Associate Technical Delivery PM | N/A | Descartado | ❌ | [573](reports/573-pwc-sr-assoc-technical-delivery-pm-2027-01-01.md) | CLOSED — removed Jun 2026 |
+| 575 | 2027-01-01 | Accenture | Program & Project Mgmt Manager | N/A | Descartado | ❌ | [574](reports/574-accenture-pm-mgr-boston-2027-01-01.md) | SKIP — Boston + 80% travel + Java/Spring Boot specialization = location + domain mismatch |
 | 566 | 2027-01-01 | Cognizant | Consulting Manager PM | N/A | Descartado | ❌ | [560](reports/560-cognizant-consulting-mgr-pm-2027-01-01.md) | CLOSED — 404 — listing removed |
 | 567 | 2027-01-01 | J&J | Enterprise Coach | N/A | Descartado | ❌ | [562](reports/562-jnj-enterprise-coach-2027-01-01.md) | CLOSED — 404 — listing removed |
 | 568 | 2027-01-01 | Salesforce | PM Sr Analyst UX | N/A | Descartado | ❌ | [563](reports/563-salesforce-pm-sr-analyst-ux-2027-01-01.md) | CLOSED — Workday empty content, listing removed |
